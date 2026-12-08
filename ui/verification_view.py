@@ -1,4 +1,4 @@
-"""The three verification workflows: manual, prescription image, package image."""
+﻿"""The three verification workflows: manual, prescription image, package image."""
 
 from __future__ import annotations
 
@@ -50,7 +50,12 @@ def _medicine_picker(role: str, label: str, placeholder: str) -> dict[str, Any] 
         st.session_state.pop(f"{role}_result", None)
 
     query = st.text_input(label, key=f"{role}_query", placeholder=placeholder)
-    if st.button("Search catalogue", key=f"{role}_search_btn", use_container_width=True):
+    if st.button(
+        "Search catalogue",
+        key=f"{role}_search_btn",
+        icon=":material/search:",
+        width="stretch",
+    ):
         _perform_search(role, query)
 
     search = st.session_state.get(f"{role}_search")
@@ -92,7 +97,12 @@ def _medicine_picker(role: str, label: str, placeholder: str) -> dict[str, Any] 
             format_func=lambda position: _candidate_label(candidates[position]),
             key=f"{role}_candidate",
         )
-        if st.button("Confirm selected product", key=f"{role}_confirm_btn"):
+        if st.button(
+            "Confirm selected product",
+            key=f"{role}_confirm_btn",
+            icon=":material/check_circle:",
+            width="stretch",
+        ):
             chosen = candidates[index]
             confirmed = get_medicine_details(
                 chosen.get("brand_name") or "", medicine_id=chosen.get("id")
@@ -137,34 +147,35 @@ def _render_extraction(extraction: dict[str, Any] | None) -> None:
             or item.get("name")
             or ""
         ).strip()
-        st.markdown(
-            f"<div class='mv-card' style='margin-bottom:.55rem;'>"
-            f"<b>{html.escape(brand or 'Unnamed extraction')}</b> "
-            f"{badge(html.escape(str(item.get('confidence') or 'unknown')), 'neutral')}<br/>"
-            f"<span class='mv-muted'>Composition: "
-            f"{html.escape(str(item.get('composition_text') or 'Not extracted'))}</span><br/>"
-            f"<span class='mv-muted'>Dosage form: "
-            f"{html.escape(str(item.get('dosage_form') or 'Unknown'))} | Strength: "
-            f"{html.escape(str(item.get('strength') or 'Unknown'))}</span>"
-            f"</div>",
-            unsafe_allow_html=True,
-        )
-        if brand:
-            col1, col2 = st.columns(2)
-            col1.button(
-                "Use as prescribed",
-                key=f"use_prescribed_{index}_{brand}",
-                use_container_width=True,
-                on_click=_assign_to_role,
-                args=("prescribed", brand),
+        confidence = str(item.get("confidence") or "unknown")
+        composition = str(item.get("composition_text") or "Not extracted")
+        dosage_form = str(item.get("dosage_form") or "Unknown")
+        strength = str(item.get("strength") or "Unknown")
+        display_name = brand or "Unnamed extraction"
+        with st.container(border=True):
+            st.markdown(
+                f"**{html.escape(display_name)}** &nbsp; {badge(confidence, 'neutral')}",
+                unsafe_allow_html=True,
             )
-            col2.button(
-                "Use as alternative",
-                key=f"use_alternative_{index}_{brand}",
-                use_container_width=True,
-                on_click=_assign_to_role,
-                args=("alternative", brand),
+            st.caption(
+                f"Composition: {composition} · Dosage form: {dosage_form} · Strength: {strength}"
             )
+            if brand:
+                col1, col2 = st.columns(2)
+                col1.button(
+                    "Use as prescribed",
+                    key=f"use_prescribed_{index}_{brand}",
+                    width="stretch",
+                    on_click=_assign_to_role,
+                    args=("prescribed", brand),
+                )
+                col2.button(
+                    "Use as alternative",
+                    key=f"use_alternative_{index}_{brand}",
+                    width="stretch",
+                    on_click=_assign_to_role,
+                    args=("alternative", brand),
+                )
 
 
 def _ocr_workflow(mode: str, key_prefix: str) -> None:
@@ -188,10 +199,13 @@ def _ocr_workflow(mode: str, key_prefix: str) -> None:
         key=f"{key_prefix}_uploader",
     )
     if uploaded is not None and uploaded.type and uploaded.type.startswith("image/"):
-        st.image(uploaded, caption="Uploaded image", use_container_width=True)
+        st.image(uploaded, caption="Uploaded image", width="stretch")
 
     if uploaded is not None and st.button(
-        "Run OCR and extract", key=f"{key_prefix}_run_ocr", type="primary"
+        "Run OCR and extract",
+        key=f"{key_prefix}_run_ocr",
+        type="primary",
+        icon=":material/document_scanner:",
     ):
         data = uploaded.getvalue()
         with st.spinner("Reading the image and extracting medicine text..."):
@@ -223,7 +237,11 @@ def _ocr_workflow(mode: str, key_prefix: str) -> None:
         height=180,
         key=f"{key_prefix}_ocr_text",
     )
-    if st.button("Extract medicines from corrected text", key=f"{key_prefix}_reextract"):
+    if st.button(
+        "Extract medicines from corrected text",
+        key=f"{key_prefix}_reextract",
+        icon=":material/auto_awesome:",
+    ):
         st.session_state[f"{key_prefix}_extraction"] = (
             medgemma_engine.extract_medicines_from_ocr(corrected)
         )
@@ -244,24 +262,27 @@ def _download_current(result: dict[str, Any], session_uuid: str) -> None:
         data=reports["pdf"],
         file_name=f"medverify_{session_uuid}.pdf",
         mime="application/pdf",
-        use_container_width=True,
+        width="stretch",
         key=f"current_pdf_{session_uuid}",
+        icon=":material/download:",
     )
     col2.download_button(
         "Download JSON report",
         data=reports["json"],
         file_name=f"medverify_{session_uuid}.json",
         mime="application/json",
-        use_container_width=True,
+        width="stretch",
         key=f"current_json_{session_uuid}",
+        icon=":material/download:",
     )
     col3.download_button(
         "Download CSV report",
         data=reports["csv"],
         file_name=f"medverify_{session_uuid}.csv",
         mime="text/csv",
-        use_container_width=True,
+        width="stretch",
         key=f"current_csv_{session_uuid}",
+        icon=":material/download:",
     )
 
 
@@ -273,19 +294,21 @@ def render_verification(patient: dict[str, Any]) -> None:
         "authorization for substitution."
     )
 
-    workflow = st.radio(
+    workflow = st.segmented_control(
         "Workflow",
         ["Manual verification", "Prescription image", "Medicine package image"],
-        horizontal=True,
         key="workflow_select",
+        default="Manual verification",
     )
+    if workflow is None:
+        workflow = "Manual verification"
 
     if workflow == "Prescription image":
         _ocr_workflow("prescription", "rx")
     elif workflow == "Medicine package image":
         _ocr_workflow("package", "pkg")
     else:
-        st.info(
+        st.caption(
             "Enter both products manually. Exact catalogue matches are confirmed "
             "automatically; probable candidates require an explicit confirmation."
         )
@@ -294,16 +317,20 @@ def render_verification(patient: dict[str, Any]) -> None:
     st.markdown("### Products")
     col1, col2 = st.columns(2)
     with col1:
-        prescribed = _medicine_picker(
-            "prescribed", "Prescribed medicine", "Example: Advent 625"
-        )
+        with st.container(border=True):
+            st.markdown("#### Prescribed medicine")
+            prescribed = _medicine_picker(
+                "prescribed", "Prescribed medicine", "Example: Advent 625"
+            )
     with col2:
-        alternative = _medicine_picker(
-            "alternative", "Alternative medicine", "Example: Augmentin 625 Duo"
-        )
+        with st.container(border=True):
+            st.markdown("#### Proposed alternative")
+            alternative = _medicine_picker(
+                "alternative", "Alternative medicine", "Example: Augmentin 625 Duo"
+            )
 
     st.divider()
-    with st.expander("Screening options", expanded=False):
+    with st.expander("Screening options", expanded=False, icon=":material/tune:"):
         use_network = st.checkbox(
             "Retrieve external label evidence (openFDA)",
             value=settings.enable_network_evidence,
@@ -328,7 +355,8 @@ def render_verification(patient: dict[str, Any]) -> None:
         "Verify and screen",
         type="primary",
         disabled=not ready,
-        use_container_width=True,
+        width="stretch",
+        icon=":material/health_and_safety:",
     ):
         comparison = compare_medicines(prescribed, alternative)
         if comparison.get("status") != "compared":

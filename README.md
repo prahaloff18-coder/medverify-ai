@@ -179,6 +179,18 @@ The default MedGemma path is:
 If the model or LiteRT-LM runtime is missing, extraction falls back to
 conservative local heuristics and every result requires human confirmation.
 
+### Interface theme
+
+The clinical look is defined in `.streamlit/config.toml` using native Streamlit
+theme tokens: a teal accent, Inter body text, Manrope headings, JetBrains Mono
+for code, and matched light and dark palettes. The appearance can be switched
+from the Streamlit settings menu.
+
+`ui/theme.py` styles only the app's own `.mv-*` components (hero, cards, badges,
+status panels, source boxes) and reads the active light/dark appearance through
+`st.context.theme`. It does not restyle Streamlit's private classes, so the
+interface survives Streamlit upgrades.
+
 ## 7. Running tests
 
 ```powershell

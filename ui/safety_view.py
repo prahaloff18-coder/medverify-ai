@@ -7,71 +7,97 @@ from typing import Any
 
 import streamlit as st
 
-from ui.theme import badge, safety_notice
+from ui.theme import badge, safety_notice, status_panel
 
 
 _CLASSIFICATION_KIND = {
-    "REVIEW_REQUIRED": "mismatch",
-    "POTENTIAL_CONCERN": "review",
-    "INSUFFICIENT_EVIDENCE": "review",
-    "NO_SCREENING_DISCREPANCY_IDENTIFIED": "match",
+    "REVIEW_REQUIRED": "danger",
+    "POTENTIAL_CONCERN": "warn",
+    "INSUFFICIENT_EVIDENCE": "info",
+    "NO_SCREENING_DISCREPANCY_IDENTIFIED": "ok",
+}
+
+_EVIDENCE_KIND = {
+    "available": "match",
+    "enabled": "match",
+    "completed": "match",
+    "partial": "review",
+    "unavailable": "review",
+    "error": "mismatch",
+    "disabled": "neutral",
+    "not_queried": "neutral",
+    "unknown": "neutral",
 }
 
 
-def _finding_card(finding: dict[str, Any]) -> str:
+def _sentence(value: Any) -> str:
+    """Return a compact sentence-cased label from a constant-style value."""
+    text = str(value or "").replace("_", " ").strip()
+    if not text:
+        return ""
+    if text.isupper():
+        text = text.lower()
+    return text[0].upper() + text[1:]
+
+
+def _finding_card(finding: dict[str, Any]) -> None:
     severity = str(finding.get("severity") or "REVIEW")
     kind = "mismatch" if severity == "HIGH" else "review"
     source = finding.get("source") or finding.get("source_name") or "Not available"
     snippet = finding.get("evidence_snippet")
-    parts = [
-        '<div class="mv-card" style="margin-bottom:.6rem;">',
-        f"<div>{badge(html.escape(severity), kind)} "
-        f"<b>{html.escape(str(finding.get('type', 'Finding')).replace('_', ' ').title())}</b></div>",
-        f"<p style='margin:.45rem 0 .3rem 0;'>{html.escape(str(finding.get('message', '')))}</p>",
-        f"<div class='mv-source'>Source: {html.escape(str(source))}</div>",
-    ]
-    if snippet:
-        parts.append(
-            f"<div class='mv-muted' style='margin-top:.4rem;'>"
-            f"Label excerpt: {html.escape(str(snippet)[:400])}</div>"
+
+    with st.container(border=True):
+        st.markdown(
+            f"{badge(severity, kind)} "
+            f"<strong>{html.escape(_sentence(finding.get('type', 'Finding')))}</strong>",
+            unsafe_allow_html=True,
         )
-    parts.append("</div>")
-    return "".join(parts)
+        st.markdown(html.escape(str(finding.get("message", ""))))
+        st.caption(f"Source: {source}")
+        if snippet:
+            st.markdown(
+                f'<div class="mv-source">Label excerpt: '
+                f"{html.escape(str(snippet)[:400])}</div>",
+                unsafe_allow_html=True,
+            )
 
 
 def render_safety(safety: dict[str, Any]) -> None:
-    st.subheader("Safety screening")
+    st.subheader("Safety screening", icon=":material/health_and_safety:")
     if not safety or safety.get("status") == "error":
         st.warning(safety.get("message", "Safety screening was not completed."))
         return
 
     classification = safety.get("screening_classification") or safety.get("classification")
-    kind = _CLASSIFICATION_KIND.get(str(classification), "neutral")
+    status_kind = _CLASSIFICATION_KIND.get(str(classification), "neutral")
+    panel_title = "Screening classification"
+    if classification:
+        panel_title = f"Screening classification · {_sentence(classification)}"
     st.markdown(
-        f"<div class='mv-card' style='margin-bottom:.8rem;'>"
-        f"<div class='mv-muted'>Screening classification</div>"
-        f"<h3 style='margin:.3rem 0;'>{badge(html.escape(str(classification)), kind)}</h3>"
-        f"<div class='mv-muted'>{html.escape(str(safety.get('classification') or ''))}</div>"
-        f"</div>",
+        status_panel(
+            panel_title,
+            str(safety.get("classification") or ""),
+            status_kind,
+        ),
         unsafe_allow_html=True,
     )
 
-    col1, col2, col3 = st.columns(3)
-    col1.metric("Attribute coverage", f"{safety.get('safety_evidence_coverage', 0)}%")
-    coverage = safety.get("source_evidence_coverage") or {}
-    col2.metric("Label coverage", f"{coverage.get('percent', 0)}%")
-    col3.metric("Safety probability", "Not established")
-
-    st.caption(
-        "Coverage measures how much screening information was available. It is not a "
-        "probability of safety or clinical equivalence."
-    )
+    with st.container(border=True):
+        col1, col2, col3 = st.columns(3)
+        col1.metric("Attribute coverage", f"{safety.get('safety_evidence_coverage', 0)}%")
+        coverage = safety.get("source_evidence_coverage") or {}
+        col2.metric("Label coverage", f"{coverage.get('percent', 0)}%")
+        col3.metric("Safety probability", "Not established")
+        st.caption(
+            "Coverage measures how much screening information was available. It is not a "
+            "probability of safety or clinical equivalence."
+        )
 
     findings = safety.get("findings") or []
-    st.markdown("#### Screening findings")
+    st.markdown("#### :material/fact_check: Screening findings")
     if findings:
         for finding in findings:
-            st.markdown(_finding_card(finding), unsafe_allow_html=True)
+            _finding_card(finding)
     else:
         st.info(
             "No screening finding was identified from the supplied data. "
@@ -80,55 +106,75 @@ def render_safety(safety: dict[str, Any]) -> None:
 
     discrepancies = safety.get("product_discrepancies") or []
     if discrepancies:
-        st.markdown("#### Product discrepancies and unverified attributes")
+        st.markdown("#### :material/inventory_2: Product discrepancies and unverified attributes")
         for item in discrepancies:
             status = item.get("status")
             kind = "mismatch" if status == "MISMATCH" else "review"
-            st.markdown(
-                f"<div class='mv-card' style='margin-bottom:.5rem;'>"
-                f"<div>{badge(html.escape(str(status)), kind)} "
-                f"<b>{html.escape(str(item.get('label') or item.get('attribute')))}</b></div>"
-                f"<div class='mv-muted' style='margin-top:.35rem;'>"
-                f"{html.escape(str(item.get('message') or ''))}</div></div>",
-                unsafe_allow_html=True,
-            )
+            with st.container(border=True):
+                st.markdown(
+                    f"{badge(status or 'Not verified', kind)} "
+                    f"<strong>{html.escape(str(item.get('label') or item.get('attribute')))}</strong>",
+                    unsafe_allow_html=True,
+                )
+                message = item.get("message")
+                if message:
+                    st.markdown(html.escape(str(message)))
 
     missing = safety.get("missing_information") or []
     if missing:
-        with st.expander("Missing information", expanded=False):
+        with st.expander("Missing information", expanded=False, icon=":material/info:"):
             for item in missing:
-                st.markdown(f"- {str(item).replace('_', ' ').title()}")
+                st.markdown(f"- {html.escape(_sentence(item))}")
 
     boxed = safety.get("boxed_warnings") or []
     if boxed:
-        with st.expander(f"Boxed warnings from retrieved labels ({len(boxed)})", expanded=False):
+        with st.expander(
+            f"Boxed warnings from retrieved labels ({len(boxed)})",
+            expanded=False,
+            icon=":material/warning:",
+        ):
             for item in boxed:
                 st.markdown(
-                    f"**{item.get('ingredient')}**: {item.get('warning')}\n\n"
-                    f"Source: {item.get('source') or 'Not available'}"
+                    f"**{html.escape(str(item.get('ingredient') or 'Ingredient'))}**"
                 )
+                st.markdown(html.escape(str(item.get("warning") or "")))
+                st.caption(f"Source: {item.get('source') or 'Not available'}")
 
     adverse = safety.get("adverse_reactions") or []
     if adverse:
-        with st.expander(f"Adverse reactions from retrieved labels ({len(adverse)})", expanded=False):
+        with st.expander(
+            f"Adverse reactions from retrieved labels ({len(adverse)})",
+            expanded=False,
+            icon=":material/health_and_safety:",
+        ):
             for item in adverse:
                 st.markdown(
-                    f"**{item.get('ingredient')}**: {item.get('reaction')}\n\n"
-                    f"Source: {item.get('source') or 'Not available'}"
+                    f"**{html.escape(str(item.get('ingredient') or 'Ingredient'))}**"
                 )
+                st.markdown(html.escape(str(item.get("reaction") or "")))
+                st.caption(f"Source: {item.get('source') or 'Not available'}")
 
     evidence = safety.get("evidence") or {}
     sources = evidence.get("sources") or []
-    st.markdown("#### Evidence sources")
-    st.caption(evidence.get("status", "unknown"))
+    st.markdown("#### :material/source: Evidence sources")
+    evidence_status = evidence.get("status") or "unknown"
+    st.markdown(
+        f"{badge(_sentence(evidence_status), _EVIDENCE_KIND.get(str(evidence_status), 'neutral'))} "
+        f"<span class='mv-muted'>Overall evidence status</span>",
+        unsafe_allow_html=True,
+    )
     for source in sources:
-        st.markdown(
-            f"<div class='mv-source' style='margin-bottom:.35rem;'>"
-            f"<b>{html.escape(str(source.get('name')))}</b> "
-            f"({html.escape(str(source.get('type')))}): "
-            f"{html.escape(str(source.get('status')))}<br/>"
-            f"{html.escape(str(source.get('url') or ''))}</div>",
-            unsafe_allow_html=True,
+        status = source.get("status")
+        source_kind = _EVIDENCE_KIND.get(str(status), "neutral")
+        type_text = _sentence(source.get("type"))
+        line = (
+            f"{badge(_sentence(status), source_kind)} "
+            f"**{html.escape(str(source.get('name') or 'Unknown source'))}**"
         )
+        if type_text:
+            line += f" · {html.escape(type_text)}"
+        st.markdown(line, unsafe_allow_html=True)
+        if source.get("url"):
+            st.caption(str(source["url"]))
 
-    safety_notice(html.escape(safety.get("warning", "")))
+    safety_notice(safety.get("warning", ""))

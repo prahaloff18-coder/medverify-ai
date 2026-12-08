@@ -24,7 +24,7 @@ from ui.verification_view import render_verification
 
 st.set_page_config(
     page_title=f"{settings.app_name} — Medicine verification",
-    page_icon="💊",
+    page_icon=":material/health_and_safety:",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -51,11 +51,7 @@ if not db_ready:
 
 
 def _sidebar() -> tuple[str, dict]:
-    st.sidebar.markdown(
-        f"<h2 style='margin-bottom:0;color:#0f766e;'>{settings.app_name}</h2>"
-        f"<div class='mv-muted'>Version {settings.app_version}</div>",
-        unsafe_allow_html=True,
-    )
+    theme.sidebar_brand(settings.app_name, settings.app_version)
     st.sidebar.divider()
     page = st.sidebar.radio(
         "Navigation",
@@ -82,6 +78,7 @@ if page == "Dashboard":
     theme.hero(
         "Verify medicines with evidence, not assumptions",
         "India-focused screening for prescribed medicines, alternatives and patient-specific risks.",
+        eyebrow="Dashboard",
     )
     render_dashboard()
 
@@ -89,6 +86,7 @@ elif page == "Verification":
     theme.hero(
         "Medicine verification",
         "Manual entry or image-assisted extraction, followed by structured comparison and screening.",
+        eyebrow="Verification",
     )
     render_verification(patient)
 
@@ -96,6 +94,7 @@ elif page == "Comparison":
     theme.hero(
         "Attribute comparison",
         "Matching attributes are not proof of clinical equivalence or safety.",
+        eyebrow="Comparison",
     )
     result = st.session_state.get("current_result")
     if not result:
@@ -113,6 +112,7 @@ elif page == "Safety report":
     theme.hero(
         "Patient-specific safety report",
         "Screening findings, source evidence and missing information are shown separately.",
+        eyebrow="Safety screening",
     )
     result = st.session_state.get("current_result")
     if not result:
@@ -133,6 +133,7 @@ elif page == "History":
     theme.hero(
         "Verification history",
         "Review saved sessions and download PDF, JSON or CSV reports.",
+        eyebrow="History",
     )
     render_history()
 
@@ -140,5 +141,6 @@ else:
     theme.hero(
         "Settings and provenance",
         "Runtime configuration, evidence sources and the limits of this tool.",
+        eyebrow="Settings",
     )
     render_settings()

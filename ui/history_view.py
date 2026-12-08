@@ -13,6 +13,15 @@ from ui.comparison_view import render_comparison
 from ui.safety_view import render_safety
 
 
+def _sentence(value: Any) -> str:
+    text = str(value or "").replace("_", " ").strip()
+    if not text:
+        return "—"
+    if text.isupper():
+        text = text.lower()
+    return text[0].upper() + text[1:]
+
+
 def _downloads(result: dict[str, Any], session_uuid: str) -> None:
     reports = report_generator.generate_reports(result, session_uuid)
     col1, col2, col3 = st.columns(3)
@@ -21,29 +30,32 @@ def _downloads(result: dict[str, Any], session_uuid: str) -> None:
         data=reports["pdf"],
         file_name=f"medverify_{session_uuid}.pdf",
         mime="application/pdf",
-        use_container_width=True,
+        width="stretch",
         key=f"pdf_{session_uuid}",
+        icon=":material/picture_as_pdf:",
     )
     col2.download_button(
         "Download JSON",
         data=reports["json"],
         file_name=f"medverify_{session_uuid}.json",
         mime="application/json",
-        use_container_width=True,
+        width="stretch",
         key=f"json_{session_uuid}",
+        icon=":material/data_object:",
     )
     col3.download_button(
         "Download CSV",
         data=reports["csv"],
         file_name=f"medverify_{session_uuid}.csv",
         mime="text/csv",
-        use_container_width=True,
+        width="stretch",
         key=f"csv_{session_uuid}",
+        icon=":material/table_view:",
     )
 
 
 def render_history() -> None:
-    st.subheader("Verification history")
+    st.subheader("Verification history", icon=":material/history:")
     st.caption(
         "History is stored locally. Patient-identifying free text is not logged by default."
     )
@@ -58,6 +70,19 @@ def render_history() -> None:
         st.info("No verification sessions have been saved yet.")
         return
 
+    summary = [
+        {
+            "Time": item.get("created_at", "")[:19],
+            "Prescribed": item.get("prescribed") or "—",
+            "Alternative": item.get("alternative") or "—",
+            "Classification": _sentence(item.get("classification")),
+            "Workflow": _sentence(item.get("workflow")),
+        }
+        for item in sessions
+    ]
+    st.markdown("#### :material/table_view: Saved sessions")
+    st.dataframe(summary, hide_index=True, width="stretch")
+
     labels = {
         item["session_uuid"]: (
             f"{item.get('created_at', '')[:19]} | {item.get('prescribed') or '—'} → "
@@ -66,7 +91,7 @@ def render_history() -> None:
         for item in sessions
     }
     selected = st.selectbox(
-        "Saved sessions",
+        "Select a saved session",
         options=list(labels),
         format_func=lambda key: labels[key],
         key="history_session_select",
@@ -80,8 +105,8 @@ def render_history() -> None:
         return
 
     _downloads(result, selected)
-    st.divider()
 
+    st.markdown("#### :material/medication: Session details")
     prescribed = result.get("prescribed") or {}
     alternative = result.get("alternative") or {}
     col1, col2 = st.columns(2)
@@ -99,5 +124,7 @@ def render_history() -> None:
     if safety:
         render_safety(safety)
 
-    with st.expander("Raw stored result (JSON)"):
+    with st.expander(
+        "Raw stored result (JSON)", icon=":material/data_object:"
+    ):
         st.code(json.dumps(result, indent=2, default=str)[:20000], language="json")

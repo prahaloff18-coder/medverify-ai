@@ -10,15 +10,77 @@ from config import DATA_PROVENANCE_WARNING, SAFETY_DISCLAIMER, settings
 from database import repository
 from modules import medgemma_engine
 from services import clinical_sources
-from ui.theme import badge, safety_notice
+from ui.theme import badge, safety_notice, status_panel
+
+_METRICS = (
+    (
+        "Catalogue records",
+        "medicines",
+        "Medicines in the imported local catalogue.",
+    ),
+    (
+        "Active ingredients",
+        "ingredients",
+        "Distinct active ingredients linked to catalogue records.",
+    ),
+    (
+        "Verification sessions",
+        "sessions",
+        "Saved verification sessions in this workspace.",
+    ),
+    (
+        "Evidence records",
+        "evidence_records",
+        "Retrieved evidence items stored for screening.",
+    ),
+)
+
+_STEPS = (
+    (
+        ":material/person_search:",
+        "1. Identify",
+        "Verify the prescribed product and a proposed alternative against the local "
+        "catalogue. Exact matches are confirmed; fuzzy matches always require "
+        "confirmation.",
+    ),
+    (
+        ":material/compare_arrows:",
+        "2. Compare",
+        "Check ingredients, strength, ratio, dosage form, route, release mechanism, "
+        "salt form, concentration basis and product-specific formulation.",
+    ),
+    (
+        ":material/health_and_safety:",
+        "3. Screen",
+        "Screen allergies, current medicines and conditions against retrieved label "
+        "evidence. Missing information is reported explicitly, never treated as safe.",
+    ),
+)
+
+_SOURCE_KINDS = {
+    "available": "match",
+    "enabled": "match",
+    "active": "match",
+    "partial": "info",
+    "local_export_optional": "info",
+    "limited": "info",
+}
 
 
 def _metric_row(stats: dict[str, Any]) -> None:
-    col1, col2, col3, col4 = st.columns(4)
-    col1.metric("Catalogue records", stats.get("medicines", 0))
-    col2.metric("Active ingredients", stats.get("ingredients", 0))
-    col3.metric("Verification sessions", stats.get("sessions", 0))
-    col4.metric("Evidence records", stats.get("evidence_records", 0))
+    columns = st.columns(4)
+    for column, (label, key, help_text) in zip(columns, _METRICS):
+        with column:
+            with st.container(border=True):
+                st.metric(label, stats.get(key, 0), help=help_text)
+
+
+def _source_kind(status: Any) -> str:
+    return _SOURCE_KINDS.get(str(status).strip().lower(), "neutral")
+
+
+def _source_label(status: Any) -> str:
+    return str(status).replace("_", " ").capitalize()
 
 
 def render_dashboard() -> None:
@@ -28,69 +90,80 @@ def render_dashboard() -> None:
         stats = {}
 
     _metric_row(stats)
-    st.divider()
 
-    col1, col2, col3 = st.columns(3)
-    with col1:
-        st.markdown(
-            "<div class='mv-card'><h4>1. Identify</h4>"
-            "<p class='mv-muted'>Verify the prescribed product and a proposed "
-            "alternative against the local catalogue. Exact matches are confirmed; "
-            "fuzzy matches always require confirmation.</p></div>",
-            unsafe_allow_html=True,
-        )
-    with col2:
-        st.markdown(
-            "<div class='mv-card'><h4>2. Compare</h4>"
-            "<p class='mv-muted'>Check ingredients, strength, ratio, dosage form, "
-            "route, release mechanism, salt form, concentration basis and "
-            "product-specific formulation.</p></div>",
-            unsafe_allow_html=True,
-        )
-    with col3:
-        st.markdown(
-            "<div class='mv-card'><h4>3. Screen</h4>"
-            "<p class='mv-muted'>Screen allergies, current medicines and conditions "
-            "against retrieved label evidence. Missing information is reported "
-            "explicitly, never treated as safe.</p></div>",
-            unsafe_allow_html=True,
-        )
+    st.subheader("How it works")
+    step_columns = st.columns(3)
+    for column, (icon, title, body) in zip(step_columns, _STEPS):
+        with column:
+            with st.container(border=True):
+                st.markdown(f"#### {icon} {title}")
+                st.caption(body)
 
-    st.markdown("### System status")
+    st.subheader("System status")
     model = medgemma_engine.get_model_info()
-    col1, col2, col3 = st.columns(3)
-    col1.metric("MedGemma", "Available" if model.get("available") else "Fallback mode")
-    col2.metric(
-        "Network evidence",
-        "Enabled" if settings.enable_network_evidence else "Disabled",
-    )
-    col3.metric("OCR", "Enabled" if settings.ocr_enabled else "Disabled")
-
-    st.markdown("### Evidence sources")
-    for source in clinical_sources.source_status():
-        kind = "match" if "available" in str(source["status"]) else "neutral"
+    model_available = bool(model.get("available"))
+    status_columns = st.columns(3)
+    with status_columns[0]:
         st.markdown(
-            f"{badge(str(source['status']).replace('_', ' ').upper(), kind)} "
-            f"**{source['name']}** — {source['note']}"
+            status_panel(
+                "MedGemma",
+                "Available" if model_available else "Fallback mode",
+                "ok" if model_available else "warn",
+            ),
+            unsafe_allow_html=True,
+        )
+    with status_columns[1]:
+        network_enabled = settings.enable_network_evidence
+        st.markdown(
+            status_panel(
+                "Network evidence",
+                "Enabled" if network_enabled else "Disabled",
+                "ok" if network_enabled else "neutral",
+            ),
+            unsafe_allow_html=True,
+        )
+    with status_columns[2]:
+        ocr_enabled = settings.ocr_enabled
+        st.markdown(
+            status_panel(
+                "OCR",
+                "Enabled" if ocr_enabled else "Disabled",
+                "ok" if ocr_enabled else "neutral",
+            ),
+            unsafe_allow_html=True,
         )
 
-    st.markdown("### Recent sessions")
+    st.subheader("Evidence sources")
+    for source in clinical_sources.source_status():
+        badge_column, body_column = st.columns([1, 3], vertical_alignment="center")
+        with badge_column:
+            st.markdown(
+                badge(_source_label(source["status"]), _source_kind(source["status"])),
+                unsafe_allow_html=True,
+            )
+        with body_column:
+            st.markdown(f"**{source['name']}**")
+            st.caption(source["note"])
+
+    st.subheader("Recent sessions")
     try:
         sessions = repository.list_sessions(limit=5)
     except Exception:
         sessions = []
     if sessions:
-        for item in sessions:
-            st.markdown(
-                f"- `{item.get('created_at', '')[:19]}` | "
-                f"**{item.get('prescribed') or '—'}** → "
-                f"**{item.get('alternative') or '—'}** | "
-                f"{item.get('classification') or 'No classification'} "
-                f"({item.get('workflow')})"
-            )
+        rows = [
+            {
+                "Time": str(item.get("created_at", "")).replace("T", " ")[:19],
+                "Prescribed": item.get("prescribed") or "—",
+                "Alternative": item.get("alternative") or "—",
+                "Classification": item.get("classification") or "No classification",
+                "Workflow": item.get("workflow") or "—",
+            }
+            for item in sessions
+        ]
+        st.dataframe(rows, hide_index=True, width="stretch")
     else:
         st.info("No sessions yet. Start with the Verification page.")
 
-    st.divider()
     safety_notice(SAFETY_DISCLAIMER)
     st.warning(DATA_PROVENANCE_WARNING)

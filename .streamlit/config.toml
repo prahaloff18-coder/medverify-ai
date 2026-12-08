@@ -1,0 +1,131 @@
+# MedVerify AI — clinical light/dark theme
+# Native Streamlit theme tokens live here. The app's own HTML helpers are styled
+# in ui/theme.py and use only author-defined classes.
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "10px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Manrope':https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["30px", "24px", "19px", "16px", "14px", "12px"]
+headingFontWeights = [800, 700, 700, 600, 500, 500]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 700
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+[theme.light]
+primaryColor = "#0F766E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F8F8"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+linkColor = "#0F766E"
+borderColor = "#D5E3E6"
+codeTextColor = "#334155"
+greenColor = "#15803D"
+redColor = "#B91C1C"
+yellowColor = "#B45309"
+orangeColor = "#C2410C"
+blueColor = "#0369A1"
+violetColor = "#6D28D9"
+grayColor = "#475569"
+chartCategoricalColors = [
+    "#0F766E",
+    "#0369A1",
+    "#6D28D9",
+    "#B45309",
+    "#B91C1C",
+    "#15803D",
+    "#0E7490",
+    "#475569",
+]
+chartSequentialColors = [
+    "#F0FDFA",
+    "#CCFBF1",
+    "#99F6E4",
+    "#5EEAD4",
+    "#2DD4BF",
+    "#14B8A6",
+    "#0D9488",
+    "#0F766E",
+    "#115E59",
+    "#134E4A",
+]
+dataframeBorderColor = "#D5E3E6"
+dataframeHeaderBackgroundColor = "#EAF4F5"
+dataframeHeaderTextColor = "#0F172A"
+
+[theme.light.sidebar]
+backgroundColor = "#F8FCFC"
+secondaryBackgroundColor = "#EAF4F5"
+codeBackgroundColor = "#E2E8F0"
+textColor = "#0F172A"
+borderColor = "#D5E3E6"
+primaryColor = "#0F766E"
+linkColor = "#0F766E"
+
+[theme.dark]
+primaryColor = "#0F766E"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#14202F"
+codeBackgroundColor = "#14202F"
+textColor = "#E6EEF3"
+linkColor = "#5EEAD4"
+borderColor = "#243449"
+codeTextColor = "#CBD5E1"
+greenColor = "#34D399"
+redColor = "#F87171"
+yellowColor = "#FBBF24"
+orangeColor = "#FB923C"
+blueColor = "#7DD3FC"
+violetColor = "#C4B5FD"
+grayColor = "#94A3B8"
+chartCategoricalColors = [
+    "#2DD4BF",
+    "#7DD3FC",
+    "#C4B5FD",
+    "#FBBF24",
+    "#F87171",
+    "#34D399",
+    "#38BDF8",
+    "#94A3B8",
+]
+chartSequentialColors = [
+    "#042F2E",
+    "#134E4A",
+    "#115E59",
+    "#0F766E",
+    "#0D9488",
+    "#14B8A6",
+    "#2DD4BF",
+    "#5EEAD4",
+    "#99F6E4",
+    "#CCFBF1",
+]
+dataframeBorderColor = "#243449"
+dataframeHeaderBackgroundColor = "#14202F"
+dataframeHeaderTextColor = "#F1F5F9"
+
+[theme.dark.sidebar]
+backgroundColor = "#081019"
+secondaryBackgroundColor = "#101B2A"
+codeBackgroundColor = "#101B2A"
+textColor = "#E6EEF3"
+borderColor = "#1F3247"
+primaryColor = "#0F766E"
+linkColor = "#5EEAD4"
+
+[server]
+maxUploadSize = 15
+
+[client]
+# Keep the product UI clean; the Streamlit developer toolbar is not part of the app.
+toolbarMode = "minimal"
