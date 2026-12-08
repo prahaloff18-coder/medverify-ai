@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Runtime artefacts
+uploads/*
+!uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+cache/
+logs/
+*.log
+
+# Local databases (keep the shipped catalogue, ignore transient SQLite files)
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

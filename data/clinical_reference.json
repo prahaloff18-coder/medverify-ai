@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "purpose": "Conservative screening aids for MedVerify AI. These lists are not a substitute for a validated allergy, interaction or contraindication database.",
+    "limitations": "Class relationships and condition synonyms are used only to surface items for professional review. They do not establish cross-reactivity, contraindication or interaction.",
+    "source": "General drug-class and label terminology reference; verify against current product labelling and a pharmacist."
+  },
+  "allergy_classes": [
+    {
+      "class": "penicillins",
+      "members": [
+        "amoxicillin",
+        "ampicillin",
+        "penicillin",
+        "penicillin g",
+        "penicillin v",
+        "piperacillin",
+        "cloxacillin",
+        "flucloxacillin",
+        "dicloxacillin",
+        "oxacillin",
+        "nafcillin"
+      ],
+      "note": "Beta-lactam class. A reported penicillin allergy may be relevant to related antibiotics; cross-reactivity is not universal and requires clinical assessment."
+    },
+    {
+      "class": "cephalosporins",
+      "members": [
+        "cephalexin",
+        "cefazolin",
+        "cefuroxime",
+        "cefixime",
+        "ceftriaxone",
+        "cefotaxime",
+        "cefdinir",
+        "cefpodoxime",
+        "cefadroxil",
+        "ceftazidime",
+        "cefepime"
+      ],
+      "note": "Beta-lactam class. Potential cross-reactivity with penicillins is structure-dependent and requires clinical assessment."
+    },
+    {
+      "class": "nsaids",
+      "members": [
+        "ibuprofen",
+        "naproxen",
+        "diclofenac",
+        "aceclofenac",
+        "aspirin",
+        "indomethacin",
+        "ketorolac",
+        "piroxicam",
+        "mefenamic acid",
+        "nimesulide",
+        "etoricoxib",
+        "celecoxib"
+      ],
+      "note": "NSAID class. Patients may report class-related hypersensitivity; this is not a confirmed cross-reactivity prediction."
+    },
+    {
+      "class": "sulfonamides",
+      "members": [
+        "sulfamethoxazole",
+        "sulfasalazine",
+        "sulfadiazine",
+        "sulfacetamide"
+      ],
+      "note": "Sulfonamide class. Cross-reactivity between antibacterial and non-antibacterial sulfonamides is debated and requires clinical assessment."
+    }
+  ],
+  "condition_synonyms": {
+    "diabetes": ["diabetes", "diabetic", "hyperglycemia", "high blood sugar"],
+    "asthma": ["asthma", "bronchospasm", "reactive airway"],
+    "kidney disease": ["kidney", "renal", "nephropathy", "renal impairment", "kidney impairment"],
+    "liver disease": ["liver", "hepatic", "hepatitis", "cirrhosis", "hepatic impairment"],
+    "heart failure": ["heart failure", "congestive heart", "cardiac failure", "edema"],
+    "hypertension": ["hypertension", "high blood pressure"],
+    "peptic ulcer": ["peptic ulcer", "gastric ulcer", "duodenal ulcer", "gi bleed", "gastrointestinal bleeding"],
+    "glaucoma": ["glaucoma", "intraocular pressure"],
+    "pregnancy": ["pregnancy", "pregnant", "gestation"],
+    "breastfeeding": ["breastfeeding", "breast feeding", "lactation", "nursing"],
+    "epilepsy": ["epilepsy", "seizure", "convulsion"],
+    "bleeding disorder": ["bleeding disorder", "coagulopathy", "thrombocytopenia"],
+    "thyroid disease": ["thyroid", "hypothyroid", "hyperthyroid"]
+  },
+  "age_warning_patterns": [
+    {
+      "pattern": "children under (\\d+)",
+      "meaning": "label_age_restriction_pediatric"
+    },
+    {
+      "pattern": "pediatric patients? (?:under|younger than) (\\d+)",
+      "meaning": "label_age_restriction_pediatric"
+    },
+    {
+      "pattern": "adolescents? (?:under|younger than) (\\d+)",
+      "meaning": "label_age_restriction_adolescent"
+    },
+    {
+      "pattern": "geriatric",
+      "meaning": "label_geriatric_precaution"
+    }
+  ]
+}

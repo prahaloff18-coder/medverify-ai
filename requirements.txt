@@ -1,0 +1,26 @@
+# MedVerify AI runtime requirements
+# Python 3.11+ is recommended.
+
+# Web application
+streamlit>=1.36
+SQLAlchemy>=2.0
+pandas>=2.0
+python-dotenv>=1.0
+requests>=2.31
+
+# Catalogue matching and parsing
+rapidfuzz>=3.0
+
+# OCR pipeline (optional but required for image workflows)
+Pillow>=10.0
+opencv-python>=4.8
+easyocr>=1.7
+
+# PDF parsing for uploaded prescriptions
+PyMuPDF>=1.24
+
+# Local MedGemma inference (optional; the app falls back gracefully)
+litert-lm>=0.20
+
+# Tests
+pytest>=8.0

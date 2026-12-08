@@ -1,0 +1,401 @@
+"""The three verification workflows: manual, prescription image, package image."""
+
+from __future__ import annotations
+
+import html
+from typing import Any
+
+import streamlit as st
+
+from config import settings
+from database import repository
+from modules import medgemma_engine, prescription_ocr
+from modules.comparison import compare_medicines
+from modules.medicine_intelligence import get_medicine_details
+from modules.report_generator import generate_reports
+from modules.safety_engine import assess_safety
+from ui.comparison_view import render_comparison, render_product_card
+from ui.safety_view import render_safety
+from ui.theme import badge, safety_notice
+
+
+# ---------------------------------------------------------------------------
+# Medicine selection
+# ---------------------------------------------------------------------------
+
+def _perform_search(role: str, query: str) -> None:
+    st.session_state.pop(f"{role}_result", None)
+    if not query or not str(query).strip():
+        st.session_state[f"{role}_search"] = {
+            "status": "invalid_input",
+            "message": "Enter a medicine name.",
+        }
+        return
+    st.session_state[f"{role}_search"] = get_medicine_details(str(query).strip())
+
+
+def _candidate_label(candidate: dict[str, Any]) -> str:
+    return (
+        f"{candidate.get('brand_name')} | {candidate.get('manufacturer') or 'Unknown maker'} | "
+        f"{candidate.get('composition_text') or 'Composition unavailable'} | "
+        f"{candidate.get('match_type')} ({candidate.get('match_score')})"
+    )
+
+
+def _medicine_picker(role: str, label: str, placeholder: str) -> dict[str, Any] | None:
+    pending = st.session_state.pop(f"pending_{role}", None)
+    if pending:
+        st.session_state[f"{role}_query"] = pending
+        st.session_state[f"{role}_search"] = get_medicine_details(pending)
+        st.session_state.pop(f"{role}_result", None)
+
+    query = st.text_input(label, key=f"{role}_query", placeholder=placeholder)
+    if st.button("Search catalogue", key=f"{role}_search_btn", use_container_width=True):
+        _perform_search(role, query)
+
+    search = st.session_state.get(f"{role}_search")
+    if not search:
+        return None
+
+    status = search.get("status")
+    if status == "found":
+        st.session_state[f"{role}_result"] = search
+        render_product_card(search, label)
+        return search
+
+    if status == "invalid_input":
+        st.warning(search.get("message", "Invalid input."))
+        return None
+
+    candidates = search.get("candidates") or []
+    if status == "ambiguous":
+        st.warning(
+            "Multiple catalogue records match this name exactly. Select the correct "
+            "product before comparing."
+        )
+    elif candidates:
+        st.warning(
+            "No exact brand match. The candidates below are probable matches only; "
+            "confirm the correct product before comparing."
+        )
+    else:
+        st.error(
+            "No exact or probable match was found in the local catalogue. "
+            "Check the spelling or verify the product manually."
+        )
+        return None
+
+    if candidates:
+        index = st.selectbox(
+            "Candidate",
+            options=list(range(len(candidates))),
+            format_func=lambda position: _candidate_label(candidates[position]),
+            key=f"{role}_candidate",
+        )
+        if st.button("Confirm selected product", key=f"{role}_confirm_btn"):
+            chosen = candidates[index]
+            confirmed = get_medicine_details(
+                chosen.get("brand_name") or "", medicine_id=chosen.get("id")
+            )
+            st.session_state[f"{role}_search"] = confirmed
+            st.session_state[f"{role}_result"] = confirmed
+            st.rerun()
+    return st.session_state.get(f"{role}_result")
+
+
+# ---------------------------------------------------------------------------
+# OCR workflows
+# ---------------------------------------------------------------------------
+
+def _assign_to_role(role: str, brand: str) -> None:
+    st.session_state[f"pending_{role}"] = brand
+    st.rerun()
+
+
+def _render_extraction(extraction: dict[str, Any] | None) -> None:
+    if not extraction:
+        return
+    status = extraction.get("status")
+    st.caption(
+        f"Extraction status: {status} | Model: {extraction.get('model', 'Unknown')}. "
+        "Every extracted name must be confirmed against the catalogue."
+    )
+    if extraction.get("error"):
+        st.info(f"AI extraction note: {extraction['error']}")
+    medicines = extraction.get("medicines") or []
+    if not medicines:
+        st.warning(
+            "No medicine names could be extracted. Correct the OCR text and re-run "
+            "extraction, or search manually."
+        )
+        return
+
+    for index, item in enumerate(medicines):
+        brand = (
+            item.get("brand_name")
+            or item.get("medicine_name")
+            or item.get("name")
+            or ""
+        ).strip()
+        st.markdown(
+            f"<div class='mv-card' style='margin-bottom:.55rem;'>"
+            f"<b>{html.escape(brand or 'Unnamed extraction')}</b> "
+            f"{badge(html.escape(str(item.get('confidence') or 'unknown')), 'neutral')}<br/>"
+            f"<span class='mv-muted'>Composition: "
+            f"{html.escape(str(item.get('composition_text') or 'Not extracted'))}</span><br/>"
+            f"<span class='mv-muted'>Dosage form: "
+            f"{html.escape(str(item.get('dosage_form') or 'Unknown'))} | Strength: "
+            f"{html.escape(str(item.get('strength') or 'Unknown'))}</span>"
+            f"</div>",
+            unsafe_allow_html=True,
+        )
+        if brand:
+            col1, col2 = st.columns(2)
+            col1.button(
+                "Use as prescribed",
+                key=f"use_prescribed_{index}_{brand}",
+                use_container_width=True,
+                on_click=_assign_to_role,
+                args=("prescribed", brand),
+            )
+            col2.button(
+                "Use as alternative",
+                key=f"use_alternative_{index}_{brand}",
+                use_container_width=True,
+                on_click=_assign_to_role,
+                args=("alternative", brand),
+            )
+
+
+def _ocr_workflow(mode: str, key_prefix: str) -> None:
+    label = "prescription" if mode == "prescription" else "medicine package"
+    if mode == "prescription":
+        st.caption(
+            "Upload a prescription photo or PDF. The image is processed locally, then "
+            "the extracted text is structured by the local MedGemma model when available."
+        )
+        file_types = ["png", "jpg", "jpeg", "webp", "bmp", "tif", "tiff", "pdf"]
+    else:
+        st.caption(
+            "Upload a medicine package photo. This only reads visible text; it does not "
+            "verify authenticity, manufacturing quality or counterfeit status."
+        )
+        file_types = ["png", "jpg", "jpeg", "webp", "bmp", "tif", "tiff"]
+
+    uploaded = st.file_uploader(
+        f"Upload {label} image",
+        type=file_types,
+        key=f"{key_prefix}_uploader",
+    )
+    if uploaded is not None and uploaded.type and uploaded.type.startswith("image/"):
+        st.image(uploaded, caption="Uploaded image", use_container_width=True)
+
+    if uploaded is not None and st.button(
+        "Run OCR and extract", key=f"{key_prefix}_run_ocr", type="primary"
+    ):
+        data = uploaded.getvalue()
+        with st.spinner("Reading the image and extracting medicine text..."):
+            ocr = prescription_ocr.extract_text_from_bytes(data, uploaded.name)
+            st.session_state[f"{key_prefix}_ocr"] = ocr
+            st.session_state[f"{key_prefix}_extraction"] = None
+            if ocr.get("status") == "completed":
+                st.session_state[f"{key_prefix}_extraction"] = (
+                    medgemma_engine.extract_medicines_from_ocr(ocr.get("text", ""))
+                )
+
+    ocr = st.session_state.get(f"{key_prefix}_ocr")
+    if not ocr:
+        return
+
+    if ocr.get("status") != "completed":
+        st.error(ocr.get("message", "OCR did not produce readable text."))
+        if ocr.get("errors"):
+            st.caption("; ".join(str(error) for error in ocr["errors"]))
+        return
+
+    st.success(
+        f"OCR completed with average confidence {ocr.get('average_confidence')}. "
+        "Correct any errors before extraction."
+    )
+    corrected = st.text_area(
+        "OCR text (editable)",
+        value=ocr.get("text", ""),
+        height=180,
+        key=f"{key_prefix}_ocr_text",
+    )
+    if st.button("Extract medicines from corrected text", key=f"{key_prefix}_reextract"):
+        st.session_state[f"{key_prefix}_extraction"] = (
+            medgemma_engine.extract_medicines_from_ocr(corrected)
+        )
+        st.rerun()
+
+    _render_extraction(st.session_state.get(f"{key_prefix}_extraction"))
+
+
+# ---------------------------------------------------------------------------
+# Verification run
+# ---------------------------------------------------------------------------
+
+def _download_current(result: dict[str, Any], session_uuid: str) -> None:
+    reports = generate_reports(result, session_uuid)
+    col1, col2, col3 = st.columns(3)
+    col1.download_button(
+        "Download PDF report",
+        data=reports["pdf"],
+        file_name=f"medverify_{session_uuid}.pdf",
+        mime="application/pdf",
+        use_container_width=True,
+        key=f"current_pdf_{session_uuid}",
+    )
+    col2.download_button(
+        "Download JSON report",
+        data=reports["json"],
+        file_name=f"medverify_{session_uuid}.json",
+        mime="application/json",
+        use_container_width=True,
+        key=f"current_json_{session_uuid}",
+    )
+    col3.download_button(
+        "Download CSV report",
+        data=reports["csv"],
+        file_name=f"medverify_{session_uuid}.csv",
+        mime="text/csv",
+        use_container_width=True,
+        key=f"current_csv_{session_uuid}",
+    )
+
+
+def render_verification(patient: dict[str, Any]) -> None:
+    st.subheader("Medicine verification")
+    st.caption(
+        "Identify the prescribed product and the proposed alternative, then compare "
+        "attributes and screen against the patient profile. Verification is never "
+        "authorization for substitution."
+    )
+
+    workflow = st.radio(
+        "Workflow",
+        ["Manual verification", "Prescription image", "Medicine package image"],
+        horizontal=True,
+        key="workflow_select",
+    )
+
+    if workflow == "Prescription image":
+        _ocr_workflow("prescription", "rx")
+    elif workflow == "Medicine package image":
+        _ocr_workflow("package", "pkg")
+    else:
+        st.info(
+            "Enter both products manually. Exact catalogue matches are confirmed "
+            "automatically; probable candidates require an explicit confirmation."
+        )
+
+    st.divider()
+    st.markdown("### Products")
+    col1, col2 = st.columns(2)
+    with col1:
+        prescribed = _medicine_picker(
+            "prescribed", "Prescribed medicine", "Example: Advent 625"
+        )
+    with col2:
+        alternative = _medicine_picker(
+            "alternative", "Alternative medicine", "Example: Augmentin 625 Duo"
+        )
+
+    st.divider()
+    with st.expander("Screening options", expanded=False):
+        use_network = st.checkbox(
+            "Retrieve external label evidence (openFDA)",
+            value=settings.enable_network_evidence,
+            key="use_network_evidence",
+            help=(
+                "When disabled, screening uses only the patient profile and the local "
+                "catalogue. Missing evidence is reported as insufficient, never as safe."
+            ),
+        )
+        save_history = st.checkbox(
+            "Save this session to local history",
+            value=True,
+            key="save_history",
+            help=(
+                "The patient profile is not stored separately. Screening output is "
+                "saved locally so it can be reviewed later."
+            ),
+        )
+
+    ready = bool(prescribed and alternative)
+    if st.button(
+        "Verify and screen",
+        type="primary",
+        disabled=not ready,
+        use_container_width=True,
+    ):
+        comparison = compare_medicines(prescribed, alternative)
+        if comparison.get("status") != "compared":
+            st.error(comparison.get("message", "Comparison failed."))
+            return
+        with st.spinner("Screening against the patient profile and evidence sources..."):
+            safety = assess_safety(
+                comparison,
+                patient,
+                prescribed,
+                alternative,
+                allow_network=use_network,
+            )
+        result = {
+            "workflow": workflow,
+            "prescribed": prescribed,
+            "alternative": alternative,
+            "comparison": comparison,
+            "safety": safety,
+            "patient_data": patient,
+        }
+        st.session_state["current_result"] = result
+        if save_history:
+            stored = {key: value for key, value in result.items() if key != "patient_data"}
+            try:
+                saved = repository.save_verification_session(
+                    stored,
+                    workflow=workflow,
+                    patient_id=None,
+                )
+                st.session_state["last_saved"] = saved
+            except Exception as error:
+                st.session_state["last_saved"] = None
+                st.warning(f"The session could not be saved to history: {error}")
+        else:
+            st.session_state["last_saved"] = None
+
+    result = st.session_state.get("current_result")
+    if not result:
+        return
+
+    prescribed_result = result.get("prescribed") or {}
+    alternative_result = result.get("alternative") or {}
+    st.divider()
+    st.markdown("### Verification result")
+    card1, card2 = st.columns(2)
+    with card1:
+        render_product_card(prescribed_result, "Prescribed medicine")
+    with card2:
+        render_product_card(alternative_result, "Alternative medicine")
+
+    comparison = result.get("comparison") or {}
+    safety = result.get("safety") or {}
+    if comparison.get("status") == "compared":
+        render_comparison(comparison)
+    if safety:
+        render_safety(safety)
+
+    saved = st.session_state.get("last_saved")
+    session_uuid = (saved or {}).get("session_uuid") or "unsaved"
+    st.markdown("### Reports")
+    st.caption(
+        "Reports contain the current screening result. They are not a prescription "
+        "and must not be used to authorize substitution."
+    )
+    _download_current(result, session_uuid)
+    safety_notice(
+        "Do not start, stop, replace or change any medicine based on this report. "
+        "Consult the prescribing doctor or a registered pharmacist."
+    )

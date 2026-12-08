@@ -1,0 +1,103 @@
+"""Verification history and report downloads."""
+
+from __future__ import annotations
+
+import json
+from typing import Any
+
+import streamlit as st
+
+from database import repository
+from modules import report_generator
+from ui.comparison_view import render_comparison
+from ui.safety_view import render_safety
+
+
+def _downloads(result: dict[str, Any], session_uuid: str) -> None:
+    reports = report_generator.generate_reports(result, session_uuid)
+    col1, col2, col3 = st.columns(3)
+    col1.download_button(
+        "Download PDF",
+        data=reports["pdf"],
+        file_name=f"medverify_{session_uuid}.pdf",
+        mime="application/pdf",
+        use_container_width=True,
+        key=f"pdf_{session_uuid}",
+    )
+    col2.download_button(
+        "Download JSON",
+        data=reports["json"],
+        file_name=f"medverify_{session_uuid}.json",
+        mime="application/json",
+        use_container_width=True,
+        key=f"json_{session_uuid}",
+    )
+    col3.download_button(
+        "Download CSV",
+        data=reports["csv"],
+        file_name=f"medverify_{session_uuid}.csv",
+        mime="text/csv",
+        use_container_width=True,
+        key=f"csv_{session_uuid}",
+    )
+
+
+def render_history() -> None:
+    st.subheader("Verification history")
+    st.caption(
+        "History is stored locally. Patient-identifying free text is not logged by default."
+    )
+
+    try:
+        sessions = repository.list_sessions(limit=100)
+    except Exception as error:
+        st.error(f"Could not read verification history: {error}")
+        return
+
+    if not sessions:
+        st.info("No verification sessions have been saved yet.")
+        return
+
+    labels = {
+        item["session_uuid"]: (
+            f"{item.get('created_at', '')[:19]} | {item.get('prescribed') or '—'} → "
+            f"{item.get('alternative') or '—'} | {item.get('workflow')}"
+        )
+        for item in sessions
+    }
+    selected = st.selectbox(
+        "Saved sessions",
+        options=list(labels),
+        format_func=lambda key: labels[key],
+        key="history_session_select",
+    )
+    if not selected:
+        return
+
+    result = repository.get_session_result(selected)
+    if not result:
+        st.warning("The stored result for this session could not be loaded.")
+        return
+
+    _downloads(result, selected)
+    st.divider()
+
+    prescribed = result.get("prescribed") or {}
+    alternative = result.get("alternative") or {}
+    col1, col2 = st.columns(2)
+    with col1:
+        st.markdown(f"**Prescribed:** {prescribed.get('brand_name') or 'Unknown'}")
+        st.caption(prescribed.get("composition_text") or "")
+    with col2:
+        st.markdown(f"**Alternative:** {alternative.get('brand_name') or 'Unknown'}")
+        st.caption(alternative.get("composition_text") or "")
+
+    comparison = result.get("comparison") or {}
+    safety = result.get("safety") or {}
+    if comparison.get("status") == "compared":
+        render_comparison(comparison)
+    if safety:
+        render_safety(safety)
+
+    with st.expander("Raw stored result (JSON)"):
+        st.code(json.dumps(result, indent=2, default=str)[:20000], language="json")
