@@ -257,6 +257,35 @@ For a small internal pilot:
 streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 ```
 
+### Streamlit Community Cloud (hosted pilot)
+
+The repository is ready for Streamlit Community Cloud:
+
+1. Sign in at <https://share.streamlit.io> with the GitHub account that owns the
+   private repository.
+2. Choose **Create app**, then select `prahaloff18-coder/medverify-ai`, branch
+   `main`, and main file `app.py`.
+3. In **Advanced settings**, select **Python 3.11**.
+4. No secrets are required. openFDA, RxNorm and PubChem use public endpoints, and
+   the AI/OCR layers degrade gracefully when unavailable.
+5. Deploy. The first build installs PyTorch and EasyOCR, so it can take several
+   minutes.
+
+Hosted-build notes:
+
+- `packages.txt` installs the OpenCV system libraries.
+- The bundled catalogue (`data/medicines.csv` and `database/medicines.db`) is
+  included, so the catalogue seeds on first start.
+- Cloud storage is ephemeral: saved verification history resets when the app
+  restarts. Use PostgreSQL via `MEDVERIFY_DB_URL` for durable history.
+- The local MedGemma model file is not in the repository, so image extraction
+  uses OCR plus mandatory manual confirmation and the heuristic fallback. OCR
+  models download on first use.
+- There is no authentication layer; keep the app private or unlisted during a
+  pilot.
+- Serverless platforms such as Vercel are not supported: Streamlit needs a
+  long-lived WebSocket server and writable local storage.
+
 Before exposing the application beyond a trusted network:
 
 1. Put it behind HTTPS and an authenticating reverse proxy (for example IIS,
