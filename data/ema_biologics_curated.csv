@@ -1,0 +1,21 @@
+name,category,formulation,route,atc_code,source,status
+Adalimumab,Biologic (TNF inhibitor),Injection 40mg,Subcutaneous,L04AB04,EMA,approved
+Etanercept,Biologic (TNF inhibitor),Injection 50mg,Subcutaneous,L04AB01,EMA,approved
+Infliximab,Biologic (TNF inhibitor),Infusion 100mg,IV,L04AB02,EMA,approved
+Rituximab,Biologic (CD20),Infusion 500mg,IV,L01XC02,EMA,approved
+Trastuzumab,Biologic (HER2),Infusion 440mg,IV,L01XC03,EMA,approved
+Bevacizumab,Biologic (VEGF),Infusion 400mg,IV,L01XC07,EMA,approved
+Pembrolizumab,Biologic (PD-1),Infusion 100mg,IV,L01XC18,EMA,approved
+Nivolumab,Biologic (PD-1),Infusion 40mg,IV,L01XC17,EMA,approved
+Ipilimumab,Biologic (CTLA-4),Infusion 50mg,IV,L01XC11,EMA,approved
+Omalizumab,Biologic (IgE),Injection 150mg,Subcutaneous,R03DX05,EMA,approved
+Tocilizumab,Biologic (IL-6),Infusion 400mg,IV,L04AC07,EMA,approved
+Abatacept,Biologic (CTLA-4-Ig),Infusion 250mg,IV,L04AA24,EMA,approved
+Secukinumab,Biologic (IL-17A),Injection 150mg,Subcutaneous,L04AC10,EMA,approved
+Ustekinumab,Biologic (IL-12/23),Injection 45mg,Subcutaneous,L04AC05,EMA,approved
+Golimumab,Biologic (TNF inhibitor),Injection 50mg,Subcutaneous,L04AB06,EMA,approved
+Certolizumab,Biologic (TNF inhibitor),Injection 200mg,Subcutaneous,L04AB05,EMA,approved
+Denosumab,Biologic (RANKL),Injection 60mg,Subcutaneous,M05BB04,EMA,approved
+Eculizumab,Biologic (C5),Infusion 300mg,IV,L04AA25,EMA,approved
+Ravulizumab,Biologic (C5),Infusion 300mg,IV,L04AA34,EMA,approved
+Belimumab,Biologic (BAFF),Infusion 400mg,IV,L04AA27,EMA,approved

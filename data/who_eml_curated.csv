@@ -1,0 +1,68 @@
+name,category,formulation,route,atc_code,source,status
+Paracetamol,Analgesic,Tablet 500mg,Oral,N02BE01,WHO EML,essential
+Ibuprofen,NSAID,Tablet 400mg,Oral,M01AE01,WHO EML,essential
+Aspirin,Antiplatelet,Tablet 75mg,Oral,B01AC06,WHO EML,essential
+Morphine,Opioid analgesic,Injection 10mg/ml,Parenteral,N02AA01,WHO EML,essential
+Codeine,Opioid analgesic,Tablet 30mg,Oral,R05DA04,WHO EML,essential
+Tramadol,Opioid analgesic,Capsule 50mg,Oral,N02AX02,WHO EML,essential
+Diazepam,Anxiolytic,Tablet 5mg,Oral,N05BA01,WHO EML,essential
+Lorazepam,Anxiolytic,Tablet 1mg,Oral,N05BA06,WHO EML,essential
+Haloperidol,Antipsychotic,Tablet 5mg,Oral,N05AD01,WHO EML,essential
+Risperidone,Antipsychotic,Tablet 2mg,Oral,N05AX08,WHO EML,essential
+Amitriptyline,Antidepressant,Tablet 25mg,Oral,N06AA09,WHO EML,essential
+Fluoxetine,Antidepressant,Capsule 20mg,Oral,N06AB03,WHO EML,essential
+Sertraline,Antidepressant,Tablet 50mg,Oral,N06AB06,WHO EML,essential
+Carbamazepine,Anticonvulsant,Tablet 200mg,Oral,N03AF01,WHO EML,essential
+Valproic acid,Anticonvulsant,Tablet 500mg,Oral,N03AG01,WHO EML,essential
+Phenytoin,Anticonvulsant,Capsule 100mg,Oral,N03AB02,WHO EML,essential
+Levetiracetam,Anticonvulsant,Tablet 500mg,Oral,N03AX14,WHO EML,essential
+Insulin,Antidiabetic,Injection 100 IU/ml,Subcutaneous,A10AB,WHO EML,essential
+Metformin,Antidiabetic,Tablet 500mg,Oral,A10BA02,WHO EML,essential
+Glibenclamide,Antidiabetic,Tablet 5mg,Oral,A10BB01,WHO EML,essential
+Furosemide,Diuretic,Tablet 40mg,Oral,C03CA01,WHO EML,essential
+Hydrochlorothiazide,Diuretic,Tablet 25mg,Oral,C03AA03,WHO EML,essential
+Spironolactone,Diuretic,Tablet 25mg,Oral,C03DA01,WHO EML,essential
+Enalapril,ACE inhibitor,Tablet 10mg,Oral,C09AA02,WHO EML,essential
+Lisinopril,ACE inhibitor,Tablet 10mg,Oral,C09AA03,WHO EML,essential
+Amlodipine,Calcium channel blocker,Tablet 5mg,Oral,C08CA01,WHO EML,essential
+Losartan,ARB,Tablet 50mg,Oral,C09CA01,WHO EML,essential
+Atorvastatin,Statin,Tablet 20mg,Oral,C10AA05,WHO EML,essential
+Simvastatin,Statin,Tablet 20mg,Oral,C10AA01,WHO EML,essential
+Omeprazole,PPI,Capsule 20mg,Oral,A02BC01,WHO EML,essential
+Ranitidine,H2 blocker,Tablet 150mg,Oral,A02BA02,WHO EML,essential
+Amoxicillin,Antibiotic,Capsule 500mg,Oral,J01CA04,WHO EML,essential
+Ciprofloxacin,Antibiotic,Tablet 500mg,Oral,J01MA02,WHO EML,essential
+Azithromycin,Antibiotic,Tablet 500mg,Oral,J01FA10,WHO EML,essential
+Ceftriaxone,Antibiotic,Injection 1g,Parenteral,J01DD04,WHO EML,essential
+Doxycycline,Antibiotic,Capsule 100mg,Oral,J01AA02,WHO EML,essential
+Metronidazole,Antibiotic,Tablet 400mg,Oral,P01AB01,WHO EML,essential
+Albendazole,Anthelmintic,Tablet 400mg,Oral,P02CA03,WHO EML,essential
+Mebendazole,Anthelmintic,Tablet 100mg,Oral,P02CA01,WHO EML,essential
+Artemether+Lumefantrine,Antimalarial,Tablet 20/120mg,Oral,P01BF01,WHO EML,essential
+Chloroquine,Antimalarial,Tablet 150mg,Oral,P01BA01,WHO EML,essential
+Quinine,Antimalarial,Tablet 300mg,Oral,P01BC01,WHO EML,essential
+Rifampicin,Antitubercular,Capsule 150mg,Oral,J04AB02,WHO EML,essential
+Isoniazid,Antitubercular,Tablet 100mg,Oral,J04AC01,WHO EML,essential
+Pyrazinamide,Antitubercular,Tablet 500mg,Oral,J04AK01,WHO EML,essential
+Ethambutol,Antitubercular,Tablet 400mg,Oral,J04AK02,WHO EML,essential
+Streptomycin,Antitubercular,Injection 1g,Parenteral,J04AA01,WHO EML,essential
+Zidovudine,Antiretroviral,Capsule 250mg,Oral,J05AF01,WHO EML,essential
+Lamivudine,Antiretroviral,Tablet 150mg,Oral,J05AF05,WHO EML,essential
+Nevirapine,Antiretroviral,Tablet 200mg,Oral,J05AG01,WHO EML,essential
+Efavirenz,Antiretroviral,Tablet 600mg,Oral,J05AG03,WHO EML,essential
+Tenofovir,Antiretroviral,Tablet 300mg,Oral,J05AF07,WHO EML,essential
+Cotrimoxazole,Antibiotic,Tablet 480mg,Oral,J01EE01,WHO EML,essential
+Procaine benzylpenicillin,Antibiotic,Injection 1MU,Parenteral,J01CE09,WHO EML,essential
+Benzylpenicillin,Antibiotic,Injection 1MU,Parenteral,J01CE01,WHO EML,essential
+Gentamicin,Antibiotic,Injection 40mg/ml,Parenteral,J01GB03,WHO EML,essential
+Dexamethasone,Corticosteroid,Tablet 4mg,Oral,H02AB02,WHO EML,essential
+Prednisolone,Corticosteroid,Tablet 5mg,Oral,H02AB06,WHO EML,essential
+Hydrocortisone,Corticosteroid,Injection 100mg,Parenteral,H02AB09,WHO EML,essential
+Adrenaline,Emergency,Injection 1mg/ml,Parenteral,C01CA24,WHO EML,essential
+Atropine,Anticholinergic,Injection 1mg/ml,Parenteral,A03BA01,WHO EML,essential
+Folic acid,Vitamin,Tablet 5mg,Oral,B03BB01,WHO EML,essential
+Ferrous sulfate,Iron,Tablet 200mg,Oral,B03AA07,WHO EML,essential
+Vitamin A,Vitamin,Capsule 200000 IU,Oral,A11CA01,WHO EML,essential
+Vitamin D,Vitamin,Capsule 60000 IU,Oral,A11CC05,WHO EML,essential
+ORS,Rehydration,Powder for solution,Oral,A07CA,WHO EML,essential
+Zinc sulfate,Supplement,Tablet 20mg,Oral,A12CB01,WHO EML,essential
