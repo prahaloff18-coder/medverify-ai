@@ -252,3 +252,60 @@ class ReviewTask(Base):
     updated_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), default=utcnow, onupdate=utcnow
     )
+
+
+class Pharmacy(Base):
+    __tablename__ = "pharmacies"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    pharmacy_id: Mapped[str] = mapped_column(String(64), unique=True, index=True)
+    name: Mapped[str] = mapped_column(String(255), nullable=False)
+    chain: Mapped[str | None] = mapped_column(String(128))
+    address: Mapped[str | None] = mapped_column(Text)
+    city: Mapped[str | None] = mapped_column(String(128), index=True)
+    state: Mapped[str | None] = mapped_column(String(128), index=True)
+    pincode: Mapped[str | None] = mapped_column(String(10))
+    latitude: Mapped[float | None] = mapped_column(Float)
+    longitude: Mapped[float | None] = mapped_column(Float)
+    phone: Mapped[str | None] = mapped_column(String(32))
+    email: Mapped[str | None] = mapped_column(String(255))
+    is_24h: Mapped[bool] = mapped_column(Boolean, default=False)
+    has_delivery: Mapped[bool] = mapped_column(Boolean, default=False)
+    jan_aushadhi: Mapped[bool] = mapped_column(Boolean, default=False)
+    license_number: Mapped[str | None] = mapped_column(String(64))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+    prices: Mapped[list["PharmacyPrice"]] = relationship(
+        back_populates="pharmacy", cascade="all, delete-orphan"
+    )
+
+
+class PharmacyPrice(Base):
+    __tablename__ = "pharmacy_prices"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    pharmacy_id: Mapped[int] = mapped_column(ForeignKey("pharmacies.id"), index=True)
+    medicine_name: Mapped[str] = mapped_column(String(255), nullable=False, index=True)
+    form: Mapped[str | None] = mapped_column(String(64))
+    price_inr: Mapped[float | None] = mapped_column(Float)
+    mrp_inr: Mapped[float | None] = mapped_column(Float)
+    discount_percent: Mapped[float | None] = mapped_column(Float)
+    in_stock: Mapped[bool] = mapped_column(Boolean, default=True)
+    quantity_available: Mapped[int | None] = mapped_column(Integer)
+    last_updated: Mapped[str | None] = mapped_column(String(32))
+
+    pharmacy: Mapped[Pharmacy] = relationship(back_populates="prices")
+
+
+class WHOEssentialMedicine(Base):
+    __tablename__ = "who_essential_medicines"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    name: Mapped[str] = mapped_column(String(255), nullable=False, index=True)
+    category: Mapped[str | None] = mapped_column(String(255))
+    formulation: Mapped[str | None] = mapped_column(String(255))
+    strength: Mapped[str | None] = mapped_column(String(128))
+    route: Mapped[str | None] = mapped_column(String(64))
+    age_group: Mapped[str | None] = mapped_column(String(64))
+    notes: Mapped[str | None] = mapped_column(Text)
+    year: Mapped[int] = mapped_column(Integer, default=2023)

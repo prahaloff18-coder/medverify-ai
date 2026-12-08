@@ -14,10 +14,12 @@ import streamlit as st
 
 from config import DATA_PROVENANCE_WARNING, SAFETY_DISCLAIMER, settings
 from database.db import ensure_database
+from modules.auth import get_current_user, is_authenticated, login_user, logout_user, render_login_page, render_user_menu
 from ui import patient_profile, theme
 from ui.comparison_view import render_comparison
 from ui.dashboard_view import render_dashboard
 from ui.history_view import render_history
+from ui.pharmacy_view import render_pharmacy_page
 from ui.safety_view import render_safety
 from ui.settings_view import render_settings
 from ui.verification_view import render_verification
@@ -53,6 +55,11 @@ if not db_ready:
 def _sidebar() -> tuple[str, dict]:
     theme.sidebar_brand(settings.app_name, settings.app_version)
     st.sidebar.divider()
+
+    # User menu
+    render_user_menu()
+    st.sidebar.divider()
+
     page = st.sidebar.radio(
         "Navigation",
         [
@@ -60,6 +67,7 @@ def _sidebar() -> tuple[str, dict]:
             "Verification",
             "Comparison",
             "Safety report",
+            "Pharmacies",
             "History",
             "Settings",
         ],
@@ -71,6 +79,11 @@ def _sidebar() -> tuple[str, dict]:
     st.sidebar.caption(SAFETY_DISCLAIMER)
     return page, patient
 
+
+# Check authentication
+if not is_authenticated():
+    render_login_page()
+    st.stop()
 
 page, patient = _sidebar()
 
@@ -128,6 +141,14 @@ elif page == "Safety report":
 
         st.divider()
         st.caption(DATA_PROVENANCE_WARNING)
+
+elif page == "Pharmacies":
+    theme.hero(
+        "Pharmacy Finder & Price Comparison",
+        "Find pharmacies near you and compare medicine prices across chains.",
+        eyebrow="Pharmacies",
+    )
+    render_pharmacy_page()
 
 elif page == "History":
     theme.hero(

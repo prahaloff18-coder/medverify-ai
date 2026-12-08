@@ -333,17 +333,28 @@ def assess_safety(
     attribute_coverage = calculate_evidence_coverage(comparison, patient_data)
     source_coverage = _evidence_coverage(evidence_list)
 
+    # Calculate a risk confidence score based on evidence and findings
+    # This is NOT a probability of safety - it's a confidence metric for the screening result
+    risk_confidence = _calculate_risk_confidence(
+        attribute_coverage, source_coverage, mismatches, high_priority,
+        review_findings, evidence_status, module_insufficient
+    )
+
     return {
         "status": status,
         "screening_classification": screening_classification,
         "classification": classification,
         "safety_probability": None,
+        "risk_confidence_score": risk_confidence["score"],
+        "risk_confidence_level": risk_confidence["level"],
+        "risk_confidence_explanation": risk_confidence["explanation"],
         "safety_evidence_coverage": attribute_coverage,
         "attribute_evidence_coverage": attribute_coverage,
         "source_evidence_coverage": source_coverage,
         "score_explanation": (
             "Evidence coverage measures available screening information. It is NOT a "
-            "probability of safety."
+            "probability of safety. The risk confidence score reflects the completeness "
+            "of the screening data, not clinical safety."
         ),
         "prescribed_medicine": prescribed.get("brand_name") or prescribed.get("brand"),
         "alternative_medicine": alternative.get("brand_name") or alternative.get("brand"),
@@ -424,3 +435,64 @@ def _collect_adverse_reactions(evidence: list[dict[str, Any]]) -> list[dict[str,
                     }
                 )
     return reactions
+
+
+def _calculate_risk_confidence(
+    attribute_coverage: int,
+    source_coverage: dict[str, Any],
+    mismatches: list[dict[str, Any]],
+    high_priority: bool,
+    review_findings: list[dict[str, Any]],
+    evidence_status: str,
+    module_insufficient: bool,
+) -> dict[str, Any]:
+    """Calculate a risk confidence score based on screening completeness.
+    
+    This is NOT a probability of safety. It reflects how complete the screening data is.
+    Higher score = more complete screening data available.
+    """
+    # Base score from attribute coverage (0-100)
+    score = attribute_coverage * 0.4
+    
+    # Add source evidence coverage (0-100)
+    score += source_coverage.get("percent", 0) * 0.3
+    
+    # Penalize for mismatches and high-priority findings
+    if mismatches:
+        score -= len(mismatches) * 15
+    if high_priority:
+        score -= 25
+    if review_findings:
+        score -= len(review_findings) * 5
+    
+    # Penalize for insufficient evidence
+    if evidence_status in {"unavailable", "disabled"}:
+        score -= 20
+    elif evidence_status == "partial":
+        score -= 10
+    
+    if module_insufficient:
+        score -= 10
+    
+    # Clamp to 0-100
+    score = max(0, min(100, round(score)))
+    
+    # Determine level
+    if score >= 80:
+        level = "HIGH"
+        explanation = "Screening data is comprehensive. Most attributes and evidence sources were checked."
+    elif score >= 60:
+        level = "MODERATE"
+        explanation = "Screening data is reasonably complete. Some attributes or evidence sources could not be verified."
+    elif score >= 40:
+        level = "LOW"
+        explanation = "Screening data has significant gaps. Multiple attributes or evidence sources are missing."
+    else:
+        level = "VERY_LOW"
+        explanation = "Screening data is very limited. Most attributes and evidence sources could not be verified."
+    
+    return {
+        "score": score,
+        "level": level,
+        "explanation": explanation,
+    }

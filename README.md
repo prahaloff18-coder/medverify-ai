@@ -257,6 +257,25 @@ For a small internal pilot:
 streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 ```
 
+### Hugging Face Spaces (recommended for the full app)
+
+Hugging Face Spaces runs the Docker image with 16 GB RAM on the free CPU tier,
+which is enough for PyTorch, EasyOCR and the full image workflows.
+
+One-command deployment (creates the Space if it does not exist):
+
+```powershell
+$env:HF_TOKEN = "hf_..."   # huggingface.co/settings/tokens, write scope
+.\scripts\deploy_hf_space.ps1 -Space "<username>/medverify-ai"
+```
+
+The Space is private by default; add `-Public` to make it public. The first
+Docker build installs PyTorch/EasyOCR and can take 5-15 minutes.
+
+Manual alternative: create a Space with the **Docker** SDK, copy
+`space/README.md` over the Space README, then push this repository to the Space
+git remote.
+
 ### Streamlit Community Cloud (hosted pilot)
 
 The repository is ready for Streamlit Community Cloud:

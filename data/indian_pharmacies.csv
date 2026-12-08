@@ -1,0 +1,501 @@
+pharmacy_id,name,chain,address,city,state,pincode,latitude,longitude,phone,email,is_24h,has_delivery,jan_aushadhi,license_number
+PH00001,Wellness Forever Hyderabad 1,Wellness Forever,236 Anna Nagar,Hyderabad,Telangana,917313,17.406006,78.397239,+91-9572080795,wellnessforever0@pharmacy.in,True,False,False,DL-14473-620
+PH00002,Apollo Pharmacy Jaipur 2,Apollo Pharmacy,330 Indiranagar,Jaipur,Rajasthan,898768,26.888724,75.828291,+91-7042351642,apollopharmacy1@pharmacy.in,False,True,False,DL-55452-803
+PH00003,Medlife Kolkata 3,Medlife,424 Nehru Place,Kolkata,West Bengal,793190,22.601587,88.443831,+91-7277572769,medlife2@pharmacy.in,True,False,False,DL-18022-820
+PH00004,Medlife Mumbai 4,Medlife,296 Koramangala,Mumbai,Maharashtra,625003,19.110819,72.807354,+91-7267415279,medlife3@pharmacy.in,False,True,False,DL-22572-196
+PH00005,MedPlus Hyderabad 5,MedPlus,45 Koramangala,Hyderabad,Telangana,981082,17.422498,78.491883,+91-9585087512,medplus4@pharmacy.in,True,True,False,DL-33967-824
+PH00006,CareOnGo Mumbai 6,CareOnGo,386 Park Street,Mumbai,Maharashtra,950540,19.164579,72.851483,+91-7929806529,careongo5@pharmacy.in,False,False,False,DL-55283-109
+PH00007,CareOnGo Ahmedabad 7,CareOnGo,278 Anna Nagar,Ahmedabad,Gujarat,219132,22.992077,72.667284,+91-9348956091,careongo6@pharmacy.in,False,False,False,DL-24639-396
+PH00008,CareOnGo Ahmedabad 8,CareOnGo,202 Indiranagar,Ahmedabad,Gujarat,161239,23.084684,72.58476,+91-7980274164,careongo7@pharmacy.in,False,True,False,DL-40900-144
+PH00009,Jan Aushadhi Kendra Delhi 9,Jan Aushadhi Kendra,400 MG Road,Delhi,Delhi,630873,28.624028,77.026033,+91-8054023855,janaushadhikendra8@pharmacy.in,False,False,True,DL-49440-751
+PH00010,Hospital Pharmacy Mumbai 10,Hospital Pharmacy,267 MG Road,Mumbai,Maharashtra,896553,19.115723,72.964528,+91-9681755982,hospitalpharmacy9@pharmacy.in,False,False,False,DL-97925-934
+PH00011,MedPlus Pune 11,MedPlus,15 Park Street,Pune,Maharashtra,648185,18.484873,73.883782,+91-7782962825,medplus10@pharmacy.in,True,True,False,DL-17824-261
+PH00012,Local Pharmacy Delhi 12,Local Pharmacy,72 Jubilee Hills,Delhi,Delhi,397173,28.695843,77.19198,+91-7545517361,localpharmacy11@pharmacy.in,False,False,False,DL-55496-337
+PH00013,Myra Medicines Lucknow 13,Myra Medicines,18 Indiranagar,Lucknow,Uttar Pradesh,527663,26.807806,80.976992,+91-8252454075,myramedicines12@pharmacy.in,False,True,False,DL-22919-535
+PH00014,1mg Delhi 14,1mg,186 Koramangala,Delhi,Delhi,650952,28.760869,77.030852,+91-8386955737,1mg13@pharmacy.in,True,True,False,DL-50566-948
+PH00015,Medlife Chennai 15,Medlife,146 Park Street,Chennai,Tamil Nadu,593118,13.041114,80.206792,+91-9281030958,medlife14@pharmacy.in,True,False,False,DL-98584-437
+PH00016,Netmeds Pune 16,Netmeds,232 Nehru Place,Pune,Maharashtra,749839,18.537578,73.791562,+91-7909037970,netmeds15@pharmacy.in,True,True,False,DL-17768-171
+PH00017,MedPlus Bangalore 17,MedPlus,426 Jubilee Hills,Bangalore,Karnataka,249264,12.908584,77.623454,+91-8706587632,medplus16@pharmacy.in,True,True,False,DL-51299-806
+PH00018,Medlife Mumbai 18,Medlife,327 Jubilee Hills,Mumbai,Maharashtra,894297,19.156219,72.850578,+91-9018195043,medlife17@pharmacy.in,False,True,False,DL-58036-309
+PH00019,Local Pharmacy Bangalore 19,Local Pharmacy,51 T Nagar,Bangalore,Karnataka,804816,12.911271,77.630653,+91-9383016961,localpharmacy18@pharmacy.in,True,True,False,DL-41005-113
+PH00020,PharmEasy Lucknow 20,PharmEasy,111 Nehru Place,Lucknow,Uttar Pradesh,460807,26.930189,80.990196,+91-7777722634,pharmeasy19@pharmacy.in,True,False,False,DL-30204-976
+PH00021,Hospital Pharmacy Delhi 21,Hospital Pharmacy,383 Anna Nagar,Delhi,Delhi,679406,28.782845,77.052966,+91-7171603756,hospitalpharmacy20@pharmacy.in,True,True,False,DL-65926-501
+PH00022,Truemeds Lucknow 22,Truemeds,414 Indiranagar,Lucknow,Uttar Pradesh,367054,26.77602,80.872692,+91-7765022323,truemeds21@pharmacy.in,True,False,False,DL-77400-379
+PH00023,Hospital Pharmacy Hyderabad 23,Hospital Pharmacy,206 Park Street,Hyderabad,Telangana,488208,17.359506,78.472343,+91-9846817392,hospitalpharmacy22@pharmacy.in,False,True,False,DL-74319-718
+PH00024,CareOnGo Kolkata 24,CareOnGo,46 MG Road,Kolkata,West Bengal,130656,22.603984,88.265549,+91-8303565331,careongo23@pharmacy.in,True,False,False,DL-67718-473
+PH00025,PharmEasy Mumbai 25,PharmEasy,354 T Nagar,Mumbai,Maharashtra,507058,19.069419,72.951436,+91-7470060876,pharmeasy24@pharmacy.in,False,True,False,DL-22242-948
+PH00026,Medlife Pune 26,Medlife,64 Koramangala,Pune,Maharashtra,347990,18.518364,73.914038,+91-9701069308,medlife25@pharmacy.in,False,False,False,DL-33987-329
+PH00027,MedPlus Jaipur 27,MedPlus,354 Jubilee Hills,Jaipur,Rajasthan,702260,26.89503,75.830979,+91-8371342945,medplus26@pharmacy.in,False,False,False,DL-63716-184
+PH00028,CareOnGo Ahmedabad 28,CareOnGo,80 Indiranagar,Ahmedabad,Gujarat,929302,23.014595,72.538124,+91-7521349025,careongo27@pharmacy.in,True,False,False,DL-38174-685
+PH00029,Apollo Pharmacy Bangalore 29,Apollo Pharmacy,480 Brigade Road,Bangalore,Karnataka,834400,13.056222,77.515269,+91-8414422150,apollopharmacy28@pharmacy.in,True,True,False,DL-14736-138
+PH00030,Medlife Delhi 30,Medlife,66 Indiranagar,Delhi,Delhi,954234,28.771709,77.131461,+91-9678266555,medlife29@pharmacy.in,True,True,False,DL-54615-673
+PH00031,CareOnGo Hyderabad 31,CareOnGo,260 Banjara Hills,Hyderabad,Telangana,619352,17.384518,78.46814,+91-7886466307,careongo30@pharmacy.in,True,False,False,DL-94651-321
+PH00032,1mg Pune 32,1mg,162 Anna Nagar,Pune,Maharashtra,952684,18.480049,73.860397,+91-9834200718,1mg31@pharmacy.in,True,False,False,DL-24916-168
+PH00033,Myra Medicines Jaipur 33,Myra Medicines,407 T Nagar,Jaipur,Rajasthan,607793,26.909813,75.778268,+91-7279594438,myramedicines32@pharmacy.in,False,False,False,DL-60579-461
+PH00034,Apollo Pharmacy Bangalore 34,Apollo Pharmacy,59 T Nagar,Bangalore,Karnataka,172439,13.044099,77.522209,+91-9285495191,apollopharmacy33@pharmacy.in,False,False,False,DL-18137-724
+PH00035,Medlife Mumbai 35,Medlife,187 Indiranagar,Mumbai,Maharashtra,395229,19.150944,72.966437,+91-9294909061,medlife34@pharmacy.in,True,True,False,DL-56835-940
+PH00036,Apollo Pharmacy Mumbai 36,Apollo Pharmacy,271 Banjara Hills,Mumbai,Maharashtra,487935,18.980634,72.801761,+91-8701057717,apollopharmacy35@pharmacy.in,False,True,False,DL-16953-477
+PH00037,Apollo Pharmacy Lucknow 37,Apollo Pharmacy,104 Jubilee Hills,Lucknow,Uttar Pradesh,216684,26.848118,80.912331,+91-9082096034,apollopharmacy36@pharmacy.in,True,False,False,DL-31396-956
+PH00038,Myra Medicines Lucknow 38,Myra Medicines,242 Park Street,Lucknow,Uttar Pradesh,867086,26.79048,80.883085,+91-8968239513,myramedicines37@pharmacy.in,True,False,False,DL-55508-728
+PH00039,CareOnGo Ahmedabad 39,CareOnGo,489 Brigade Road,Ahmedabad,Gujarat,851267,22.985559,72.492744,+91-8177231814,careongo38@pharmacy.in,False,False,False,DL-16167-699
+PH00040,Netmeds Mumbai 40,Netmeds,384 Park Street,Mumbai,Maharashtra,202167,19.059113,72.850004,+91-9515404465,netmeds39@pharmacy.in,True,True,False,DL-74108-601
+PH00041,Jan Aushadhi Kendra Pune 41,Jan Aushadhi Kendra,226 Koramangala,Pune,Maharashtra,356626,18.530697,73.906796,+91-8283405876,janaushadhikendra40@pharmacy.in,True,True,True,DL-44962-220
+PH00042,Myra Medicines Pune 42,Myra Medicines,421 Banjara Hills,Pune,Maharashtra,749848,18.4617,73.924573,+91-9785927583,myramedicines41@pharmacy.in,False,True,False,DL-37097-431
+PH00043,Local Pharmacy Pune 43,Local Pharmacy,75 Indiranagar,Pune,Maharashtra,385103,18.497316,73.790645,+91-9782808288,localpharmacy42@pharmacy.in,True,True,False,DL-64704-440
+PH00044,Wellness Forever Lucknow 44,Wellness Forever,391 Nehru Place,Lucknow,Uttar Pradesh,830622,26.895671,80.901248,+91-7817251470,wellnessforever43@pharmacy.in,False,False,False,DL-84972-798
+PH00045,Apollo Pharmacy Hyderabad 45,Apollo Pharmacy,3 Nehru Place,Hyderabad,Telangana,676856,17.447748,78.565083,+91-7272224796,apollopharmacy44@pharmacy.in,False,True,False,DL-78349-721
+PH00046,Myra Medicines Lucknow 46,Myra Medicines,11 Anna Nagar,Lucknow,Uttar Pradesh,400511,26.749665,81.030634,+91-8980472301,myramedicines45@pharmacy.in,False,True,False,DL-19921-984
+PH00047,Hospital Pharmacy Lucknow 47,Hospital Pharmacy,134 Indiranagar,Lucknow,Uttar Pradesh,878936,26.768786,80.921233,+91-9702842847,hospitalpharmacy46@pharmacy.in,True,True,False,DL-58742-475
+PH00048,Jan Aushadhi Kendra Jaipur 48,Jan Aushadhi Kendra,353 Brigade Road,Jaipur,Rajasthan,449591,26.82977,75.78134,+91-8509873495,janaushadhikendra47@pharmacy.in,True,False,True,DL-74650-584
+PH00049,Medlife Jaipur 49,Medlife,326 T Nagar,Jaipur,Rajasthan,823636,26.951876,75.873958,+91-8562132164,medlife48@pharmacy.in,False,True,False,DL-80776-160
+PH00050,Truemeds Lucknow 50,Truemeds,333 MG Road,Lucknow,Uttar Pradesh,922664,26.761731,80.946281,+91-9508005140,truemeds49@pharmacy.in,False,False,False,DL-16571-183
+PH00051,Wellness Forever Ahmedabad 1,Wellness Forever,263 T Nagar,Ahmedabad,Gujarat,848059,22.927878,72.593099,+91-9878543714,wellnessforever50@pharmacy.in,False,True,False,DL-79186-732
+PH00052,CareOnGo Kolkata 2,CareOnGo,5 Banjara Hills,Kolkata,West Bengal,850970,22.567827,88.27763,+91-8939598101,careongo51@pharmacy.in,True,True,False,DL-18867-884
+PH00053,Jan Aushadhi Kendra Mumbai 3,Jan Aushadhi Kendra,443 MG Road,Mumbai,Maharashtra,957203,19.041178,72.822377,+91-9501678918,janaushadhikendra52@pharmacy.in,True,True,True,DL-36182-594
+PH00054,Jan Aushadhi Kendra Lucknow 4,Jan Aushadhi Kendra,416 Jubilee Hills,Lucknow,Uttar Pradesh,770439,26.758971,80.982808,+91-8684255787,janaushadhikendra53@pharmacy.in,False,False,True,DL-21253-598
+PH00055,CareOnGo Pune 5,CareOnGo,171 Koramangala,Pune,Maharashtra,183031,18.460496,73.803808,+91-7177588175,careongo54@pharmacy.in,True,True,False,DL-88895-929
+PH00056,CareOnGo Ahmedabad 6,CareOnGo,331 Anna Nagar,Ahmedabad,Gujarat,570190,22.966904,72.595806,+91-7676551025,careongo55@pharmacy.in,True,True,False,DL-44259-192
+PH00057,Truemeds Kolkata 7,Truemeds,368 Nehru Place,Kolkata,West Bengal,329838,22.515239,88.268233,+91-7774614354,truemeds56@pharmacy.in,True,False,False,DL-43058-798
+PH00058,Local Pharmacy Pune 8,Local Pharmacy,312 Nehru Place,Pune,Maharashtra,857795,18.449131,73.797308,+91-7768004573,localpharmacy57@pharmacy.in,True,True,False,DL-86445-946
+PH00059,Local Pharmacy Hyderabad 9,Local Pharmacy,172 Nehru Place,Hyderabad,Telangana,687373,17.294795,78.389728,+91-9269562551,localpharmacy58@pharmacy.in,False,True,False,DL-98872-331
+PH00060,Jan Aushadhi Kendra Hyderabad 10,Jan Aushadhi Kendra,110 Brigade Road,Hyderabad,Telangana,657897,17.470134,78.490094,+91-8252865380,janaushadhikendra59@pharmacy.in,False,True,True,DL-59446-752
+PH00061,MedPlus Chennai 11,MedPlus,350 Jubilee Hills,Chennai,Tamil Nadu,282610,12.986429,80.338355,+91-9470785100,medplus60@pharmacy.in,False,False,False,DL-70815-763
+PH00062,Wellness Forever Pune 12,Wellness Forever,129 Koramangala,Pune,Maharashtra,797397,18.620319,73.825968,+91-7057070949,wellnessforever61@pharmacy.in,False,True,False,DL-10681-238
+PH00063,CareOnGo Pune 13,CareOnGo,93 MG Road,Pune,Maharashtra,982804,18.46494,73.86962,+91-7713500876,careongo62@pharmacy.in,True,True,False,DL-57072-489
+PH00064,Jan Aushadhi Kendra Pune 14,Jan Aushadhi Kendra,10 Nehru Place,Pune,Maharashtra,852783,18.567232,73.802278,+91-7194099011,janaushadhikendra63@pharmacy.in,True,True,True,DL-56934-154
+PH00065,MedPlus Pune 15,MedPlus,155 Jubilee Hills,Pune,Maharashtra,695231,18.570881,73.915174,+91-9955031298,medplus64@pharmacy.in,True,False,False,DL-98024-419
+PH00066,1mg Lucknow 16,1mg,385 Jubilee Hills,Lucknow,Uttar Pradesh,634724,26.875802,80.869376,+91-9305638754,1mg65@pharmacy.in,False,False,False,DL-91875-764
+PH00067,PharmEasy Delhi 17,PharmEasy,95 Jubilee Hills,Delhi,Delhi,514711,28.659162,77.068945,+91-7017772600,pharmeasy66@pharmacy.in,False,False,False,DL-39709-969
+PH00068,Truemeds Jaipur 18,Truemeds,18 Koramangala,Jaipur,Rajasthan,305867,26.891419,75.719953,+91-8893671402,truemeds67@pharmacy.in,False,False,False,DL-37599-128
+PH00069,Medlife Delhi 19,Medlife,96 T Nagar,Delhi,Delhi,698252,28.794824,77.012388,+91-7711943026,medlife68@pharmacy.in,False,True,False,DL-46501-917
+PH00070,Medlife Lucknow 20,Medlife,321 Anna Nagar,Lucknow,Uttar Pradesh,966138,26.872588,80.983916,+91-8936941493,medlife69@pharmacy.in,True,False,False,DL-88339-987
+PH00071,Jan Aushadhi Kendra Jaipur 21,Jan Aushadhi Kendra,410 T Nagar,Jaipur,Rajasthan,402425,26.895867,75.694613,+91-9521732987,janaushadhikendra70@pharmacy.in,True,False,True,DL-74545-744
+PH00072,Local Pharmacy Lucknow 22,Local Pharmacy,302 Banjara Hills,Lucknow,Uttar Pradesh,716894,26.836597,81.005141,+91-9886593512,localpharmacy71@pharmacy.in,False,True,False,DL-22847-586
+PH00073,Medlife Jaipur 23,Medlife,252 Koramangala,Jaipur,Rajasthan,503817,26.843595,75.800409,+91-9374127081,medlife72@pharmacy.in,False,False,False,DL-32393-710
+PH00074,Hospital Pharmacy Ahmedabad 24,Hospital Pharmacy,82 Nehru Place,Ahmedabad,Gujarat,527041,22.994957,72.492842,+91-7206459201,hospitalpharmacy73@pharmacy.in,False,False,False,DL-32697-842
+PH00075,Truemeds Delhi 25,Truemeds,13 Indiranagar,Delhi,Delhi,524890,28.624169,77.099808,+91-8809522428,truemeds74@pharmacy.in,False,False,False,DL-47067-923
+PH00076,Netmeds Kolkata 26,Netmeds,296 Koramangala,Kolkata,West Bengal,149472,22.483261,88.32926,+91-9908069007,netmeds75@pharmacy.in,True,True,False,DL-88912-586
+PH00077,MedPlus Jaipur 27,MedPlus,114 Nehru Place,Jaipur,Rajasthan,799023,26.850271,75.791474,+91-7824009008,medplus76@pharmacy.in,False,False,False,DL-96896-304
+PH00078,Wellness Forever Kolkata 28,Wellness Forever,145 MG Road,Kolkata,West Bengal,867648,22.618641,88.359642,+91-9173205362,wellnessforever77@pharmacy.in,False,False,False,DL-53232-284
+PH00079,MedPlus Kolkata 29,MedPlus,337 Brigade Road,Kolkata,West Bengal,976579,22.512469,88.272836,+91-8134372998,medplus78@pharmacy.in,False,False,False,DL-31217-538
+PH00080,MedPlus Mumbai 30,MedPlus,34 MG Road,Mumbai,Maharashtra,954010,19.044171,72.924609,+91-8561860736,medplus79@pharmacy.in,False,False,False,DL-62288-788
+PH00081,MedPlus Ahmedabad 31,MedPlus,197 Nehru Place,Ahmedabad,Gujarat,619899,23.055564,72.54579,+91-8305950024,medplus80@pharmacy.in,True,True,False,DL-35380-874
+PH00082,Local Pharmacy Kolkata 32,Local Pharmacy,307 Nehru Place,Kolkata,West Bengal,690026,22.535952,88.405435,+91-9333338950,localpharmacy81@pharmacy.in,True,False,False,DL-82218-920
+PH00083,Hospital Pharmacy Bangalore 33,Hospital Pharmacy,346 Koramangala,Bangalore,Karnataka,901312,12.934624,77.498013,+91-9469827818,hospitalpharmacy82@pharmacy.in,True,True,False,DL-82034-629
+PH00084,Truemeds Pune 34,Truemeds,173 Anna Nagar,Pune,Maharashtra,480725,18.493188,73.903535,+91-9646695784,truemeds83@pharmacy.in,False,False,False,DL-57082-466
+PH00085,Apollo Pharmacy Chennai 35,Apollo Pharmacy,143 T Nagar,Chennai,Tamil Nadu,271138,12.99609,80.318108,+91-9472036707,apollopharmacy84@pharmacy.in,True,False,False,DL-44552-996
+PH00086,Apollo Pharmacy Mumbai 36,Apollo Pharmacy,182 Koramangala,Mumbai,Maharashtra,691720,19.139498,72.867408,+91-9002305454,apollopharmacy85@pharmacy.in,True,False,False,DL-50766-769
+PH00087,PharmEasy Kolkata 37,PharmEasy,414 Koramangala,Kolkata,West Bengal,475343,22.596088,88.276124,+91-8608916561,pharmeasy86@pharmacy.in,True,True,False,DL-86021-977
+PH00088,Jan Aushadhi Kendra Bangalore 38,Jan Aushadhi Kendra,249 T Nagar,Bangalore,Karnataka,789657,12.942785,77.522076,+91-7460632735,janaushadhikendra87@pharmacy.in,False,False,True,DL-34603-378
+PH00089,Apollo Pharmacy Lucknow 39,Apollo Pharmacy,49 Nehru Place,Lucknow,Uttar Pradesh,928276,26.836129,80.967895,+91-9859671156,apollopharmacy88@pharmacy.in,False,True,False,DL-61148-203
+PH00090,PharmEasy Chennai 40,PharmEasy,377 Koramangala,Chennai,Tamil Nadu,613545,13.007371,80.225523,+91-7322298251,pharmeasy89@pharmacy.in,False,True,False,DL-56649-539
+PH00091,Truemeds Mumbai 41,Truemeds,21 Koramangala,Mumbai,Maharashtra,861281,19.02585,72.82104,+91-8897649807,truemeds90@pharmacy.in,False,True,False,DL-26929-498
+PH00092,PharmEasy Ahmedabad 42,PharmEasy,495 Anna Nagar,Ahmedabad,Gujarat,510416,22.978479,72.562477,+91-8019048613,pharmeasy91@pharmacy.in,True,False,False,DL-82183-163
+PH00093,CareOnGo Bangalore 43,CareOnGo,97 Brigade Road,Bangalore,Karnataka,182115,13.018455,77.620718,+91-8463018799,careongo92@pharmacy.in,True,False,False,DL-94900-778
+PH00094,Medlife Bangalore 44,Medlife,229 Nehru Place,Bangalore,Karnataka,135011,12.983839,77.583341,+91-8398895773,medlife93@pharmacy.in,False,True,False,DL-84481-623
+PH00095,MedPlus Pune 45,MedPlus,375 MG Road,Pune,Maharashtra,396363,18.537409,73.878797,+91-9513893186,medplus94@pharmacy.in,True,False,False,DL-46806-301
+PH00096,Medlife Hyderabad 46,Medlife,402 Banjara Hills,Hyderabad,Telangana,163301,17.333042,78.469022,+91-7059254862,medlife95@pharmacy.in,True,False,False,DL-30166-906
+PH00097,MedPlus Mumbai 47,MedPlus,289 Nehru Place,Mumbai,Maharashtra,159154,19.055105,72.893598,+91-8293884629,medplus96@pharmacy.in,True,False,False,DL-28083-950
+PH00098,1mg Kolkata 48,1mg,355 Jubilee Hills,Kolkata,West Bengal,453064,22.63075,88.287947,+91-9117147793,1mg97@pharmacy.in,True,True,False,DL-27312-112
+PH00099,CareOnGo Ahmedabad 49,CareOnGo,500 T Nagar,Ahmedabad,Gujarat,563862,22.950567,72.585676,+91-8107392546,careongo98@pharmacy.in,False,False,False,DL-73400-731
+PH00100,Jan Aushadhi Kendra Pune 50,Jan Aushadhi Kendra,351 Indiranagar,Pune,Maharashtra,382350,18.448245,73.900664,+91-9425448675,janaushadhikendra99@pharmacy.in,True,True,True,DL-78239-405
+PH00101,Netmeds Chennai 1,Netmeds,54 Park Street,Chennai,Tamil Nadu,769722,13.067021,80.219855,+91-7441183476,netmeds100@pharmacy.in,True,False,False,DL-97947-867
+PH00102,Truemeds Ahmedabad 2,Truemeds,183 Park Street,Ahmedabad,Gujarat,809334,22.955772,72.625146,+91-8090957541,truemeds101@pharmacy.in,False,True,False,DL-67690-703
+PH00103,MedPlus Hyderabad 3,MedPlus,291 Brigade Road,Hyderabad,Telangana,432844,17.43691,78.441176,+91-9524470307,medplus102@pharmacy.in,False,False,False,DL-55270-328
+PH00104,Wellness Forever Bangalore 4,Wellness Forever,125 MG Road,Bangalore,Karnataka,820978,12.962696,77.570158,+91-8851399824,wellnessforever103@pharmacy.in,False,True,False,DL-53393-486
+PH00105,Local Pharmacy Delhi 5,Local Pharmacy,303 Park Street,Delhi,Delhi,867677,28.713644,77.112554,+91-9659442858,localpharmacy104@pharmacy.in,True,True,False,DL-52375-832
+PH00106,Myra Medicines Mumbai 6,Myra Medicines,337 Park Street,Mumbai,Maharashtra,448529,19.096314,72.831755,+91-7665573283,myramedicines105@pharmacy.in,False,True,False,DL-32869-185
+PH00107,1mg Delhi 7,1mg,49 Anna Nagar,Delhi,Delhi,854851,28.640423,77.023125,+91-7421700784,1mg106@pharmacy.in,False,True,False,DL-44003-823
+PH00108,Hospital Pharmacy Delhi 8,Hospital Pharmacy,221 T Nagar,Delhi,Delhi,550427,28.728397,77.012893,+91-8021612142,hospitalpharmacy107@pharmacy.in,False,True,False,DL-18215-547
+PH00109,MedPlus Hyderabad 9,MedPlus,283 Nehru Place,Hyderabad,Telangana,378297,17.398409,78.396621,+91-8838349969,medplus108@pharmacy.in,True,False,False,DL-63314-906
+PH00110,Myra Medicines Chennai 10,Myra Medicines,133 Banjara Hills,Chennai,Tamil Nadu,959363,13.039517,80.307442,+91-9220271272,myramedicines109@pharmacy.in,True,False,False,DL-97337-851
+PH00111,1mg Jaipur 11,1mg,285 MG Road,Jaipur,Rajasthan,362576,26.930917,75.774275,+91-8733621383,1mg110@pharmacy.in,False,True,False,DL-83135-196
+PH00112,Apollo Pharmacy Delhi 12,Apollo Pharmacy,296 Indiranagar,Delhi,Delhi,439762,28.70482,77.109008,+91-8457344730,apollopharmacy111@pharmacy.in,False,False,False,DL-30716-369
+PH00113,MedPlus Chennai 13,MedPlus,308 Park Street,Chennai,Tamil Nadu,434275,13.175951,80.352703,+91-9078887069,medplus112@pharmacy.in,True,False,False,DL-88682-451
+PH00114,MedPlus Delhi 14,MedPlus,227 Koramangala,Delhi,Delhi,219076,28.786857,77.164861,+91-8775321197,medplus113@pharmacy.in,False,False,False,DL-96221-745
+PH00115,Medlife Hyderabad 15,Medlife,63 Jubilee Hills,Hyderabad,Telangana,689593,17.316616,78.492424,+91-8168591911,medlife114@pharmacy.in,False,True,False,DL-16872-108
+PH00116,Netmeds Jaipur 16,Netmeds,220 Anna Nagar,Jaipur,Rajasthan,121957,26.850393,75.766762,+91-7318892491,netmeds115@pharmacy.in,False,True,False,DL-28638-431
+PH00117,Medlife Jaipur 17,Medlife,137 Jubilee Hills,Jaipur,Rajasthan,612531,26.847167,75.766071,+91-7475853411,medlife116@pharmacy.in,True,False,False,DL-81234-960
+PH00118,Truemeds Hyderabad 18,Truemeds,316 Brigade Road,Hyderabad,Telangana,605172,17.438906,78.42474,+91-7317237978,truemeds117@pharmacy.in,False,True,False,DL-39652-720
+PH00119,Local Pharmacy Jaipur 19,Local Pharmacy,291 Brigade Road,Jaipur,Rajasthan,978033,26.877256,75.713276,+91-8539146994,localpharmacy118@pharmacy.in,False,True,False,DL-62469-496
+PH00120,MedPlus Bangalore 20,MedPlus,269 Anna Nagar,Bangalore,Karnataka,345566,12.883932,77.691226,+91-7769575471,medplus119@pharmacy.in,False,True,False,DL-47095-979
+PH00121,PharmEasy Hyderabad 21,PharmEasy,26 Nehru Place,Hyderabad,Telangana,514078,17.392349,78.545498,+91-7754439254,pharmeasy120@pharmacy.in,True,False,False,DL-98759-220
+PH00122,PharmEasy Kolkata 22,PharmEasy,214 Banjara Hills,Kolkata,West Bengal,351812,22.613486,88.375017,+91-9142241292,pharmeasy121@pharmacy.in,True,False,False,DL-55327-871
+PH00123,Apollo Pharmacy Bangalore 23,Apollo Pharmacy,10 MG Road,Bangalore,Karnataka,370534,12.971979,77.689059,+91-9257784689,apollopharmacy122@pharmacy.in,False,False,False,DL-14318-318
+PH00124,Medlife Chennai 24,Medlife,388 Anna Nagar,Chennai,Tamil Nadu,233796,13.123934,80.287943,+91-8117002414,medlife123@pharmacy.in,True,False,False,DL-94182-455
+PH00125,1mg Delhi 25,1mg,54 Jubilee Hills,Delhi,Delhi,334185,28.641271,77.049993,+91-8121642751,1mg124@pharmacy.in,False,False,False,DL-69420-619
+PH00126,MedPlus Hyderabad 26,MedPlus,294 Brigade Road,Hyderabad,Telangana,423192,17.362236,78.540522,+91-7853287003,medplus125@pharmacy.in,True,False,False,DL-73728-913
+PH00127,CareOnGo Ahmedabad 27,CareOnGo,390 Jubilee Hills,Ahmedabad,Gujarat,332037,23.086086,72.662967,+91-7514699341,careongo126@pharmacy.in,False,False,False,DL-98144-575
+PH00128,Apollo Pharmacy Mumbai 28,Apollo Pharmacy,204 Koramangala,Mumbai,Maharashtra,927412,19.010241,72.897203,+91-7421009776,apollopharmacy127@pharmacy.in,True,True,False,DL-44011-365
+PH00129,Medlife Hyderabad 29,Medlife,220 Nehru Place,Hyderabad,Telangana,941477,17.469307,78.461202,+91-9255928628,medlife128@pharmacy.in,True,True,False,DL-43500-221
+PH00130,Truemeds Lucknow 30,Truemeds,358 Banjara Hills,Lucknow,Uttar Pradesh,402582,26.811387,80.876226,+91-9409572419,truemeds129@pharmacy.in,False,True,False,DL-93955-835
+PH00131,CareOnGo Pune 31,CareOnGo,317 Park Street,Pune,Maharashtra,713180,18.457053,73.945218,+91-8413032431,careongo130@pharmacy.in,True,True,False,DL-95496-352
+PH00132,Netmeds Mumbai 32,Netmeds,485 Jubilee Hills,Mumbai,Maharashtra,878532,18.998408,72.904172,+91-9633939845,netmeds131@pharmacy.in,True,False,False,DL-67852-682
+PH00133,Netmeds Mumbai 33,Netmeds,247 Brigade Road,Mumbai,Maharashtra,906274,19.136364,72.817755,+91-9921222215,netmeds132@pharmacy.in,False,True,False,DL-72283-233
+PH00134,Hospital Pharmacy Mumbai 34,Hospital Pharmacy,64 Nehru Place,Mumbai,Maharashtra,504027,19.156597,72.911281,+91-7881861805,hospitalpharmacy133@pharmacy.in,True,False,False,DL-10154-643
+PH00135,Wellness Forever Kolkata 35,Wellness Forever,233 Koramangala,Kolkata,West Bengal,894892,22.661303,88.317539,+91-7712335653,wellnessforever134@pharmacy.in,False,True,False,DL-60490-627
+PH00136,CareOnGo Chennai 36,CareOnGo,413 Banjara Hills,Chennai,Tamil Nadu,714305,13.055421,80.315638,+91-8208767320,careongo135@pharmacy.in,True,False,False,DL-41894-457
+PH00137,Hospital Pharmacy Mumbai 37,Hospital Pharmacy,241 MG Road,Mumbai,Maharashtra,825195,19.066589,72.808009,+91-7625227423,hospitalpharmacy136@pharmacy.in,True,True,False,DL-59381-191
+PH00138,Wellness Forever Mumbai 38,Wellness Forever,309 T Nagar,Mumbai,Maharashtra,578464,19.132982,72.852657,+91-7142391186,wellnessforever137@pharmacy.in,False,True,False,DL-91114-509
+PH00139,Apollo Pharmacy Hyderabad 39,Apollo Pharmacy,285 Koramangala,Hyderabad,Telangana,445174,17.404746,78.475096,+91-8073553930,apollopharmacy138@pharmacy.in,False,True,False,DL-86390-183
+PH00140,Medlife Lucknow 40,Medlife,470 Jubilee Hills,Lucknow,Uttar Pradesh,284067,26.822515,80.926189,+91-9331680637,medlife139@pharmacy.in,True,True,False,DL-85219-795
+PH00141,Hospital Pharmacy Mumbai 41,Hospital Pharmacy,431 T Nagar,Mumbai,Maharashtra,353994,19.093722,72.9097,+91-9060076063,hospitalpharmacy140@pharmacy.in,True,True,False,DL-94720-568
+PH00142,Truemeds Mumbai 42,Truemeds,386 T Nagar,Mumbai,Maharashtra,735210,19.167406,72.977241,+91-7644372472,truemeds141@pharmacy.in,True,False,False,DL-64324-108
+PH00143,Netmeds Delhi 43,Netmeds,324 Indiranagar,Delhi,Delhi,630486,28.639261,77.029701,+91-9221340755,netmeds142@pharmacy.in,True,False,False,DL-65937-197
+PH00144,1mg Bangalore 44,1mg,151 MG Road,Bangalore,Karnataka,701626,12.937461,77.612514,+91-7022400351,1mg143@pharmacy.in,True,True,False,DL-24079-647
+PH00145,Wellness Forever Delhi 45,Wellness Forever,421 Park Street,Delhi,Delhi,101441,28.708646,77.054409,+91-8900393470,wellnessforever144@pharmacy.in,False,True,False,DL-14097-330
+PH00146,PharmEasy Ahmedabad 46,PharmEasy,76 Park Street,Ahmedabad,Gujarat,427879,22.973843,72.54176,+91-7332401094,pharmeasy145@pharmacy.in,False,True,False,DL-11627-566
+PH00147,Hospital Pharmacy Ahmedabad 47,Hospital Pharmacy,337 Nehru Place,Ahmedabad,Gujarat,206907,23.055756,72.602809,+91-8158929714,hospitalpharmacy146@pharmacy.in,True,True,False,DL-61445-820
+PH00148,Jan Aushadhi Kendra Bangalore 48,Jan Aushadhi Kendra,226 Indiranagar,Bangalore,Karnataka,184146,12.875158,77.601843,+91-7777282106,janaushadhikendra147@pharmacy.in,False,True,True,DL-52967-691
+PH00149,Apollo Pharmacy Bangalore 49,Apollo Pharmacy,157 T Nagar,Bangalore,Karnataka,473134,13.003832,77.503744,+91-9985996118,apollopharmacy148@pharmacy.in,True,False,False,DL-84493-622
+PH00150,Jan Aushadhi Kendra Pune 50,Jan Aushadhi Kendra,477 Indiranagar,Pune,Maharashtra,494414,18.566738,73.884557,+91-7757930758,janaushadhikendra149@pharmacy.in,False,True,True,DL-33582-746
+PH00151,Medlife Pune 1,Medlife,141 Banjara Hills,Pune,Maharashtra,823728,18.530454,73.763086,+91-7959332233,medlife150@pharmacy.in,True,False,False,DL-76291-498
+PH00152,Apollo Pharmacy Chennai 2,Apollo Pharmacy,195 Brigade Road,Chennai,Tamil Nadu,184067,12.987538,80.186838,+91-8999735884,apollopharmacy151@pharmacy.in,False,True,False,DL-54834-960
+PH00153,Jan Aushadhi Kendra Kolkata 3,Jan Aushadhi Kendra,283 T Nagar,Kolkata,West Bengal,849601,22.511027,88.271482,+91-7054058523,janaushadhikendra152@pharmacy.in,False,False,True,DL-61655-601
+PH00154,CareOnGo Lucknow 4,CareOnGo,239 MG Road,Lucknow,Uttar Pradesh,307059,26.839046,80.920552,+91-8766724478,careongo153@pharmacy.in,False,False,False,DL-82556-450
+PH00155,Truemeds Delhi 5,Truemeds,50 Nehru Place,Delhi,Delhi,816236,28.747489,77.036977,+91-9686197167,truemeds154@pharmacy.in,False,False,False,DL-19700-776
+PH00156,Hospital Pharmacy Chennai 6,Hospital Pharmacy,132 Indiranagar,Chennai,Tamil Nadu,468418,12.996494,80.31817,+91-7834768766,hospitalpharmacy155@pharmacy.in,True,True,False,DL-21424-893
+PH00157,MedPlus Hyderabad 7,MedPlus,184 Park Street,Hyderabad,Telangana,776178,17.28827,78.561901,+91-9319436464,medplus156@pharmacy.in,False,False,False,DL-19673-207
+PH00158,Netmeds Pune 8,Netmeds,279 Nehru Place,Pune,Maharashtra,933213,18.522999,73.914278,+91-9217498469,netmeds157@pharmacy.in,False,False,False,DL-17330-688
+PH00159,Local Pharmacy Ahmedabad 9,Local Pharmacy,278 Anna Nagar,Ahmedabad,Gujarat,887813,23.122147,72.539362,+91-7172505798,localpharmacy158@pharmacy.in,False,False,False,DL-71039-996
+PH00160,Wellness Forever Hyderabad 10,Wellness Forever,456 Koramangala,Hyderabad,Telangana,498310,17.32249,78.47496,+91-8758200998,wellnessforever159@pharmacy.in,False,False,False,DL-71887-503
+PH00161,Local Pharmacy Jaipur 11,Local Pharmacy,188 Koramangala,Jaipur,Rajasthan,750013,26.825235,75.839759,+91-7107578374,localpharmacy160@pharmacy.in,False,True,False,DL-92498-529
+PH00162,PharmEasy Delhi 12,PharmEasy,132 MG Road,Delhi,Delhi,201353,28.667905,77.028251,+91-7711843163,pharmeasy161@pharmacy.in,False,False,False,DL-18104-624
+PH00163,PharmEasy Lucknow 13,PharmEasy,342 Koramangala,Lucknow,Uttar Pradesh,802273,26.786401,80.87624,+91-8264116852,pharmeasy162@pharmacy.in,True,True,False,DL-16637-964
+PH00164,PharmEasy Kolkata 14,PharmEasy,153 Banjara Hills,Kolkata,West Bengal,374146,22.651598,88.443791,+91-9289670407,pharmeasy163@pharmacy.in,True,True,False,DL-67320-315
+PH00165,Hospital Pharmacy Pune 15,Hospital Pharmacy,219 MG Road,Pune,Maharashtra,162504,18.609663,73.902368,+91-9824278534,hospitalpharmacy164@pharmacy.in,False,True,False,DL-69610-912
+PH00166,Medlife Lucknow 16,Medlife,137 Jubilee Hills,Lucknow,Uttar Pradesh,837292,26.879815,81.02298,+91-8647547949,medlife165@pharmacy.in,False,True,False,DL-66475-473
+PH00167,Wellness Forever Jaipur 17,Wellness Forever,454 MG Road,Jaipur,Rajasthan,747035,26.892687,75.705791,+91-9859348238,wellnessforever166@pharmacy.in,False,False,False,DL-50711-775
+PH00168,PharmEasy Lucknow 18,PharmEasy,113 Indiranagar,Lucknow,Uttar Pradesh,870534,26.806064,80.853071,+91-8332817446,pharmeasy167@pharmacy.in,False,True,False,DL-66014-818
+PH00169,Local Pharmacy Delhi 19,Local Pharmacy,260 Koramangala,Delhi,Delhi,365524,28.746955,77.044819,+91-7452944657,localpharmacy168@pharmacy.in,True,False,False,DL-99229-697
+PH00170,Truemeds Ahmedabad 20,Truemeds,19 Jubilee Hills,Ahmedabad,Gujarat,362437,23.027727,72.559845,+91-7687779930,truemeds169@pharmacy.in,True,True,False,DL-59707-985
+PH00171,Jan Aushadhi Kendra Hyderabad 21,Jan Aushadhi Kendra,142 Park Street,Hyderabad,Telangana,354020,17.368739,78.56896,+91-8404823263,janaushadhikendra170@pharmacy.in,False,True,True,DL-15839-125
+PH00172,CareOnGo Mumbai 22,CareOnGo,212 Koramangala,Mumbai,Maharashtra,620342,19.108923,72.813971,+91-8247211449,careongo171@pharmacy.in,True,False,False,DL-76467-651
+PH00173,Myra Medicines Hyderabad 23,Myra Medicines,79 T Nagar,Hyderabad,Telangana,732227,17.4641,78.520529,+91-7478940840,myramedicines172@pharmacy.in,True,True,False,DL-48392-419
+PH00174,Medlife Jaipur 24,Medlife,100 Nehru Place,Jaipur,Rajasthan,794789,26.860046,75.688233,+91-9129842026,medlife173@pharmacy.in,False,True,False,DL-69508-667
+PH00175,Local Pharmacy Ahmedabad 25,Local Pharmacy,103 T Nagar,Ahmedabad,Gujarat,361731,23.07251,72.557896,+91-7621476651,localpharmacy174@pharmacy.in,False,True,False,DL-98476-550
+PH00176,Netmeds Bangalore 26,Netmeds,469 Banjara Hills,Bangalore,Karnataka,869618,12.886679,77.655738,+91-8817760842,netmeds175@pharmacy.in,True,False,False,DL-90371-263
+PH00177,1mg Ahmedabad 27,1mg,279 T Nagar,Ahmedabad,Gujarat,557944,23.11718,72.596897,+91-8913706497,1mg176@pharmacy.in,True,True,False,DL-11314-827
+PH00178,Wellness Forever Bangalore 28,Wellness Forever,26 MG Road,Bangalore,Karnataka,493466,12.924755,77.59567,+91-9816564219,wellnessforever177@pharmacy.in,False,False,False,DL-18096-520
+PH00179,Truemeds Pune 29,Truemeds,106 Jubilee Hills,Pune,Maharashtra,180144,18.447205,73.868568,+91-7877704761,truemeds178@pharmacy.in,False,False,False,DL-51362-906
+PH00180,CareOnGo Jaipur 30,CareOnGo,132 Koramangala,Jaipur,Rajasthan,547236,26.832802,75.696619,+91-9493084357,careongo179@pharmacy.in,False,True,False,DL-21741-913
+PH00181,PharmEasy Pune 31,PharmEasy,220 Anna Nagar,Pune,Maharashtra,783440,18.52347,73.832806,+91-7791537385,pharmeasy180@pharmacy.in,True,False,False,DL-61520-788
+PH00182,Wellness Forever Delhi 32,Wellness Forever,122 Anna Nagar,Delhi,Delhi,894408,28.652053,77.190614,+91-7727351424,wellnessforever181@pharmacy.in,True,True,False,DL-17802-160
+PH00183,PharmEasy Hyderabad 33,PharmEasy,106 Nehru Place,Hyderabad,Telangana,799804,17.331077,78.511831,+91-9261326358,pharmeasy182@pharmacy.in,False,True,False,DL-50245-611
+PH00184,MedPlus Pune 34,MedPlus,448 Banjara Hills,Pune,Maharashtra,249463,18.555932,73.823363,+91-8714470564,medplus183@pharmacy.in,True,True,False,DL-32453-364
+PH00185,Truemeds Kolkata 35,Truemeds,382 Nehru Place,Kolkata,West Bengal,297794,22.629446,88.386954,+91-9452547697,truemeds184@pharmacy.in,False,False,False,DL-53608-658
+PH00186,Netmeds Delhi 36,Netmeds,148 MG Road,Delhi,Delhi,365774,28.756662,77.089088,+91-8611842342,netmeds185@pharmacy.in,False,False,False,DL-29638-305
+PH00187,Truemeds Mumbai 37,Truemeds,447 Koramangala,Mumbai,Maharashtra,233820,19.04164,72.897147,+91-9059531469,truemeds186@pharmacy.in,True,False,False,DL-69880-885
+PH00188,Myra Medicines Mumbai 38,Myra Medicines,476 Koramangala,Mumbai,Maharashtra,854009,19.002893,72.963754,+91-8490345084,myramedicines187@pharmacy.in,False,False,False,DL-57498-709
+PH00189,1mg Pune 39,1mg,454 Banjara Hills,Pune,Maharashtra,230763,18.582218,73.925375,+91-9668222004,1mg188@pharmacy.in,True,False,False,DL-51758-720
+PH00190,PharmEasy Lucknow 40,PharmEasy,24 Park Street,Lucknow,Uttar Pradesh,493041,26.798344,80.901477,+91-9807654297,pharmeasy189@pharmacy.in,False,False,False,DL-34084-469
+PH00191,CareOnGo Ahmedabad 41,CareOnGo,438 Koramangala,Ahmedabad,Gujarat,177653,23.057407,72.586759,+91-7059305005,careongo190@pharmacy.in,True,True,False,DL-59441-612
+PH00192,CareOnGo Pune 42,CareOnGo,269 Banjara Hills,Pune,Maharashtra,605997,18.440555,73.86633,+91-9721119883,careongo191@pharmacy.in,True,False,False,DL-49292-900
+PH00193,1mg Chennai 43,1mg,286 Park Street,Chennai,Tamil Nadu,186951,13.127351,80.300598,+91-9015390958,1mg192@pharmacy.in,True,False,False,DL-23368-781
+PH00194,PharmEasy Mumbai 44,PharmEasy,359 Anna Nagar,Mumbai,Maharashtra,731385,19.076052,72.802181,+91-7465494291,pharmeasy193@pharmacy.in,False,True,False,DL-43443-925
+PH00195,CareOnGo Lucknow 45,CareOnGo,264 Anna Nagar,Lucknow,Uttar Pradesh,235922,26.822517,80.990831,+91-9549491167,careongo194@pharmacy.in,False,False,False,DL-67924-926
+PH00196,Hospital Pharmacy Ahmedabad 46,Hospital Pharmacy,98 Koramangala,Ahmedabad,Gujarat,480489,22.981614,72.527693,+91-7262416129,hospitalpharmacy195@pharmacy.in,True,True,False,DL-58041-712
+PH00197,Wellness Forever Lucknow 47,Wellness Forever,128 Banjara Hills,Lucknow,Uttar Pradesh,507547,26.786555,80.971793,+91-9677046087,wellnessforever196@pharmacy.in,True,False,False,DL-76806-876
+PH00198,1mg Chennai 48,1mg,332 Park Street,Chennai,Tamil Nadu,621460,13.093565,80.350924,+91-8564900961,1mg197@pharmacy.in,False,False,False,DL-18290-632
+PH00199,Netmeds Chennai 49,Netmeds,233 Park Street,Chennai,Tamil Nadu,946731,13.024158,80.269567,+91-8460808551,netmeds198@pharmacy.in,True,False,False,DL-87476-423
+PH00200,Jan Aushadhi Kendra Bangalore 50,Jan Aushadhi Kendra,136 Indiranagar,Bangalore,Karnataka,771468,12.875941,77.595841,+91-8962451651,janaushadhikendra199@pharmacy.in,False,True,True,DL-19317-702
+PH00201,Local Pharmacy Jaipur 1,Local Pharmacy,195 Banjara Hills,Jaipur,Rajasthan,447369,26.871564,75.724383,+91-9952717226,localpharmacy200@pharmacy.in,True,False,False,DL-71434-399
+PH00202,CareOnGo Mumbai 2,CareOnGo,140 Nehru Place,Mumbai,Maharashtra,535457,19.105001,72.894951,+91-9509014600,careongo201@pharmacy.in,False,False,False,DL-63287-522
+PH00203,Netmeds Kolkata 3,Netmeds,156 Park Street,Kolkata,West Bengal,141929,22.497376,88.34549,+91-8538637669,netmeds202@pharmacy.in,True,True,False,DL-16073-972
+PH00204,Hospital Pharmacy Ahmedabad 4,Hospital Pharmacy,480 Koramangala,Ahmedabad,Gujarat,901333,22.969282,72.538018,+91-9309972887,hospitalpharmacy203@pharmacy.in,True,True,False,DL-34437-751
+PH00205,Netmeds Hyderabad 5,Netmeds,115 Nehru Place,Hyderabad,Telangana,481684,17.387107,78.496117,+91-9523958348,netmeds204@pharmacy.in,True,True,False,DL-33361-381
+PH00206,CareOnGo Lucknow 6,CareOnGo,227 Koramangala,Lucknow,Uttar Pradesh,456296,26.931262,81.003114,+91-8241076569,careongo205@pharmacy.in,True,False,False,DL-13735-643
+PH00207,Myra Medicines Bangalore 7,Myra Medicines,77 Jubilee Hills,Bangalore,Karnataka,195571,13.012723,77.642488,+91-7151185222,myramedicines206@pharmacy.in,False,False,False,DL-72808-624
+PH00208,CareOnGo Kolkata 8,CareOnGo,134 MG Road,Kolkata,West Bengal,910145,22.582501,88.431533,+91-8000812036,careongo207@pharmacy.in,False,False,False,DL-90573-163
+PH00209,Apollo Pharmacy Jaipur 9,Apollo Pharmacy,208 Nehru Place,Jaipur,Rajasthan,936879,26.892993,75.743514,+91-7623763811,apollopharmacy208@pharmacy.in,True,True,False,DL-61285-213
+PH00210,CareOnGo Ahmedabad 10,CareOnGo,500 MG Road,Ahmedabad,Gujarat,879090,23.004148,72.527042,+91-9410164873,careongo209@pharmacy.in,False,True,False,DL-95587-259
+PH00211,Jan Aushadhi Kendra Kolkata 11,Jan Aushadhi Kendra,319 Nehru Place,Kolkata,West Bengal,857307,22.498634,88.375358,+91-9559476592,janaushadhikendra210@pharmacy.in,True,False,True,DL-80736-517
+PH00212,Medlife Mumbai 12,Medlife,147 Nehru Place,Mumbai,Maharashtra,310807,18.99108,72.784457,+91-7639860551,medlife211@pharmacy.in,False,True,False,DL-25965-244
+PH00213,1mg Jaipur 13,1mg,440 T Nagar,Jaipur,Rajasthan,822112,26.973616,75.86114,+91-7176074283,1mg212@pharmacy.in,False,True,False,DL-60337-122
+PH00214,Jan Aushadhi Kendra Jaipur 14,Jan Aushadhi Kendra,294 Nehru Place,Jaipur,Rajasthan,328898,26.928163,75.729485,+91-7754022996,janaushadhikendra213@pharmacy.in,False,False,True,DL-83003-725
+PH00215,1mg Pune 15,1mg,380 Koramangala,Pune,Maharashtra,607554,18.602165,73.949998,+91-9578426695,1mg214@pharmacy.in,True,True,False,DL-84392-105
+PH00216,CareOnGo Chennai 16,CareOnGo,99 Banjara Hills,Chennai,Tamil Nadu,147761,13.121336,80.18232,+91-9206548154,careongo215@pharmacy.in,True,True,False,DL-36957-293
+PH00217,PharmEasy Kolkata 17,PharmEasy,50 Park Street,Kolkata,West Bengal,544111,22.607726,88.433352,+91-7807281757,pharmeasy216@pharmacy.in,False,False,False,DL-44439-758
+PH00218,Netmeds Pune 18,Netmeds,67 Brigade Road,Pune,Maharashtra,668850,18.550679,73.872286,+91-9873198257,netmeds217@pharmacy.in,True,False,False,DL-88436-642
+PH00219,Hospital Pharmacy Chennai 19,Hospital Pharmacy,22 Park Street,Chennai,Tamil Nadu,215335,13.157678,80.317626,+91-9880951275,hospitalpharmacy218@pharmacy.in,False,True,False,DL-59394-940
+PH00220,Medlife Delhi 20,Medlife,460 Anna Nagar,Delhi,Delhi,940013,28.765705,77.064108,+91-8523074973,medlife219@pharmacy.in,False,False,False,DL-54594-921
+PH00221,Netmeds Kolkata 21,Netmeds,135 Anna Nagar,Kolkata,West Bengal,328975,22.669062,88.283932,+91-9250538363,netmeds220@pharmacy.in,False,True,False,DL-45577-774
+PH00222,Truemeds Bangalore 22,Truemeds,430 Anna Nagar,Bangalore,Karnataka,433318,12.94706,77.554055,+91-7846457572,truemeds221@pharmacy.in,True,True,False,DL-56982-585
+PH00223,Truemeds Kolkata 23,Truemeds,422 Anna Nagar,Kolkata,West Bengal,108745,22.474861,88.2865,+91-9533472398,truemeds222@pharmacy.in,True,True,False,DL-82656-460
+PH00224,Medlife Jaipur 24,Medlife,266 Nehru Place,Jaipur,Rajasthan,273267,26.999445,75.716725,+91-8418315464,medlife223@pharmacy.in,False,False,False,DL-44555-728
+PH00225,Hospital Pharmacy Ahmedabad 25,Hospital Pharmacy,17 Koramangala,Ahmedabad,Gujarat,723250,23.063108,72.502407,+91-8985012231,hospitalpharmacy224@pharmacy.in,True,True,False,DL-23722-327
+PH00226,Local Pharmacy Jaipur 26,Local Pharmacy,44 Indiranagar,Jaipur,Rajasthan,753333,26.815725,75.776109,+91-9747656697,localpharmacy225@pharmacy.in,False,True,False,DL-29431-459
+PH00227,Myra Medicines Hyderabad 27,Myra Medicines,116 Jubilee Hills,Hyderabad,Telangana,181997,17.300982,78.518028,+91-8501208176,myramedicines226@pharmacy.in,True,False,False,DL-83287-719
+PH00228,Netmeds Delhi 28,Netmeds,376 Nehru Place,Delhi,Delhi,558360,28.740894,77.142139,+91-7953674252,netmeds227@pharmacy.in,True,False,False,DL-26716-559
+PH00229,Netmeds Chennai 29,Netmeds,178 Banjara Hills,Chennai,Tamil Nadu,240669,13.127448,80.328535,+91-8059279959,netmeds228@pharmacy.in,True,True,False,DL-55160-251
+PH00230,Jan Aushadhi Kendra Lucknow 30,Jan Aushadhi Kendra,297 Anna Nagar,Lucknow,Uttar Pradesh,392868,26.748365,81.011857,+91-9436785738,janaushadhikendra229@pharmacy.in,False,True,True,DL-37577-429
+PH00231,1mg Delhi 31,1mg,82 Park Street,Delhi,Delhi,678222,28.781166,77.02124,+91-8169822956,1mg230@pharmacy.in,False,False,False,DL-98152-778
+PH00232,Local Pharmacy Lucknow 32,Local Pharmacy,365 MG Road,Lucknow,Uttar Pradesh,683274,26.798491,80.906838,+91-7135635932,localpharmacy231@pharmacy.in,False,True,False,DL-54213-740
+PH00233,Apollo Pharmacy Jaipur 33,Apollo Pharmacy,204 Anna Nagar,Jaipur,Rajasthan,807592,26.859818,75.718116,+91-9456354582,apollopharmacy232@pharmacy.in,True,False,False,DL-66123-305
+PH00234,Hospital Pharmacy Lucknow 34,Hospital Pharmacy,30 Brigade Road,Lucknow,Uttar Pradesh,421707,26.822377,80.875006,+91-8275672310,hospitalpharmacy233@pharmacy.in,True,True,False,DL-52754-212
+PH00235,Apollo Pharmacy Chennai 35,Apollo Pharmacy,371 MG Road,Chennai,Tamil Nadu,347997,13.166206,80.337418,+91-8053526323,apollopharmacy234@pharmacy.in,False,False,False,DL-25071-739
+PH00236,Apollo Pharmacy Hyderabad 36,Apollo Pharmacy,64 Brigade Road,Hyderabad,Telangana,287094,17.378902,78.486924,+91-8511803395,apollopharmacy235@pharmacy.in,False,True,False,DL-53612-946
+PH00237,PharmEasy Chennai 37,PharmEasy,433 T Nagar,Chennai,Tamil Nadu,246134,13.000392,80.298157,+91-7730400399,pharmeasy236@pharmacy.in,False,False,False,DL-98100-898
+PH00238,PharmEasy Pune 38,PharmEasy,246 Jubilee Hills,Pune,Maharashtra,964223,18.457905,73.867686,+91-8163636903,pharmeasy237@pharmacy.in,False,True,False,DL-15663-720
+PH00239,MedPlus Bangalore 39,MedPlus,405 Brigade Road,Bangalore,Karnataka,416957,12.920916,77.573507,+91-9051266259,medplus238@pharmacy.in,False,False,False,DL-41212-563
+PH00240,PharmEasy Delhi 40,PharmEasy,96 Brigade Road,Delhi,Delhi,177204,28.67234,77.105482,+91-8219631260,pharmeasy239@pharmacy.in,False,False,False,DL-43575-483
+PH00241,Local Pharmacy Mumbai 41,Local Pharmacy,144 MG Road,Mumbai,Maharashtra,547415,18.985402,72.816151,+91-7020383501,localpharmacy240@pharmacy.in,True,True,False,DL-35754-802
+PH00242,MedPlus Mumbai 42,MedPlus,244 Indiranagar,Mumbai,Maharashtra,127872,19.051334,72.792129,+91-8516523720,medplus241@pharmacy.in,False,False,False,DL-24554-528
+PH00243,CareOnGo Jaipur 43,CareOnGo,469 Brigade Road,Jaipur,Rajasthan,784738,26.990222,75.809584,+91-7487866495,careongo242@pharmacy.in,False,False,False,DL-42357-801
+PH00244,Apollo Pharmacy Bangalore 44,Apollo Pharmacy,498 Anna Nagar,Bangalore,Karnataka,109761,12.928929,77.635113,+91-7445174449,apollopharmacy243@pharmacy.in,True,True,False,DL-66390-935
+PH00245,MedPlus Delhi 45,MedPlus,80 Brigade Road,Delhi,Delhi,533277,28.772252,77.099231,+91-9878669921,medplus244@pharmacy.in,False,False,False,DL-70469-317
+PH00246,Apollo Pharmacy Kolkata 46,Apollo Pharmacy,404 Koramangala,Kolkata,West Bengal,911256,22.48774,88.441186,+91-9406594153,apollopharmacy245@pharmacy.in,False,False,False,DL-90957-294
+PH00247,Hospital Pharmacy Pune 47,Hospital Pharmacy,388 Koramangala,Pune,Maharashtra,119899,18.573913,73.845597,+91-7504391299,hospitalpharmacy246@pharmacy.in,False,False,False,DL-75856-571
+PH00248,1mg Ahmedabad 48,1mg,466 Indiranagar,Ahmedabad,Gujarat,332024,23.118526,72.571506,+91-8231086458,1mg247@pharmacy.in,False,True,False,DL-30437-538
+PH00249,1mg Lucknow 49,1mg,243 MG Road,Lucknow,Uttar Pradesh,455303,26.814284,80.999531,+91-7932560873,1mg248@pharmacy.in,False,False,False,DL-27561-979
+PH00250,Hospital Pharmacy Delhi 50,Hospital Pharmacy,330 Koramangala,Delhi,Delhi,456178,28.645706,77.151326,+91-8851880527,hospitalpharmacy249@pharmacy.in,True,True,False,DL-13318-592
+PH00251,Local Pharmacy Ahmedabad 1,Local Pharmacy,331 Brigade Road,Ahmedabad,Gujarat,746019,22.932022,72.491324,+91-9398930608,localpharmacy250@pharmacy.in,False,True,False,DL-11699-610
+PH00252,1mg Delhi 2,1mg,132 Nehru Place,Delhi,Delhi,482133,28.612417,77.049834,+91-9617914807,1mg251@pharmacy.in,False,True,False,DL-98120-324
+PH00253,PharmEasy Ahmedabad 3,PharmEasy,34 Anna Nagar,Ahmedabad,Gujarat,719050,23.112355,72.548761,+91-7840720123,pharmeasy252@pharmacy.in,True,False,False,DL-43815-638
+PH00254,Hospital Pharmacy Jaipur 4,Hospital Pharmacy,14 Koramangala,Jaipur,Rajasthan,151748,26.921968,75.786637,+91-8487144484,hospitalpharmacy253@pharmacy.in,False,True,False,DL-25845-228
+PH00255,Netmeds Ahmedabad 5,Netmeds,281 Anna Nagar,Ahmedabad,Gujarat,310844,22.938532,72.556352,+91-8319038988,netmeds254@pharmacy.in,True,True,False,DL-66003-184
+PH00256,Wellness Forever Jaipur 6,Wellness Forever,193 Nehru Place,Jaipur,Rajasthan,935791,26.854332,75.758902,+91-9658427729,wellnessforever255@pharmacy.in,True,True,False,DL-18280-493
+PH00257,1mg Kolkata 7,1mg,387 T Nagar,Kolkata,West Bengal,353175,22.63903,88.442615,+91-7952027648,1mg256@pharmacy.in,True,True,False,DL-74528-275
+PH00258,Apollo Pharmacy Mumbai 8,Apollo Pharmacy,26 Indiranagar,Mumbai,Maharashtra,512379,19.015841,72.816532,+91-9133697716,apollopharmacy257@pharmacy.in,True,False,False,DL-62012-428
+PH00259,Apollo Pharmacy Hyderabad 9,Apollo Pharmacy,497 Jubilee Hills,Hyderabad,Telangana,964755,17.312815,78.529881,+91-9225319256,apollopharmacy258@pharmacy.in,True,True,False,DL-25058-133
+PH00260,Truemeds Jaipur 10,Truemeds,444 T Nagar,Jaipur,Rajasthan,670578,26.83293,75.743788,+91-7466462526,truemeds259@pharmacy.in,False,False,False,DL-38914-854
+PH00261,Netmeds Pune 11,Netmeds,310 Nehru Place,Pune,Maharashtra,978482,18.474199,73.857105,+91-8099779901,netmeds260@pharmacy.in,True,False,False,DL-12827-134
+PH00262,Medlife Bangalore 12,Medlife,213 Anna Nagar,Bangalore,Karnataka,371279,12.939494,77.556971,+91-9885996199,medlife261@pharmacy.in,False,False,False,DL-65005-552
+PH00263,1mg Delhi 13,1mg,458 Brigade Road,Delhi,Delhi,799291,28.747998,77.067566,+91-8190916273,1mg262@pharmacy.in,False,True,False,DL-70135-887
+PH00264,Jan Aushadhi Kendra Hyderabad 14,Jan Aushadhi Kendra,431 Koramangala,Hyderabad,Telangana,873291,17.35316,78.527627,+91-7538481694,janaushadhikendra263@pharmacy.in,True,True,True,DL-73972-659
+PH00265,1mg Pune 15,1mg,162 Nehru Place,Pune,Maharashtra,186056,18.548151,73.924579,+91-7406968078,1mg264@pharmacy.in,False,True,False,DL-81073-842
+PH00266,PharmEasy Pune 16,PharmEasy,96 MG Road,Pune,Maharashtra,460899,18.463752,73.787268,+91-7587351556,pharmeasy265@pharmacy.in,False,True,False,DL-20807-101
+PH00267,Hospital Pharmacy Hyderabad 17,Hospital Pharmacy,349 Koramangala,Hyderabad,Telangana,242017,17.387305,78.389906,+91-9434206780,hospitalpharmacy266@pharmacy.in,True,True,False,DL-31991-452
+PH00268,CareOnGo Ahmedabad 18,CareOnGo,295 Park Street,Ahmedabad,Gujarat,876706,23.112111,72.631114,+91-9476465891,careongo267@pharmacy.in,True,True,False,DL-14340-833
+PH00269,Truemeds Bangalore 19,Truemeds,101 T Nagar,Bangalore,Karnataka,514800,12.987703,77.678707,+91-9083023526,truemeds268@pharmacy.in,True,False,False,DL-55439-543
+PH00270,Medlife Hyderabad 20,Medlife,282 MG Road,Hyderabad,Telangana,709531,17.461227,78.535572,+91-7049993887,medlife269@pharmacy.in,False,True,False,DL-98480-350
+PH00271,MedPlus Lucknow 21,MedPlus,418 Anna Nagar,Lucknow,Uttar Pradesh,795490,26.789563,80.915279,+91-7717468980,medplus270@pharmacy.in,True,False,False,DL-38711-703
+PH00272,PharmEasy Kolkata 22,PharmEasy,301 Jubilee Hills,Kolkata,West Bengal,434623,22.643227,88.334843,+91-7964535521,pharmeasy271@pharmacy.in,False,True,False,DL-98259-545
+PH00273,MedPlus Kolkata 23,MedPlus,121 MG Road,Kolkata,West Bengal,194984,22.517725,88.424943,+91-8929621493,medplus272@pharmacy.in,True,False,False,DL-53386-630
+PH00274,Local Pharmacy Hyderabad 24,Local Pharmacy,54 T Nagar,Hyderabad,Telangana,904162,17.369519,78.418262,+91-8417663991,localpharmacy273@pharmacy.in,True,True,False,DL-99592-835
+PH00275,MedPlus Jaipur 25,MedPlus,350 Anna Nagar,Jaipur,Rajasthan,731141,26.945732,75.832663,+91-7028475500,medplus274@pharmacy.in,True,False,False,DL-52880-922
+PH00276,Local Pharmacy Delhi 26,Local Pharmacy,39 Anna Nagar,Delhi,Delhi,377171,28.731434,77.184238,+91-8962980215,localpharmacy275@pharmacy.in,False,False,False,DL-49441-970
+PH00277,Medlife Hyderabad 27,Medlife,255 Nehru Place,Hyderabad,Telangana,559643,17.338235,78.511417,+91-9443316323,medlife276@pharmacy.in,True,True,False,DL-53328-750
+PH00278,Local Pharmacy Ahmedabad 28,Local Pharmacy,35 Banjara Hills,Ahmedabad,Gujarat,784429,22.939519,72.50435,+91-7030645387,localpharmacy277@pharmacy.in,True,True,False,DL-62278-737
+PH00279,PharmEasy Chennai 29,PharmEasy,153 Anna Nagar,Chennai,Tamil Nadu,732554,12.999919,80.343265,+91-8415784444,pharmeasy278@pharmacy.in,False,True,False,DL-94188-475
+PH00280,Apollo Pharmacy Ahmedabad 30,Apollo Pharmacy,90 Banjara Hills,Ahmedabad,Gujarat,937412,23.111052,72.484813,+91-9546813274,apollopharmacy279@pharmacy.in,True,True,False,DL-28979-405
+PH00281,Truemeds Kolkata 31,Truemeds,237 MG Road,Kolkata,West Bengal,697094,22.56265,88.45094,+91-7815550541,truemeds280@pharmacy.in,False,True,False,DL-55496-227
+PH00282,Truemeds Ahmedabad 32,Truemeds,289 Brigade Road,Ahmedabad,Gujarat,139436,23.005925,72.669314,+91-9529371954,truemeds281@pharmacy.in,True,False,False,DL-28116-632
+PH00283,CareOnGo Lucknow 33,CareOnGo,460 T Nagar,Lucknow,Uttar Pradesh,342614,26.883469,81.010853,+91-7234273487,careongo282@pharmacy.in,True,True,False,DL-95162-649
+PH00284,PharmEasy Chennai 34,PharmEasy,405 Koramangala,Chennai,Tamil Nadu,817294,13.178444,80.21754,+91-7041984921,pharmeasy283@pharmacy.in,False,True,False,DL-81453-578
+PH00285,Medlife Jaipur 35,Medlife,256 Nehru Place,Jaipur,Rajasthan,747532,26.837347,75.879609,+91-9598244332,medlife284@pharmacy.in,False,True,False,DL-84458-228
+PH00286,Myra Medicines Kolkata 36,Myra Medicines,28 Park Street,Kolkata,West Bengal,207307,22.483302,88.267385,+91-7459350255,myramedicines285@pharmacy.in,False,False,False,DL-22962-863
+PH00287,MedPlus Jaipur 37,MedPlus,164 Anna Nagar,Jaipur,Rajasthan,221996,26.983836,75.780745,+91-9815005853,medplus286@pharmacy.in,True,False,False,DL-92903-765
+PH00288,Hospital Pharmacy Bangalore 38,Hospital Pharmacy,410 Koramangala,Bangalore,Karnataka,187261,12.873965,77.664768,+91-9670068839,hospitalpharmacy287@pharmacy.in,True,True,False,DL-18812-706
+PH00289,Local Pharmacy Chennai 39,Local Pharmacy,136 Anna Nagar,Chennai,Tamil Nadu,981604,13.10044,80.323853,+91-7007156014,localpharmacy288@pharmacy.in,True,False,False,DL-76579-225
+PH00290,Myra Medicines Mumbai 40,Myra Medicines,85 Indiranagar,Mumbai,Maharashtra,951727,19.075866,72.937594,+91-8371134060,myramedicines289@pharmacy.in,False,False,False,DL-29072-242
+PH00291,Netmeds Delhi 41,Netmeds,183 Nehru Place,Delhi,Delhi,448553,28.696254,77.191634,+91-8705448409,netmeds290@pharmacy.in,False,True,False,DL-68607-713
+PH00292,Myra Medicines Pune 42,Myra Medicines,487 Banjara Hills,Pune,Maharashtra,661752,18.598631,73.79662,+91-8546922598,myramedicines291@pharmacy.in,True,False,False,DL-44891-726
+PH00293,MedPlus Ahmedabad 43,MedPlus,332 T Nagar,Ahmedabad,Gujarat,450778,23.054563,72.560006,+91-8372179480,medplus292@pharmacy.in,True,True,False,DL-40442-649
+PH00294,Apollo Pharmacy Chennai 44,Apollo Pharmacy,329 Banjara Hills,Chennai,Tamil Nadu,813687,12.997237,80.355657,+91-8216569202,apollopharmacy293@pharmacy.in,True,False,False,DL-52904-698
+PH00295,1mg Kolkata 45,1mg,196 Nehru Place,Kolkata,West Bengal,529605,22.506918,88.440323,+91-9993745382,1mg294@pharmacy.in,True,True,False,DL-97155-218
+PH00296,Wellness Forever Pune 46,Wellness Forever,43 Jubilee Hills,Pune,Maharashtra,440851,18.588181,73.836423,+91-9110786832,wellnessforever295@pharmacy.in,False,True,False,DL-59380-132
+PH00297,Apollo Pharmacy Delhi 47,Apollo Pharmacy,229 Banjara Hills,Delhi,Delhi,237958,28.784195,77.060678,+91-7555437003,apollopharmacy296@pharmacy.in,False,False,False,DL-72783-846
+PH00298,Local Pharmacy Jaipur 48,Local Pharmacy,127 Koramangala,Jaipur,Rajasthan,211846,26.929196,75.772853,+91-9107815350,localpharmacy297@pharmacy.in,True,True,False,DL-78643-251
+PH00299,Truemeds Delhi 49,Truemeds,98 Banjara Hills,Delhi,Delhi,324025,28.705517,77.003706,+91-8130206638,truemeds298@pharmacy.in,True,True,False,DL-35515-448
+PH00300,Local Pharmacy Pune 50,Local Pharmacy,215 Indiranagar,Pune,Maharashtra,970157,18.460222,73.857156,+91-9385733622,localpharmacy299@pharmacy.in,False,False,False,DL-79226-585
+PH00301,PharmEasy Delhi 1,PharmEasy,48 Koramangala,Delhi,Delhi,453358,28.757264,77.172668,+91-9676445934,pharmeasy300@pharmacy.in,True,True,False,DL-52087-192
+PH00302,Jan Aushadhi Kendra Lucknow 2,Jan Aushadhi Kendra,206 Nehru Place,Lucknow,Uttar Pradesh,177425,26.921403,81.007533,+91-7676146029,janaushadhikendra301@pharmacy.in,True,True,True,DL-44053-550
+PH00303,CareOnGo Pune 3,CareOnGo,81 Indiranagar,Pune,Maharashtra,620979,18.464886,73.910575,+91-9455487917,careongo302@pharmacy.in,False,True,False,DL-51186-351
+PH00304,Wellness Forever Kolkata 4,Wellness Forever,18 T Nagar,Kolkata,West Bengal,235667,22.524176,88.407434,+91-7269306271,wellnessforever303@pharmacy.in,True,False,False,DL-82358-707
+PH00305,Local Pharmacy Chennai 5,Local Pharmacy,469 Jubilee Hills,Chennai,Tamil Nadu,615989,13.105337,80.322617,+91-8769658669,localpharmacy304@pharmacy.in,True,True,False,DL-93840-967
+PH00306,Medlife Pune 6,Medlife,194 Brigade Road,Pune,Maharashtra,306976,18.568389,73.939505,+91-8637144285,medlife305@pharmacy.in,False,True,False,DL-11915-502
+PH00307,Wellness Forever Kolkata 7,Wellness Forever,47 Anna Nagar,Kolkata,West Bengal,876854,22.63668,88.38879,+91-7758144295,wellnessforever306@pharmacy.in,False,True,False,DL-65884-530
+PH00308,PharmEasy Pune 8,PharmEasy,413 Park Street,Pune,Maharashtra,976925,18.483605,73.781404,+91-8678439470,pharmeasy307@pharmacy.in,False,True,False,DL-49609-672
+PH00309,Hospital Pharmacy Pune 9,Hospital Pharmacy,116 T Nagar,Pune,Maharashtra,817556,18.527774,73.819207,+91-7036226801,hospitalpharmacy308@pharmacy.in,False,True,False,DL-97490-533
+PH00310,CareOnGo Lucknow 10,CareOnGo,309 Anna Nagar,Lucknow,Uttar Pradesh,931915,26.801795,80.922318,+91-7393855243,careongo309@pharmacy.in,True,True,False,DL-63513-665
+PH00311,Jan Aushadhi Kendra Mumbai 11,Jan Aushadhi Kendra,118 Nehru Place,Mumbai,Maharashtra,491728,18.989618,72.84269,+91-8780835540,janaushadhikendra310@pharmacy.in,False,False,True,DL-43889-410
+PH00312,PharmEasy Jaipur 12,PharmEasy,177 Brigade Road,Jaipur,Rajasthan,597425,26.824987,75.862059,+91-7249755284,pharmeasy311@pharmacy.in,True,True,False,DL-88435-972
+PH00313,Jan Aushadhi Kendra Jaipur 13,Jan Aushadhi Kendra,276 Jubilee Hills,Jaipur,Rajasthan,175287,26.921905,75.704153,+91-9941235514,janaushadhikendra312@pharmacy.in,True,True,True,DL-88541-720
+PH00314,Myra Medicines Jaipur 14,Myra Medicines,466 MG Road,Jaipur,Rajasthan,911612,26.956824,75.773401,+91-8373151139,myramedicines313@pharmacy.in,True,True,False,DL-63156-318
+PH00315,1mg Jaipur 15,1mg,237 Koramangala,Jaipur,Rajasthan,635727,26.877046,75.735539,+91-8363657431,1mg314@pharmacy.in,True,True,False,DL-23185-181
+PH00316,Myra Medicines Mumbai 16,Myra Medicines,316 Anna Nagar,Mumbai,Maharashtra,261901,19.131417,72.78463,+91-8550594436,myramedicines315@pharmacy.in,True,False,False,DL-87978-680
+PH00317,Jan Aushadhi Kendra Pune 17,Jan Aushadhi Kendra,310 Banjara Hills,Pune,Maharashtra,520983,18.562947,73.773767,+91-7482787126,janaushadhikendra316@pharmacy.in,False,True,True,DL-85777-194
+PH00318,MedPlus Ahmedabad 18,MedPlus,10 Anna Nagar,Ahmedabad,Gujarat,512079,22.991436,72.634342,+91-8845816365,medplus317@pharmacy.in,False,False,False,DL-11479-640
+PH00319,Jan Aushadhi Kendra Hyderabad 19,Jan Aushadhi Kendra,96 Nehru Place,Hyderabad,Telangana,587900,17.419822,78.514017,+91-9454979652,janaushadhikendra318@pharmacy.in,True,True,True,DL-48462-611
+PH00320,Myra Medicines Chennai 20,Myra Medicines,57 Park Street,Chennai,Tamil Nadu,473655,13.056865,80.294789,+91-7293944172,myramedicines319@pharmacy.in,True,True,False,DL-93406-479
+PH00321,Apollo Pharmacy Chennai 21,Apollo Pharmacy,95 Nehru Place,Chennai,Tamil Nadu,848718,13.168918,80.25127,+91-9698177233,apollopharmacy320@pharmacy.in,False,True,False,DL-84392-678
+PH00322,Myra Medicines Kolkata 22,Myra Medicines,99 Nehru Place,Kolkata,West Bengal,271960,22.479695,88.44961,+91-8916366680,myramedicines321@pharmacy.in,True,False,False,DL-95148-543
+PH00323,Netmeds Jaipur 23,Netmeds,467 Nehru Place,Jaipur,Rajasthan,945128,26.872845,75.707276,+91-9653332182,netmeds322@pharmacy.in,False,False,False,DL-57043-827
+PH00324,Local Pharmacy Hyderabad 24,Local Pharmacy,499 Brigade Road,Hyderabad,Telangana,405350,17.474961,78.50068,+91-7278276048,localpharmacy323@pharmacy.in,True,False,False,DL-74507-887
+PH00325,Apollo Pharmacy Bangalore 25,Apollo Pharmacy,311 Park Street,Bangalore,Karnataka,567880,13.00284,77.607703,+91-8468985711,apollopharmacy324@pharmacy.in,False,True,False,DL-88477-926
+PH00326,1mg Jaipur 26,1mg,331 T Nagar,Jaipur,Rajasthan,448424,26.822589,75.701147,+91-8187123432,1mg325@pharmacy.in,True,True,False,DL-79700-363
+PH00327,Wellness Forever Kolkata 27,Wellness Forever,347 Brigade Road,Kolkata,West Bengal,403905,22.484576,88.308735,+91-7600503894,wellnessforever326@pharmacy.in,True,False,False,DL-39188-110
+PH00328,Hospital Pharmacy Pune 28,Hospital Pharmacy,187 T Nagar,Pune,Maharashtra,779347,18.476563,73.95218,+91-8263182081,hospitalpharmacy327@pharmacy.in,True,True,False,DL-16088-701
+PH00329,Medlife Kolkata 29,Medlife,34 Park Street,Kolkata,West Bengal,114641,22.553454,88.356478,+91-9175561668,medlife328@pharmacy.in,True,False,False,DL-85994-168
+PH00330,Wellness Forever Lucknow 30,Wellness Forever,464 Nehru Place,Lucknow,Uttar Pradesh,668628,26.907717,80.893718,+91-8458915994,wellnessforever329@pharmacy.in,False,True,False,DL-33409-121
+PH00331,Local Pharmacy Delhi 31,Local Pharmacy,456 Brigade Road,Delhi,Delhi,944049,28.64645,77.171993,+91-9856489262,localpharmacy330@pharmacy.in,True,True,False,DL-70207-785
+PH00332,PharmEasy Jaipur 32,PharmEasy,210 Park Street,Jaipur,Rajasthan,845995,26.978474,75.830822,+91-9897584363,pharmeasy331@pharmacy.in,False,False,False,DL-55468-497
+PH00333,Truemeds Delhi 33,Truemeds,448 Nehru Place,Delhi,Delhi,670506,28.688853,77.191755,+91-8287906324,truemeds332@pharmacy.in,True,False,False,DL-27253-593
+PH00334,Hospital Pharmacy Jaipur 34,Hospital Pharmacy,149 Jubilee Hills,Jaipur,Rajasthan,540796,26.992746,75.733587,+91-8213485956,hospitalpharmacy333@pharmacy.in,True,True,False,DL-10065-383
+PH00335,Hospital Pharmacy Lucknow 35,Hospital Pharmacy,336 Indiranagar,Lucknow,Uttar Pradesh,285900,26.793372,81.006994,+91-7947760055,hospitalpharmacy334@pharmacy.in,False,False,False,DL-16340-958
+PH00336,Local Pharmacy Ahmedabad 36,Local Pharmacy,142 Brigade Road,Ahmedabad,Gujarat,228629,22.986513,72.630205,+91-9197690265,localpharmacy335@pharmacy.in,False,False,False,DL-90769-421
+PH00337,Netmeds Ahmedabad 37,Netmeds,96 Nehru Place,Ahmedabad,Gujarat,568725,23.004321,72.586967,+91-7020442436,netmeds336@pharmacy.in,False,False,False,DL-38845-352
+PH00338,1mg Bangalore 38,1mg,260 MG Road,Bangalore,Karnataka,185407,13.043453,77.611612,+91-9052399452,1mg337@pharmacy.in,False,True,False,DL-83255-109
+PH00339,Netmeds Delhi 39,Netmeds,368 T Nagar,Delhi,Delhi,292976,28.73491,77.103065,+91-7758839985,netmeds338@pharmacy.in,True,False,False,DL-54203-277
+PH00340,CareOnGo Mumbai 40,CareOnGo,63 Nehru Place,Mumbai,Maharashtra,331053,19.005389,72.906896,+91-8220392097,careongo339@pharmacy.in,True,True,False,DL-18579-942
+PH00341,Jan Aushadhi Kendra Mumbai 41,Jan Aushadhi Kendra,369 Brigade Road,Mumbai,Maharashtra,540321,18.979181,72.952219,+91-9004233178,janaushadhikendra340@pharmacy.in,False,False,True,DL-99939-167
+PH00342,Truemeds Hyderabad 42,Truemeds,438 Jubilee Hills,Hyderabad,Telangana,351450,17.467866,78.575301,+91-7373983702,truemeds341@pharmacy.in,False,False,False,DL-76579-750
+PH00343,Netmeds Hyderabad 43,Netmeds,499 Nehru Place,Hyderabad,Telangana,196880,17.369309,78.463973,+91-9952276104,netmeds342@pharmacy.in,False,False,False,DL-15202-869
+PH00344,Wellness Forever Pune 44,Wellness Forever,453 Brigade Road,Pune,Maharashtra,555295,18.444885,73.793453,+91-7396792456,wellnessforever343@pharmacy.in,True,False,False,DL-70143-734
+PH00345,Myra Medicines Jaipur 45,Myra Medicines,98 T Nagar,Jaipur,Rajasthan,319811,26.959227,75.863861,+91-9385510406,myramedicines344@pharmacy.in,True,False,False,DL-19330-462
+PH00346,Jan Aushadhi Kendra Ahmedabad 46,Jan Aushadhi Kendra,307 T Nagar,Ahmedabad,Gujarat,547156,22.96814,72.624421,+91-8881788860,janaushadhikendra345@pharmacy.in,True,True,True,DL-58199-770
+PH00347,Netmeds Pune 47,Netmeds,404 Jubilee Hills,Pune,Maharashtra,202998,18.521134,73.818284,+91-9465991441,netmeds346@pharmacy.in,True,False,False,DL-87748-276
+PH00348,Apollo Pharmacy Mumbai 48,Apollo Pharmacy,418 T Nagar,Mumbai,Maharashtra,587810,19.109179,72.848586,+91-8796364022,apollopharmacy347@pharmacy.in,True,False,False,DL-80528-251
+PH00349,Myra Medicines Jaipur 49,Myra Medicines,423 Jubilee Hills,Jaipur,Rajasthan,358826,26.861931,75.844861,+91-7305066564,myramedicines348@pharmacy.in,False,True,False,DL-11152-721
+PH00350,MedPlus Bangalore 50,MedPlus,229 MG Road,Bangalore,Karnataka,358791,13.064672,77.640733,+91-8503250311,medplus349@pharmacy.in,False,True,False,DL-14146-780
+PH00351,MedPlus Pune 1,MedPlus,127 Banjara Hills,Pune,Maharashtra,838259,18.611534,73.76751,+91-7565003112,medplus350@pharmacy.in,True,False,False,DL-46015-300
+PH00352,Myra Medicines Lucknow 2,Myra Medicines,384 MG Road,Lucknow,Uttar Pradesh,595095,26.913002,80.898827,+91-8165554806,myramedicines351@pharmacy.in,True,False,False,DL-43222-544
+PH00353,Netmeds Delhi 3,Netmeds,25 Anna Nagar,Delhi,Delhi,483287,28.611949,77.163124,+91-9536521632,netmeds352@pharmacy.in,True,False,False,DL-73411-528
+PH00354,MedPlus Chennai 4,MedPlus,93 Banjara Hills,Chennai,Tamil Nadu,335506,13.014944,80.179416,+91-8503136436,medplus353@pharmacy.in,True,True,False,DL-53972-698
+PH00355,Medlife Bangalore 5,Medlife,244 Brigade Road,Bangalore,Karnataka,851634,12.945606,77.571143,+91-8012167901,medlife354@pharmacy.in,False,True,False,DL-30728-261
+PH00356,Local Pharmacy Bangalore 6,Local Pharmacy,263 Nehru Place,Bangalore,Karnataka,572862,12.976558,77.515636,+91-9263094720,localpharmacy355@pharmacy.in,False,False,False,DL-54722-634
+PH00357,Medlife Jaipur 7,Medlife,122 T Nagar,Jaipur,Rajasthan,548287,26.85823,75.85972,+91-7284294797,medlife356@pharmacy.in,False,False,False,DL-61876-762
+PH00358,PharmEasy Kolkata 8,PharmEasy,245 Indiranagar,Kolkata,West Bengal,215596,22.59909,88.278429,+91-8678140286,pharmeasy357@pharmacy.in,True,True,False,DL-20369-993
+PH00359,PharmEasy Delhi 9,PharmEasy,420 Indiranagar,Delhi,Delhi,638469,28.686516,77.128567,+91-9822232160,pharmeasy358@pharmacy.in,True,True,False,DL-69119-556
+PH00360,Apollo Pharmacy Hyderabad 10,Apollo Pharmacy,193 Banjara Hills,Hyderabad,Telangana,520925,17.349276,78.394669,+91-7214662446,apollopharmacy359@pharmacy.in,True,True,False,DL-26171-431
+PH00361,Wellness Forever Chennai 11,Wellness Forever,51 Park Street,Chennai,Tamil Nadu,660076,13.029195,80.185389,+91-9489888700,wellnessforever360@pharmacy.in,False,True,False,DL-96686-218
+PH00362,Local Pharmacy Kolkata 12,Local Pharmacy,167 Koramangala,Kolkata,West Bengal,135147,22.48528,88.347363,+91-8636203682,localpharmacy361@pharmacy.in,True,False,False,DL-80698-495
+PH00363,Hospital Pharmacy Ahmedabad 13,Hospital Pharmacy,347 Banjara Hills,Ahmedabad,Gujarat,106953,22.992823,72.5257,+91-8038654861,hospitalpharmacy362@pharmacy.in,True,False,False,DL-49025-129
+PH00364,Myra Medicines Chennai 14,Myra Medicines,104 Nehru Place,Chennai,Tamil Nadu,434852,13.041044,80.183475,+91-9270536902,myramedicines363@pharmacy.in,False,False,False,DL-24992-506
+PH00365,Hospital Pharmacy Hyderabad 15,Hospital Pharmacy,296 MG Road,Hyderabad,Telangana,410707,17.463754,78.509814,+91-7555393759,hospitalpharmacy364@pharmacy.in,True,False,False,DL-59995-819
+PH00366,Apollo Pharmacy Delhi 16,Apollo Pharmacy,426 Anna Nagar,Delhi,Delhi,628506,28.6614,77.134732,+91-7000085084,apollopharmacy365@pharmacy.in,False,True,False,DL-93596-726
+PH00367,CareOnGo Hyderabad 17,CareOnGo,277 Anna Nagar,Hyderabad,Telangana,971639,17.449013,78.529368,+91-8507147056,careongo366@pharmacy.in,True,False,False,DL-73492-449
+PH00368,PharmEasy Ahmedabad 18,PharmEasy,156 MG Road,Ahmedabad,Gujarat,269317,22.960876,72.52077,+91-9067645251,pharmeasy367@pharmacy.in,True,True,False,DL-24569-356
+PH00369,Local Pharmacy Jaipur 19,Local Pharmacy,415 Banjara Hills,Jaipur,Rajasthan,197520,26.91939,75.873771,+91-8370922328,localpharmacy368@pharmacy.in,True,False,False,DL-39207-610
+PH00370,Local Pharmacy Ahmedabad 20,Local Pharmacy,238 Park Street,Ahmedabad,Gujarat,265203,23.046376,72.6256,+91-8042941854,localpharmacy369@pharmacy.in,False,False,False,DL-93298-962
+PH00371,PharmEasy Kolkata 21,PharmEasy,426 Indiranagar,Kolkata,West Bengal,685579,22.629984,88.313258,+91-9066285614,pharmeasy370@pharmacy.in,False,True,False,DL-22652-601
+PH00372,Wellness Forever Jaipur 22,Wellness Forever,365 Banjara Hills,Jaipur,Rajasthan,748631,26.97853,75.770756,+91-9057559228,wellnessforever371@pharmacy.in,True,True,False,DL-80771-137
+PH00373,Wellness Forever Chennai 23,Wellness Forever,292 Brigade Road,Chennai,Tamil Nadu,457116,13.124612,80.192471,+91-8957334386,wellnessforever372@pharmacy.in,False,False,False,DL-25674-234
+PH00374,Myra Medicines Bangalore 24,Myra Medicines,426 T Nagar,Bangalore,Karnataka,974598,13.043935,77.57943,+91-7199803988,myramedicines373@pharmacy.in,False,True,False,DL-50179-175
+PH00375,Local Pharmacy Kolkata 25,Local Pharmacy,162 Banjara Hills,Kolkata,West Bengal,233944,22.617063,88.293527,+91-9893024433,localpharmacy374@pharmacy.in,True,True,False,DL-72412-366
+PH00376,Local Pharmacy Ahmedabad 26,Local Pharmacy,375 Jubilee Hills,Ahmedabad,Gujarat,682814,23.037604,72.625231,+91-9827131130,localpharmacy375@pharmacy.in,True,False,False,DL-65298-278
+PH00377,Hospital Pharmacy Jaipur 27,Hospital Pharmacy,283 Banjara Hills,Jaipur,Rajasthan,998116,26.999513,75.705134,+91-7879918797,hospitalpharmacy376@pharmacy.in,True,False,False,DL-50390-348
+PH00378,MedPlus Delhi 28,MedPlus,252 Park Street,Delhi,Delhi,457886,28.760476,77.004505,+91-8450821315,medplus377@pharmacy.in,False,False,False,DL-75959-764
+PH00379,Truemeds Chennai 29,Truemeds,335 Jubilee Hills,Chennai,Tamil Nadu,163975,13.136031,80.329831,+91-7242988494,truemeds378@pharmacy.in,False,False,False,DL-62652-400
+PH00380,Jan Aushadhi Kendra Mumbai 30,Jan Aushadhi Kendra,74 Koramangala,Mumbai,Maharashtra,264114,19.167633,72.901988,+91-9495597298,janaushadhikendra379@pharmacy.in,True,True,True,DL-61648-697
+PH00381,Truemeds Mumbai 31,Truemeds,45 Koramangala,Mumbai,Maharashtra,367593,19.167208,72.827925,+91-9051977929,truemeds380@pharmacy.in,True,False,False,DL-32537-162
+PH00382,Myra Medicines Hyderabad 32,Myra Medicines,20 T Nagar,Hyderabad,Telangana,237924,17.43885,78.426914,+91-8052364424,myramedicines381@pharmacy.in,False,False,False,DL-61233-466
+PH00383,Local Pharmacy Jaipur 33,Local Pharmacy,206 Park Street,Jaipur,Rajasthan,403191,26.915462,75.690444,+91-7276819541,localpharmacy382@pharmacy.in,True,True,False,DL-91748-844
+PH00384,Jan Aushadhi Kendra Chennai 34,Jan Aushadhi Kendra,342 Banjara Hills,Chennai,Tamil Nadu,998989,13.011308,80.203681,+91-7046487715,janaushadhikendra383@pharmacy.in,True,False,True,DL-83216-705
+PH00385,Netmeds Chennai 35,Netmeds,87 T Nagar,Chennai,Tamil Nadu,905341,13.003751,80.325967,+91-9098186196,netmeds384@pharmacy.in,True,True,False,DL-42950-679
+PH00386,PharmEasy Lucknow 36,PharmEasy,450 Banjara Hills,Lucknow,Uttar Pradesh,227416,26.858494,80.911587,+91-8241005631,pharmeasy385@pharmacy.in,False,False,False,DL-62669-370
+PH00387,Netmeds Ahmedabad 37,Netmeds,363 Indiranagar,Ahmedabad,Gujarat,355476,23.024081,72.574781,+91-9665955103,netmeds386@pharmacy.in,True,False,False,DL-41117-494
+PH00388,Medlife Kolkata 38,Medlife,342 Banjara Hills,Kolkata,West Bengal,950432,22.602445,88.4514,+91-9261860127,medlife387@pharmacy.in,True,True,False,DL-22899-719
+PH00389,Local Pharmacy Kolkata 39,Local Pharmacy,49 MG Road,Kolkata,West Bengal,802345,22.589522,88.454344,+91-8664232366,localpharmacy388@pharmacy.in,True,False,False,DL-64862-469
+PH00390,Jan Aushadhi Kendra Mumbai 40,Jan Aushadhi Kendra,334 Koramangala,Mumbai,Maharashtra,923688,19.175836,72.904988,+91-7972400804,janaushadhikendra389@pharmacy.in,False,False,True,DL-88723-895
+PH00391,Medlife Jaipur 41,Medlife,273 Brigade Road,Jaipur,Rajasthan,184772,26.877639,75.794569,+91-8476182525,medlife390@pharmacy.in,True,True,False,DL-77890-928
+PH00392,PharmEasy Kolkata 42,PharmEasy,345 Indiranagar,Kolkata,West Bengal,561229,22.557863,88.461848,+91-9801864425,pharmeasy391@pharmacy.in,True,False,False,DL-35124-871
+PH00393,1mg Pune 43,1mg,391 MG Road,Pune,Maharashtra,732307,18.462014,73.840639,+91-8170829244,1mg392@pharmacy.in,False,True,False,DL-60117-332
+PH00394,Apollo Pharmacy Lucknow 44,Apollo Pharmacy,290 Banjara Hills,Lucknow,Uttar Pradesh,184307,26.918015,80.901757,+91-9720819551,apollopharmacy393@pharmacy.in,False,True,False,DL-94574-510
+PH00395,Netmeds Kolkata 45,Netmeds,44 MG Road,Kolkata,West Bengal,988968,22.604136,88.39101,+91-9823112201,netmeds394@pharmacy.in,False,False,False,DL-28063-326
+PH00396,Medlife Lucknow 46,Medlife,462 Banjara Hills,Lucknow,Uttar Pradesh,999416,26.897039,80.878162,+91-9219343149,medlife395@pharmacy.in,True,False,False,DL-81670-873
+PH00397,Apollo Pharmacy Ahmedabad 47,Apollo Pharmacy,385 Nehru Place,Ahmedabad,Gujarat,590832,23.048981,72.670169,+91-8961139705,apollopharmacy396@pharmacy.in,False,False,False,DL-76114-977
+PH00398,Apollo Pharmacy Jaipur 48,Apollo Pharmacy,380 Brigade Road,Jaipur,Rajasthan,221428,26.873972,75.736433,+91-8319213934,apollopharmacy397@pharmacy.in,True,False,False,DL-59509-391
+PH00399,Myra Medicines Ahmedabad 49,Myra Medicines,245 Koramangala,Ahmedabad,Gujarat,244731,23.017948,72.559742,+91-9718015950,myramedicines398@pharmacy.in,False,True,False,DL-22294-105
+PH00400,Jan Aushadhi Kendra Bangalore 50,Jan Aushadhi Kendra,35 Banjara Hills,Bangalore,Karnataka,424997,12.885178,77.69224,+91-7620100966,janaushadhikendra399@pharmacy.in,False,True,True,DL-40559-260
+PH00401,PharmEasy Ahmedabad 1,PharmEasy,470 Jubilee Hills,Ahmedabad,Gujarat,121196,23.057006,72.528521,+91-8839564209,pharmeasy400@pharmacy.in,False,True,False,DL-12596-230
+PH00402,Hospital Pharmacy Bangalore 2,Hospital Pharmacy,120 Park Street,Bangalore,Karnataka,547031,12.954227,77.517303,+91-8084250424,hospitalpharmacy401@pharmacy.in,False,True,False,DL-98704-144
+PH00403,Netmeds Ahmedabad 3,Netmeds,76 Banjara Hills,Ahmedabad,Gujarat,459466,23.022011,72.505342,+91-9107049489,netmeds402@pharmacy.in,True,False,False,DL-50849-837
+PH00404,Wellness Forever Jaipur 4,Wellness Forever,475 Koramangala,Jaipur,Rajasthan,601259,26.998541,75.778604,+91-7505570789,wellnessforever403@pharmacy.in,False,True,False,DL-39071-393
+PH00405,Truemeds Lucknow 5,Truemeds,49 Anna Nagar,Lucknow,Uttar Pradesh,375966,26.756578,81.005695,+91-8177290438,truemeds404@pharmacy.in,False,True,False,DL-68380-180
+PH00406,Myra Medicines Lucknow 6,Myra Medicines,474 MG Road,Lucknow,Uttar Pradesh,120350,26.850588,80.934168,+91-7336272020,myramedicines405@pharmacy.in,True,False,False,DL-76564-916
+PH00407,Jan Aushadhi Kendra Lucknow 7,Jan Aushadhi Kendra,407 Banjara Hills,Lucknow,Uttar Pradesh,567042,26.876481,81.030359,+91-8022984383,janaushadhikendra406@pharmacy.in,False,True,True,DL-48198-845
+PH00408,Wellness Forever Ahmedabad 8,Wellness Forever,144 Banjara Hills,Ahmedabad,Gujarat,133032,22.92477,72.666814,+91-7513730569,wellnessforever407@pharmacy.in,False,False,False,DL-27573-661
+PH00409,Apollo Pharmacy Lucknow 9,Apollo Pharmacy,278 Indiranagar,Lucknow,Uttar Pradesh,859730,26.874503,80.891284,+91-7029933404,apollopharmacy408@pharmacy.in,True,True,False,DL-27679-440
+PH00410,Hospital Pharmacy Chennai 10,Hospital Pharmacy,64 Jubilee Hills,Chennai,Tamil Nadu,549338,13.073442,80.276095,+91-9179981400,hospitalpharmacy409@pharmacy.in,False,True,False,DL-27923-163
+PH00411,Hospital Pharmacy Chennai 11,Hospital Pharmacy,470 Jubilee Hills,Chennai,Tamil Nadu,751381,13.052783,80.215678,+91-9615445343,hospitalpharmacy410@pharmacy.in,False,False,False,DL-11502-786
+PH00412,CareOnGo Pune 12,CareOnGo,151 Nehru Place,Pune,Maharashtra,535862,18.604699,73.94272,+91-8656756209,careongo411@pharmacy.in,True,False,False,DL-13481-937
+PH00413,Netmeds Lucknow 13,Netmeds,420 Indiranagar,Lucknow,Uttar Pradesh,812643,26.808287,80.960542,+91-9601182577,netmeds412@pharmacy.in,True,True,False,DL-62539-111
+PH00414,1mg Lucknow 14,1mg,205 Koramangala,Lucknow,Uttar Pradesh,104216,26.86634,80.988458,+91-7001058751,1mg413@pharmacy.in,False,True,False,DL-78919-546
+PH00415,PharmEasy Chennai 15,PharmEasy,59 Brigade Road,Chennai,Tamil Nadu,879153,13.130875,80.251933,+91-9589156008,pharmeasy414@pharmacy.in,False,True,False,DL-97273-718
+PH00416,Local Pharmacy Mumbai 16,Local Pharmacy,454 Banjara Hills,Mumbai,Maharashtra,402886,19.098732,72.964452,+91-9319993340,localpharmacy415@pharmacy.in,False,True,False,DL-25159-442
+PH00417,Netmeds Hyderabad 17,Netmeds,259 Park Street,Hyderabad,Telangana,828684,17.480883,78.441493,+91-7826115424,netmeds416@pharmacy.in,False,True,False,DL-67188-375
+PH00418,Jan Aushadhi Kendra Mumbai 18,Jan Aushadhi Kendra,243 MG Road,Mumbai,Maharashtra,494017,18.982771,72.92445,+91-7952744097,janaushadhikendra417@pharmacy.in,True,False,True,DL-68582-412
+PH00419,Medlife Kolkata 19,Medlife,52 MG Road,Kolkata,West Bengal,406134,22.499618,88.440267,+91-9716074199,medlife418@pharmacy.in,False,True,False,DL-66826-431
+PH00420,1mg Delhi 20,1mg,269 Indiranagar,Delhi,Delhi,679892,28.606665,77.027472,+91-7321487921,1mg419@pharmacy.in,True,True,False,DL-52184-751
+PH00421,Apollo Pharmacy Jaipur 21,Apollo Pharmacy,410 Brigade Road,Jaipur,Rajasthan,668688,26.948393,75.859921,+91-9211965780,apollopharmacy420@pharmacy.in,False,False,False,DL-97948-805
+PH00422,Truemeds Mumbai 22,Truemeds,386 Brigade Road,Mumbai,Maharashtra,967306,19.167144,72.872742,+91-9308606377,truemeds421@pharmacy.in,True,True,False,DL-15776-424
+PH00423,Truemeds Bangalore 23,Truemeds,352 Brigade Road,Bangalore,Karnataka,851446,12.927698,77.615159,+91-9179290526,truemeds422@pharmacy.in,False,True,False,DL-47059-223
+PH00424,Wellness Forever Ahmedabad 24,Wellness Forever,178 Nehru Place,Ahmedabad,Gujarat,280176,23.103872,72.659642,+91-9329996026,wellnessforever423@pharmacy.in,False,False,False,DL-11559-931
+PH00425,Truemeds Ahmedabad 25,Truemeds,52 Anna Nagar,Ahmedabad,Gujarat,475060,22.972315,72.616605,+91-7471515780,truemeds424@pharmacy.in,True,False,False,DL-70644-138
+PH00426,Netmeds Chennai 26,Netmeds,408 Indiranagar,Chennai,Tamil Nadu,613963,13.074204,80.269537,+91-7070843248,netmeds425@pharmacy.in,False,False,False,DL-70345-128
+PH00427,MedPlus Delhi 27,MedPlus,248 Jubilee Hills,Delhi,Delhi,822804,28.713508,77.054382,+91-9429302067,medplus426@pharmacy.in,True,False,False,DL-64294-593
+PH00428,Local Pharmacy Chennai 28,Local Pharmacy,109 MG Road,Chennai,Tamil Nadu,145054,13.147924,80.30686,+91-9515247889,localpharmacy427@pharmacy.in,True,False,False,DL-36483-108
+PH00429,Wellness Forever Bangalore 29,Wellness Forever,310 Anna Nagar,Bangalore,Karnataka,387865,13.058767,77.518696,+91-8940719464,wellnessforever428@pharmacy.in,True,True,False,DL-24916-284
+PH00430,Jan Aushadhi Kendra Hyderabad 30,Jan Aushadhi Kendra,96 Indiranagar,Hyderabad,Telangana,453268,17.286948,78.469624,+91-8500090077,janaushadhikendra429@pharmacy.in,True,True,True,DL-21701-527
+PH00431,Jan Aushadhi Kendra Hyderabad 31,Jan Aushadhi Kendra,431 Anna Nagar,Hyderabad,Telangana,326848,17.402839,78.475989,+91-8696724799,janaushadhikendra430@pharmacy.in,False,True,True,DL-85080-860
+PH00432,Netmeds Chennai 32,Netmeds,363 Koramangala,Chennai,Tamil Nadu,281884,13.147229,80.212789,+91-9265095852,netmeds431@pharmacy.in,False,False,False,DL-88582-182
+PH00433,Local Pharmacy Hyderabad 33,Local Pharmacy,178 Koramangala,Hyderabad,Telangana,444265,17.356709,78.464035,+91-7404955319,localpharmacy432@pharmacy.in,True,False,False,DL-20496-155
+PH00434,Medlife Delhi 34,Medlife,26 T Nagar,Delhi,Delhi,994086,28.803263,77.127875,+91-8486648849,medlife433@pharmacy.in,False,False,False,DL-31772-133
+PH00435,CareOnGo Hyderabad 35,CareOnGo,138 T Nagar,Hyderabad,Telangana,482566,17.434982,78.465574,+91-9979091752,careongo434@pharmacy.in,False,True,False,DL-50760-911
+PH00436,Apollo Pharmacy Pune 36,Apollo Pharmacy,32 Koramangala,Pune,Maharashtra,388300,18.581691,73.902195,+91-9756417913,apollopharmacy435@pharmacy.in,False,False,False,DL-34516-927
+PH00437,PharmEasy Hyderabad 37,PharmEasy,134 Nehru Place,Hyderabad,Telangana,637973,17.395886,78.444999,+91-9722236148,pharmeasy436@pharmacy.in,False,True,False,DL-47375-219
+PH00438,Netmeds Delhi 38,Netmeds,341 Jubilee Hills,Delhi,Delhi,962076,28.678448,77.047166,+91-7557069039,netmeds437@pharmacy.in,True,False,False,DL-82378-525
+PH00439,CareOnGo Chennai 39,CareOnGo,380 Park Street,Chennai,Tamil Nadu,968679,13.027262,80.251229,+91-8450034581,careongo438@pharmacy.in,True,True,False,DL-82962-749
+PH00440,MedPlus Kolkata 40,MedPlus,229 Park Street,Kolkata,West Bengal,239711,22.545109,88.272743,+91-7243539712,medplus439@pharmacy.in,True,True,False,DL-42694-935
+PH00441,1mg Lucknow 41,1mg,115 Banjara Hills,Lucknow,Uttar Pradesh,116811,26.768622,80.950986,+91-7385999197,1mg440@pharmacy.in,True,False,False,DL-45857-428
+PH00442,Netmeds Bangalore 42,Netmeds,144 Anna Nagar,Bangalore,Karnataka,393387,12.904003,77.540045,+91-9742477783,netmeds441@pharmacy.in,True,True,False,DL-31912-421
+PH00443,Apollo Pharmacy Lucknow 43,Apollo Pharmacy,117 Park Street,Lucknow,Uttar Pradesh,840154,26.797389,80.91743,+91-9326318229,apollopharmacy442@pharmacy.in,True,True,False,DL-38133-952
+PH00444,Wellness Forever Jaipur 44,Wellness Forever,354 Banjara Hills,Jaipur,Rajasthan,457835,26.878736,75.694277,+91-8746801623,wellnessforever443@pharmacy.in,True,False,False,DL-84772-280
+PH00445,Jan Aushadhi Kendra Jaipur 45,Jan Aushadhi Kendra,382 Koramangala,Jaipur,Rajasthan,971205,26.877203,75.724052,+91-8662590889,janaushadhikendra444@pharmacy.in,True,True,True,DL-41808-677
+PH00446,Jan Aushadhi Kendra Delhi 46,Jan Aushadhi Kendra,336 Park Street,Delhi,Delhi,370812,28.672971,77.058263,+91-8343913887,janaushadhikendra445@pharmacy.in,False,True,True,DL-71229-217
+PH00447,Local Pharmacy Chennai 47,Local Pharmacy,429 Brigade Road,Chennai,Tamil Nadu,596151,13.166131,80.363026,+91-9480736801,localpharmacy446@pharmacy.in,False,False,False,DL-92642-832
+PH00448,Truemeds Delhi 48,Truemeds,374 Jubilee Hills,Delhi,Delhi,737145,28.749255,77.077602,+91-8647854077,truemeds447@pharmacy.in,True,True,False,DL-37526-788
+PH00449,Truemeds Jaipur 49,Truemeds,348 Park Street,Jaipur,Rajasthan,624178,26.96573,75.704623,+91-9154365804,truemeds448@pharmacy.in,False,True,False,DL-87054-612
+PH00450,Medlife Jaipur 50,Medlife,467 Anna Nagar,Jaipur,Rajasthan,230019,26.932504,75.724388,+91-8683333760,medlife449@pharmacy.in,True,False,False,DL-22003-815
+PH00451,Wellness Forever Jaipur 1,Wellness Forever,241 Koramangala,Jaipur,Rajasthan,142365,26.894744,75.773194,+91-8456450537,wellnessforever450@pharmacy.in,False,True,False,DL-48322-844
+PH00452,Medlife Hyderabad 2,Medlife,184 Banjara Hills,Hyderabad,Telangana,294991,17.384378,78.568395,+91-9123310583,medlife451@pharmacy.in,False,False,False,DL-30551-619
+PH00453,Apollo Pharmacy Hyderabad 3,Apollo Pharmacy,366 Nehru Place,Hyderabad,Telangana,543048,17.464605,78.4681,+91-9611381118,apollopharmacy452@pharmacy.in,False,False,False,DL-30729-698
+PH00454,CareOnGo Mumbai 4,CareOnGo,227 Park Street,Mumbai,Maharashtra,145859,19.012479,72.802102,+91-9900837130,careongo453@pharmacy.in,True,False,False,DL-63414-508
+PH00455,Medlife Hyderabad 5,Medlife,397 Indiranagar,Hyderabad,Telangana,152120,17.336437,78.433573,+91-7830323961,medlife454@pharmacy.in,False,False,False,DL-82006-768
+PH00456,Jan Aushadhi Kendra Chennai 6,Jan Aushadhi Kendra,239 Jubilee Hills,Chennai,Tamil Nadu,167195,13.029134,80.202529,+91-7395904558,janaushadhikendra455@pharmacy.in,True,False,True,DL-19151-770
+PH00457,Medlife Pune 7,Medlife,469 Indiranagar,Pune,Maharashtra,273970,18.609843,73.890755,+91-8451931710,medlife456@pharmacy.in,True,True,False,DL-61185-948
+PH00458,MedPlus Chennai 8,MedPlus,252 Anna Nagar,Chennai,Tamil Nadu,903530,13.086082,80.209414,+91-9286283640,medplus457@pharmacy.in,False,False,False,DL-59415-423
+PH00459,Wellness Forever Pune 9,Wellness Forever,244 Koramangala,Pune,Maharashtra,355394,18.449306,73.94004,+91-8305359409,wellnessforever458@pharmacy.in,True,True,False,DL-26418-285
+PH00460,Netmeds Bangalore 10,Netmeds,34 Nehru Place,Bangalore,Karnataka,796721,13.065183,77.562743,+91-8140685400,netmeds459@pharmacy.in,False,True,False,DL-24781-485
+PH00461,Medlife Pune 11,Medlife,412 Anna Nagar,Pune,Maharashtra,174071,18.431384,73.937183,+91-8794273231,medlife460@pharmacy.in,True,True,False,DL-67901-780
+PH00462,Wellness Forever Hyderabad 12,Wellness Forever,193 Brigade Road,Hyderabad,Telangana,947171,17.320116,78.505651,+91-7962823891,wellnessforever461@pharmacy.in,False,True,False,DL-99537-222
+PH00463,MedPlus Delhi 13,MedPlus,401 Jubilee Hills,Delhi,Delhi,922620,28.68583,77.115619,+91-8269915963,medplus462@pharmacy.in,True,False,False,DL-15794-904
+PH00464,Wellness Forever Delhi 14,Wellness Forever,482 Koramangala,Delhi,Delhi,318665,28.802579,77.161852,+91-9848158881,wellnessforever463@pharmacy.in,True,True,False,DL-87361-150
+PH00465,Netmeds Hyderabad 15,Netmeds,307 Nehru Place,Hyderabad,Telangana,195691,17.418286,78.505018,+91-9188839981,netmeds464@pharmacy.in,False,False,False,DL-71913-919
+PH00466,Wellness Forever Ahmedabad 16,Wellness Forever,497 Park Street,Ahmedabad,Gujarat,185468,23.056368,72.589445,+91-8132165163,wellnessforever465@pharmacy.in,True,True,False,DL-94671-879
+PH00467,Medlife Mumbai 17,Medlife,251 Jubilee Hills,Mumbai,Maharashtra,253527,19.064187,72.802222,+91-7144334746,medlife466@pharmacy.in,False,False,False,DL-16367-879
+PH00468,Hospital Pharmacy Bangalore 18,Hospital Pharmacy,285 T Nagar,Bangalore,Karnataka,872118,12.976601,77.528158,+91-8630427851,hospitalpharmacy467@pharmacy.in,False,False,False,DL-56208-693
+PH00469,Apollo Pharmacy Mumbai 19,Apollo Pharmacy,392 Brigade Road,Mumbai,Maharashtra,101594,19.029894,72.96841,+91-7876836455,apollopharmacy468@pharmacy.in,False,True,False,DL-31333-398
+PH00470,Truemeds Lucknow 20,Truemeds,414 T Nagar,Lucknow,Uttar Pradesh,481231,26.943686,80.949166,+91-7298155133,truemeds469@pharmacy.in,False,False,False,DL-73664-617
+PH00471,Jan Aushadhi Kendra Jaipur 21,Jan Aushadhi Kendra,328 Park Street,Jaipur,Rajasthan,130738,26.970811,75.864358,+91-8392369262,janaushadhikendra470@pharmacy.in,True,True,True,DL-10510-614
+PH00472,1mg Lucknow 22,1mg,319 Indiranagar,Lucknow,Uttar Pradesh,741605,26.872374,80.879377,+91-7675760301,1mg471@pharmacy.in,True,False,False,DL-53068-786
+PH00473,PharmEasy Delhi 23,PharmEasy,147 Park Street,Delhi,Delhi,372533,28.638518,77.042474,+91-7862721941,pharmeasy472@pharmacy.in,False,False,False,DL-23996-842
+PH00474,CareOnGo Kolkata 24,CareOnGo,69 Indiranagar,Kolkata,West Bengal,512609,22.495561,88.413632,+91-7138503637,careongo473@pharmacy.in,False,False,False,DL-95254-777
+PH00475,MedPlus Bangalore 25,MedPlus,114 T Nagar,Bangalore,Karnataka,196818,12.947619,77.606908,+91-9261001781,medplus474@pharmacy.in,True,True,False,DL-29012-317
+PH00476,CareOnGo Bangalore 26,CareOnGo,51 Banjara Hills,Bangalore,Karnataka,799500,13.047557,77.566125,+91-8459569964,careongo475@pharmacy.in,True,True,False,DL-79486-439
+PH00477,Netmeds Mumbai 27,Netmeds,475 Nehru Place,Mumbai,Maharashtra,893353,18.998865,72.88083,+91-9038353978,netmeds476@pharmacy.in,True,True,False,DL-69137-500
+PH00478,Truemeds Mumbai 28,Truemeds,211 Park Street,Mumbai,Maharashtra,388693,19.010317,72.851625,+91-8435410817,truemeds477@pharmacy.in,False,False,False,DL-34354-799
+PH00479,Jan Aushadhi Kendra Pune 29,Jan Aushadhi Kendra,420 T Nagar,Pune,Maharashtra,776505,18.450631,73.908529,+91-8911949511,janaushadhikendra478@pharmacy.in,False,True,True,DL-61275-252
+PH00480,Truemeds Jaipur 30,Truemeds,150 MG Road,Jaipur,Rajasthan,991010,26.8305,75.831084,+91-7260989134,truemeds479@pharmacy.in,True,True,False,DL-77757-901
+PH00481,Myra Medicines Jaipur 31,Myra Medicines,306 Anna Nagar,Jaipur,Rajasthan,660493,26.984076,75.711773,+91-8095250429,myramedicines480@pharmacy.in,False,True,False,DL-54658-725
+PH00482,Wellness Forever Bangalore 32,Wellness Forever,114 Park Street,Bangalore,Karnataka,181602,12.949088,77.677706,+91-7817362751,wellnessforever481@pharmacy.in,True,False,False,DL-34598-909
+PH00483,Myra Medicines Bangalore 33,Myra Medicines,341 Park Street,Bangalore,Karnataka,684499,13.007358,77.635574,+91-8304216776,myramedicines482@pharmacy.in,True,False,False,DL-15898-781
+PH00484,Apollo Pharmacy Lucknow 34,Apollo Pharmacy,262 T Nagar,Lucknow,Uttar Pradesh,144893,26.884247,80.955426,+91-7390043629,apollopharmacy483@pharmacy.in,True,True,False,DL-74912-202
+PH00485,Medlife Kolkata 35,Medlife,77 T Nagar,Kolkata,West Bengal,457173,22.62361,88.294956,+91-9298928006,medlife484@pharmacy.in,True,True,False,DL-17620-259
+PH00486,PharmEasy Delhi 36,PharmEasy,419 T Nagar,Delhi,Delhi,605976,28.646759,77.00441,+91-7938143015,pharmeasy485@pharmacy.in,False,True,False,DL-30394-955
+PH00487,Local Pharmacy Jaipur 37,Local Pharmacy,47 T Nagar,Jaipur,Rajasthan,511718,26.929904,75.805542,+91-9480565472,localpharmacy486@pharmacy.in,True,False,False,DL-19132-878
+PH00488,Hospital Pharmacy Hyderabad 38,Hospital Pharmacy,21 T Nagar,Hyderabad,Telangana,753378,17.410823,78.436092,+91-9641961123,hospitalpharmacy487@pharmacy.in,False,True,False,DL-73070-176
+PH00489,MedPlus Ahmedabad 39,MedPlus,50 Anna Nagar,Ahmedabad,Gujarat,339717,23.02906,72.62769,+91-7000208579,medplus488@pharmacy.in,False,True,False,DL-58680-979
+PH00490,Apollo Pharmacy Chennai 40,Apollo Pharmacy,267 Nehru Place,Chennai,Tamil Nadu,761979,13.165562,80.246552,+91-9848012412,apollopharmacy489@pharmacy.in,True,True,False,DL-79437-481
+PH00491,Myra Medicines Jaipur 41,Myra Medicines,108 Banjara Hills,Jaipur,Rajasthan,115286,26.849562,75.781255,+91-8267727156,myramedicines490@pharmacy.in,True,True,False,DL-65237-169
+PH00492,Jan Aushadhi Kendra Delhi 42,Jan Aushadhi Kendra,118 Koramangala,Delhi,Delhi,582290,28.667052,77.182508,+91-8630521423,janaushadhikendra491@pharmacy.in,True,False,True,DL-84563-894
+PH00493,Local Pharmacy Pune 43,Local Pharmacy,17 Park Street,Pune,Maharashtra,133757,18.613495,73.850552,+91-8123912076,localpharmacy492@pharmacy.in,True,True,False,DL-71708-980
+PH00494,1mg Hyderabad 44,1mg,437 Anna Nagar,Hyderabad,Telangana,162528,17.472917,78.473189,+91-9254281725,1mg493@pharmacy.in,True,False,False,DL-68466-721
+PH00495,Medlife Pune 45,Medlife,397 Brigade Road,Pune,Maharashtra,134077,18.607138,73.927865,+91-7575903827,medlife494@pharmacy.in,False,False,False,DL-63849-171
+PH00496,1mg Hyderabad 46,1mg,238 MG Road,Hyderabad,Telangana,744809,17.410406,78.51014,+91-7524910853,1mg495@pharmacy.in,True,False,False,DL-12081-492
+PH00497,PharmEasy Delhi 47,PharmEasy,209 Anna Nagar,Delhi,Delhi,203153,28.708266,77.03211,+91-8823138238,pharmeasy496@pharmacy.in,False,True,False,DL-49302-350
+PH00498,1mg Bangalore 48,1mg,434 Anna Nagar,Bangalore,Karnataka,322443,13.007217,77.498073,+91-8871677845,1mg497@pharmacy.in,True,True,False,DL-72679-358
+PH00499,Wellness Forever Ahmedabad 49,Wellness Forever,318 Banjara Hills,Ahmedabad,Gujarat,772732,22.929208,72.533257,+91-8478163836,wellnessforever498@pharmacy.in,False,True,False,DL-34820-386
+PH00500,Jan Aushadhi Kendra Delhi 50,Jan Aushadhi Kendra,276 Koramangala,Delhi,Delhi,324710,28.768794,77.037413,+91-7034459510,janaushadhikendra499@pharmacy.in,False,True,True,DL-81937-306

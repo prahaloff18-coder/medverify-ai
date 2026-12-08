@@ -1,0 +1,1501 @@
+pharmacy_id,medicine_name,form,price_inr,mrp_inr,discount_percent,in_stock,quantity_available,last_updated
+PH00001,Paracetamol 500mg,tablet,35.08,41.37,9.6,False,22,2024-01-15
+PH00001,Ibuprofen 400mg,tablet,37.15,45.91,8.7,False,49,2024-01-15
+PH00001,Amoxicillin 500mg,capsule,90.71,113.87,1.9,True,1,2024-01-15
+PH00001,Azithromycin 500mg,tablet,117.15,141.71,5.7,True,35,2024-01-15
+PH00001,Metformin 500mg,tablet,45.87,55.78,0.2,False,27,2024-01-15
+PH00001,Amlodipine 5mg,tablet,35.21,43.52,3.7,True,29,2024-01-15
+PH00001,Losartan 50mg,tablet,43.09,55.9,0.5,True,78,2024-01-15
+PH00001,Atorvastatin 10mg,tablet,68.84,81.17,0.8,True,15,2024-01-15
+PH00001,Omeprazole 20mg,capsule,65.57,78.81,18.8,True,19,2024-01-15
+PH00001,Cetirizine 10mg,tablet,34.41,39.51,3.8,True,96,2024-01-15
+PH00001,Vitamin D3 60000 IU,capsule,89.8,117.05,13.1,False,49,2024-01-15
+PH00001,Folic Acid 5mg,tablet,8.31,10.37,19.4,True,83,2024-01-15
+PH00001,Calcium Carbonate 500mg,tablet,40.07,51.66,10.2,True,1,2024-01-15
+PH00001,Multivitamin,tablet,160.98,221.95,12.8,True,82,2024-01-15
+PH00001,ORS Powder,sachet,29.24,37.63,14.9,True,65,2024-01-15
+PH00002,Paracetamol 500mg,tablet,20.26,28.03,15.1,True,47,2024-01-15
+PH00002,Ibuprofen 400mg,tablet,45.58,61.44,18.7,True,98,2024-01-15
+PH00002,Amoxicillin 500mg,capsule,126.76,175.63,17.5,True,35,2024-01-15
+PH00002,Azithromycin 500mg,tablet,99.49,135.37,18.3,False,84,2024-01-15
+PH00002,Metformin 500mg,tablet,50.17,70.04,4.8,False,26,2024-01-15
+PH00002,Amlodipine 5mg,tablet,53.11,61.31,10.4,True,68,2024-01-15
+PH00002,Losartan 50mg,tablet,92.7,106.01,20.0,False,71,2024-01-15
+PH00002,Atorvastatin 10mg,tablet,99.32,115.41,8.2,True,50,2024-01-15
+PH00002,Omeprazole 20mg,capsule,30.94,39.86,9.3,False,80,2024-01-15
+PH00002,Cetirizine 10mg,tablet,12.94,16.15,4.0,False,87,2024-01-15
+PH00002,Vitamin D3 60000 IU,capsule,99.37,118.39,14.0,True,62,2024-01-15
+PH00002,Folic Acid 5mg,tablet,8.08,10.32,2.5,True,64,2024-01-15
+PH00002,Calcium Carbonate 500mg,tablet,19.85,26.84,11.5,True,6,2024-01-15
+PH00002,Multivitamin,tablet,105.42,116.59,16.8,False,25,2024-01-15
+PH00002,ORS Powder,sachet,24.55,30.35,10.8,True,71,2024-01-15
+PH00003,Paracetamol 500mg,tablet,12.87,14.24,17.9,True,3,2024-01-15
+PH00003,Ibuprofen 400mg,tablet,26.55,34.5,6.4,True,57,2024-01-15
+PH00003,Amoxicillin 500mg,capsule,62.17,85.41,8.0,True,74,2024-01-15
+PH00003,Azithromycin 500mg,tablet,161.68,226.08,9.2,True,38,2024-01-15
+PH00003,Metformin 500mg,tablet,39.26,49.83,4.1,True,97,2024-01-15
+PH00003,Amlodipine 5mg,tablet,20.98,24.6,19.5,True,20,2024-01-15
+PH00003,Losartan 50mg,tablet,72.86,99.47,8.1,True,94,2024-01-15
+PH00003,Atorvastatin 10mg,tablet,58.1,80.03,2.6,False,19,2024-01-15
+PH00003,Omeprazole 20mg,capsule,50.82,67.73,13.7,False,8,2024-01-15
+PH00003,Cetirizine 10mg,tablet,22.09,25.36,11.0,True,26,2024-01-15
+PH00003,Vitamin D3 60000 IU,capsule,75.23,96.48,4.0,True,55,2024-01-15
+PH00003,Folic Acid 5mg,tablet,9.05,10.47,5.1,True,69,2024-01-15
+PH00003,Calcium Carbonate 500mg,tablet,27.75,33.16,19.2,False,84,2024-01-15
+PH00003,Multivitamin,tablet,147.95,194.54,3.6,True,4,2024-01-15
+PH00003,ORS Powder,sachet,11.38,13.72,14.3,False,58,2024-01-15
+PH00004,Paracetamol 500mg,tablet,12.85,16.16,3.4,True,70,2024-01-15
+PH00004,Ibuprofen 400mg,tablet,22.47,26.38,19.9,True,45,2024-01-15
+PH00004,Amoxicillin 500mg,capsule,74.93,102.45,17.2,True,51,2024-01-15
+PH00004,Azithromycin 500mg,tablet,186.82,242.81,15.5,True,49,2024-01-15
+PH00004,Metformin 500mg,tablet,34.48,43.34,0.2,True,64,2024-01-15
+PH00004,Amlodipine 5mg,tablet,23.89,28.24,4.3,True,27,2024-01-15
+PH00004,Losartan 50mg,tablet,59.22,77.56,7.4,False,74,2024-01-15
+PH00004,Atorvastatin 10mg,tablet,57.97,64.53,18.5,True,8,2024-01-15
+PH00004,Omeprazole 20mg,capsule,48.85,67.26,0.4,True,66,2024-01-15
+PH00004,Cetirizine 10mg,tablet,20.32,25.89,8.6,False,54,2024-01-15
+PH00004,Vitamin D3 60000 IU,capsule,51.9,68.93,0.5,True,39,2024-01-15
+PH00004,Folic Acid 5mg,tablet,9.32,12.49,13.9,False,63,2024-01-15
+PH00004,Calcium Carbonate 500mg,tablet,22.31,30.35,16.4,True,32,2024-01-15
+PH00004,Multivitamin,tablet,79.58,98.43,5.7,True,52,2024-01-15
+PH00004,ORS Powder,sachet,11.44,15.36,3.9,True,33,2024-01-15
+PH00005,Paracetamol 500mg,tablet,15.98,19.11,0.1,True,95,2024-01-15
+PH00005,Ibuprofen 400mg,tablet,46.93,65.04,1.4,True,70,2024-01-15
+PH00005,Amoxicillin 500mg,capsule,121.18,146.89,1.0,True,59,2024-01-15
+PH00005,Azithromycin 500mg,tablet,115.11,139.33,4.4,True,65,2024-01-15
+PH00005,Metformin 500mg,tablet,26.78,36.12,6.3,True,18,2024-01-15
+PH00005,Amlodipine 5mg,tablet,50.7,56.46,4.4,False,81,2024-01-15
+PH00005,Losartan 50mg,tablet,44.41,58.71,12.8,False,92,2024-01-15
+PH00005,Atorvastatin 10mg,tablet,47.62,64.31,10.0,True,39,2024-01-15
+PH00005,Omeprazole 20mg,capsule,54.12,61.0,3.5,True,100,2024-01-15
+PH00005,Cetirizine 10mg,tablet,27.31,33.99,7.0,True,96,2024-01-15
+PH00005,Vitamin D3 60000 IU,capsule,39.85,55.3,7.5,True,54,2024-01-15
+PH00005,Folic Acid 5mg,tablet,20.04,27.93,19.2,True,49,2024-01-15
+PH00005,Calcium Carbonate 500mg,tablet,45.78,58.52,15.0,True,56,2024-01-15
+PH00005,Multivitamin,tablet,98.72,133.5,3.3,True,41,2024-01-15
+PH00005,ORS Powder,sachet,12.42,14.35,16.1,True,87,2024-01-15
+PH00006,Paracetamol 500mg,tablet,17.91,22.53,14.2,True,17,2024-01-15
+PH00006,Ibuprofen 400mg,tablet,21.73,29.34,17.7,True,45,2024-01-15
+PH00006,Amoxicillin 500mg,capsule,97.36,128.0,16.1,True,85,2024-01-15
+PH00006,Azithromycin 500mg,tablet,94.08,110.86,1.8,True,38,2024-01-15
+PH00006,Metformin 500mg,tablet,41.78,46.69,10.9,True,3,2024-01-15
+PH00006,Amlodipine 5mg,tablet,22.68,26.64,2.0,True,2,2024-01-15
+PH00006,Losartan 50mg,tablet,67.89,82.67,8.6,True,46,2024-01-15
+PH00006,Atorvastatin 10mg,tablet,31.15,39.03,0.2,False,15,2024-01-15
+PH00006,Omeprazole 20mg,capsule,46.47,55.99,7.0,False,66,2024-01-15
+PH00006,Cetirizine 10mg,tablet,28.23,31.17,16.3,True,77,2024-01-15
+PH00006,Vitamin D3 60000 IU,capsule,97.83,115.78,12.7,True,96,2024-01-15
+PH00006,Folic Acid 5mg,tablet,12.54,17.29,7.9,True,22,2024-01-15
+PH00006,Calcium Carbonate 500mg,tablet,15.54,20.74,0.6,True,32,2024-01-15
+PH00006,Multivitamin,tablet,59.05,79.35,5.7,True,51,2024-01-15
+PH00006,ORS Powder,sachet,17.71,22.22,2.7,True,66,2024-01-15
+PH00007,Paracetamol 500mg,tablet,19.66,24.39,11.4,True,61,2024-01-15
+PH00007,Ibuprofen 400mg,tablet,36.85,47.39,13.8,True,7,2024-01-15
+PH00007,Amoxicillin 500mg,capsule,103.96,115.59,17.0,True,85,2024-01-15
+PH00007,Azithromycin 500mg,tablet,85.84,96.1,8.3,False,34,2024-01-15
+PH00007,Metformin 500mg,tablet,38.65,53.11,7.6,True,23,2024-01-15
+PH00007,Amlodipine 5mg,tablet,29.02,34.55,6.9,True,45,2024-01-15
+PH00007,Losartan 50mg,tablet,65.37,89.49,2.6,True,65,2024-01-15
+PH00007,Atorvastatin 10mg,tablet,38.45,50.54,10.9,True,56,2024-01-15
+PH00007,Omeprazole 20mg,capsule,52.77,71.63,4.0,True,60,2024-01-15
+PH00007,Cetirizine 10mg,tablet,29.33,39.65,14.3,True,30,2024-01-15
+PH00007,Vitamin D3 60000 IU,capsule,54.69,65.23,17.2,True,70,2024-01-15
+PH00007,Folic Acid 5mg,tablet,17.34,23.08,13.3,True,13,2024-01-15
+PH00007,Calcium Carbonate 500mg,tablet,35.46,48.41,5.8,True,45,2024-01-15
+PH00007,Multivitamin,tablet,127.4,155.52,10.7,True,37,2024-01-15
+PH00007,ORS Powder,sachet,19.62,27.45,4.0,True,41,2024-01-15
+PH00008,Paracetamol 500mg,tablet,10.59,14.18,14.4,False,66,2024-01-15
+PH00008,Ibuprofen 400mg,tablet,18.53,25.07,1.6,True,12,2024-01-15
+PH00008,Amoxicillin 500mg,capsule,118.14,162.74,19.1,True,10,2024-01-15
+PH00008,Azithromycin 500mg,tablet,156.58,204.28,9.2,True,0,2024-01-15
+PH00008,Metformin 500mg,tablet,36.89,50.26,4.8,True,12,2024-01-15
+PH00008,Amlodipine 5mg,tablet,42.07,56.2,19.9,True,33,2024-01-15
+PH00008,Losartan 50mg,tablet,26.58,35.28,10.3,True,87,2024-01-15
+PH00008,Atorvastatin 10mg,tablet,75.13,100.76,14.7,True,42,2024-01-15
+PH00008,Omeprazole 20mg,capsule,56.62,66.97,12.8,True,1,2024-01-15
+PH00008,Cetirizine 10mg,tablet,11.0,14.84,15.0,True,55,2024-01-15
+PH00008,Vitamin D3 60000 IU,capsule,33.25,40.81,9.2,True,20,2024-01-15
+PH00008,Folic Acid 5mg,tablet,8.73,10.44,5.5,True,80,2024-01-15
+PH00008,Calcium Carbonate 500mg,tablet,31.81,41.85,2.6,True,94,2024-01-15
+PH00008,Multivitamin,tablet,127.77,146.16,10.8,True,89,2024-01-15
+PH00008,ORS Powder,sachet,23.19,25.79,15.2,False,32,2024-01-15
+PH00009,Paracetamol 500mg,tablet,6.85,8.62,11.1,True,4,2024-01-15
+PH00009,Ibuprofen 400mg,tablet,23.43,27.21,10.7,True,12,2024-01-15
+PH00009,Amoxicillin 500mg,capsule,66.47,87.27,6.0,True,22,2024-01-15
+PH00009,Azithromycin 500mg,tablet,71.46,80.12,14.2,True,98,2024-01-15
+PH00009,Metformin 500mg,tablet,23.1,29.42,10.2,True,85,2024-01-15
+PH00009,Amlodipine 5mg,tablet,20.22,23.52,8.9,False,1,2024-01-15
+PH00009,Losartan 50mg,tablet,15.77,17.35,16.0,False,38,2024-01-15
+PH00009,Atorvastatin 10mg,tablet,31.85,38.67,5.6,True,13,2024-01-15
+PH00009,Omeprazole 20mg,capsule,19.65,25.79,5.0,False,44,2024-01-15
+PH00009,Cetirizine 10mg,tablet,17.53,21.41,5.2,True,69,2024-01-15
+PH00009,Vitamin D3 60000 IU,capsule,23.51,27.78,10.9,True,75,2024-01-15
+PH00009,Folic Acid 5mg,tablet,8.41,10.87,11.5,False,44,2024-01-15
+PH00009,Calcium Carbonate 500mg,tablet,18.0,21.63,10.8,True,89,2024-01-15
+PH00009,Multivitamin,tablet,75.28,98.75,16.8,False,98,2024-01-15
+PH00009,ORS Powder,sachet,6.8,9.1,2.6,True,1,2024-01-15
+PH00010,Paracetamol 500mg,tablet,11.75,16.15,5.6,True,28,2024-01-15
+PH00010,Ibuprofen 400mg,tablet,25.8,32.9,13.4,True,26,2024-01-15
+PH00010,Amoxicillin 500mg,capsule,94.55,131.06,12.4,True,89,2024-01-15
+PH00010,Azithromycin 500mg,tablet,134.3,155.27,2.0,True,79,2024-01-15
+PH00010,Metformin 500mg,tablet,46.69,57.33,15.8,True,75,2024-01-15
+PH00010,Amlodipine 5mg,tablet,32.69,44.04,0.6,True,93,2024-01-15
+PH00010,Losartan 50mg,tablet,72.39,95.32,4.6,True,18,2024-01-15
+PH00010,Atorvastatin 10mg,tablet,38.62,53.33,0.5,True,62,2024-01-15
+PH00010,Omeprazole 20mg,capsule,58.86,74.05,10.2,True,4,2024-01-15
+PH00010,Cetirizine 10mg,tablet,22.33,30.76,4.9,True,19,2024-01-15
+PH00010,Vitamin D3 60000 IU,capsule,63.39,86.67,17.8,True,73,2024-01-15
+PH00010,Folic Acid 5mg,tablet,18.57,25.19,6.1,True,20,2024-01-15
+PH00010,Calcium Carbonate 500mg,tablet,21.47,24.54,16.4,False,38,2024-01-15
+PH00010,Multivitamin,tablet,113.46,139.75,9.9,True,64,2024-01-15
+PH00010,ORS Powder,sachet,22.25,30.84,11.1,True,6,2024-01-15
+PH00011,Paracetamol 500mg,tablet,14.7,18.69,3.1,False,88,2024-01-15
+PH00011,Ibuprofen 400mg,tablet,30.07,39.81,18.6,False,12,2024-01-15
+PH00011,Amoxicillin 500mg,capsule,76.07,92.51,10.4,True,27,2024-01-15
+PH00011,Azithromycin 500mg,tablet,178.91,207.94,15.4,True,32,2024-01-15
+PH00011,Metformin 500mg,tablet,53.96,66.06,9.4,True,6,2024-01-15
+PH00011,Amlodipine 5mg,tablet,46.4,64.23,12.8,True,66,2024-01-15
+PH00011,Losartan 50mg,tablet,61.26,83.29,0.8,True,85,2024-01-15
+PH00011,Atorvastatin 10mg,tablet,76.93,89.73,13.8,True,90,2024-01-15
+PH00011,Omeprazole 20mg,capsule,27.71,37.39,5.8,True,35,2024-01-15
+PH00011,Cetirizine 10mg,tablet,20.09,22.5,18.4,True,48,2024-01-15
+PH00011,Vitamin D3 60000 IU,capsule,83.95,95.34,19.6,True,75,2024-01-15
+PH00011,Folic Acid 5mg,tablet,18.07,25.02,18.5,True,56,2024-01-15
+PH00011,Calcium Carbonate 500mg,tablet,24.81,31.13,14.4,True,5,2024-01-15
+PH00011,Multivitamin,tablet,90.69,125.27,9.1,True,58,2024-01-15
+PH00011,ORS Powder,sachet,21.02,25.79,3.1,True,72,2024-01-15
+PH00012,Paracetamol 500mg,tablet,17.83,21.51,14.7,True,62,2024-01-15
+PH00012,Ibuprofen 400mg,tablet,16.59,19.95,9.2,True,69,2024-01-15
+PH00012,Amoxicillin 500mg,capsule,56.46,74.78,16.1,False,21,2024-01-15
+PH00012,Azithromycin 500mg,tablet,131.16,164.37,13.0,False,57,2024-01-15
+PH00012,Metformin 500mg,tablet,50.34,66.61,10.8,True,35,2024-01-15
+PH00012,Amlodipine 5mg,tablet,29.45,33.01,4.1,True,78,2024-01-15
+PH00012,Losartan 50mg,tablet,74.16,86.95,18.9,True,17,2024-01-15
+PH00012,Atorvastatin 10mg,tablet,30.9,37.8,3.5,True,85,2024-01-15
+PH00012,Omeprazole 20mg,capsule,43.79,60.64,3.1,True,49,2024-01-15
+PH00012,Cetirizine 10mg,tablet,27.18,33.22,16.5,True,2,2024-01-15
+PH00012,Vitamin D3 60000 IU,capsule,38.3,50.61,6.5,False,38,2024-01-15
+PH00012,Folic Acid 5mg,tablet,15.2,19.72,8.4,True,90,2024-01-15
+PH00012,Calcium Carbonate 500mg,tablet,19.15,21.22,0.3,True,66,2024-01-15
+PH00012,Multivitamin,tablet,118.89,138.52,10.7,True,46,2024-01-15
+PH00012,ORS Powder,sachet,21.38,28.78,3.1,True,54,2024-01-15
+PH00013,Paracetamol 500mg,tablet,13.82,16.79,18.7,False,58,2024-01-15
+PH00013,Ibuprofen 400mg,tablet,22.48,25.74,12.1,True,12,2024-01-15
+PH00013,Amoxicillin 500mg,capsule,101.22,123.38,3.5,True,47,2024-01-15
+PH00013,Azithromycin 500mg,tablet,118.14,140.93,2.1,True,37,2024-01-15
+PH00013,Metformin 500mg,tablet,25.87,33.3,11.2,True,77,2024-01-15
+PH00013,Amlodipine 5mg,tablet,39.11,49.15,0.5,True,56,2024-01-15
+PH00013,Losartan 50mg,tablet,59.56,72.39,17.4,True,78,2024-01-15
+PH00013,Atorvastatin 10mg,tablet,89.99,103.24,5.2,True,17,2024-01-15
+PH00013,Omeprazole 20mg,capsule,52.4,72.62,4.7,True,82,2024-01-15
+PH00013,Cetirizine 10mg,tablet,21.34,24.94,15.0,False,10,2024-01-15
+PH00013,Vitamin D3 60000 IU,capsule,39.13,50.94,4.3,True,54,2024-01-15
+PH00013,Folic Acid 5mg,tablet,19.17,26.28,13.4,True,42,2024-01-15
+PH00013,Calcium Carbonate 500mg,tablet,34.89,43.87,2.9,False,86,2024-01-15
+PH00013,Multivitamin,tablet,88.12,98.44,4.5,True,77,2024-01-15
+PH00013,ORS Powder,sachet,22.82,31.5,10.6,True,80,2024-01-15
+PH00014,Paracetamol 500mg,tablet,28.9,36.87,4.1,True,96,2024-01-15
+PH00014,Ibuprofen 400mg,tablet,17.86,23.56,0.1,True,94,2024-01-15
+PH00014,Amoxicillin 500mg,capsule,68.72,92.09,5.9,True,8,2024-01-15
+PH00014,Azithromycin 500mg,tablet,105.99,119.84,15.4,True,77,2024-01-15
+PH00014,Metformin 500mg,tablet,24.39,27.22,9.0,True,8,2024-01-15
+PH00014,Amlodipine 5mg,tablet,44.6,60.66,15.4,False,89,2024-01-15
+PH00014,Losartan 50mg,tablet,78.62,94.31,12.2,True,91,2024-01-15
+PH00014,Atorvastatin 10mg,tablet,52.92,69.73,11.8,True,19,2024-01-15
+PH00014,Omeprazole 20mg,capsule,38.63,52.41,10.6,True,68,2024-01-15
+PH00014,Cetirizine 10mg,tablet,14.36,16.59,7.4,True,15,2024-01-15
+PH00014,Vitamin D3 60000 IU,capsule,69.85,90.1,16.1,True,17,2024-01-15
+PH00014,Folic Acid 5mg,tablet,11.37,15.11,6.2,True,96,2024-01-15
+PH00014,Calcium Carbonate 500mg,tablet,15.99,21.23,19.6,False,90,2024-01-15
+PH00014,Multivitamin,tablet,129.93,162.08,3.7,True,86,2024-01-15
+PH00014,ORS Powder,sachet,11.84,13.95,11.3,True,9,2024-01-15
+PH00015,Paracetamol 500mg,tablet,20.64,27.9,15.9,True,25,2024-01-15
+PH00015,Ibuprofen 400mg,tablet,28.46,32.11,2.9,True,1,2024-01-15
+PH00015,Amoxicillin 500mg,capsule,97.1,124.39,16.6,True,42,2024-01-15
+PH00015,Azithromycin 500mg,tablet,125.82,156.7,8.8,True,28,2024-01-15
+PH00015,Metformin 500mg,tablet,47.92,63.21,3.3,True,79,2024-01-15
+PH00015,Amlodipine 5mg,tablet,22.38,28.58,9.3,True,71,2024-01-15
+PH00015,Losartan 50mg,tablet,47.75,58.3,14.2,True,60,2024-01-15
+PH00015,Atorvastatin 10mg,tablet,62.94,76.9,3.9,True,87,2024-01-15
+PH00015,Omeprazole 20mg,capsule,20.82,24.41,13.0,False,3,2024-01-15
+PH00015,Cetirizine 10mg,tablet,24.56,34.09,1.8,False,34,2024-01-15
+PH00015,Vitamin D3 60000 IU,capsule,96.93,124.67,2.6,True,9,2024-01-15
+PH00015,Folic Acid 5mg,tablet,15.95,20.16,1.5,False,76,2024-01-15
+PH00015,Calcium Carbonate 500mg,tablet,39.82,48.99,15.1,False,59,2024-01-15
+PH00015,Multivitamin,tablet,144.98,165.59,9.2,False,40,2024-01-15
+PH00015,ORS Powder,sachet,15.12,19.02,8.2,True,9,2024-01-15
+PH00016,Paracetamol 500mg,tablet,23.42,29.97,7.0,True,48,2024-01-15
+PH00016,Ibuprofen 400mg,tablet,22.68,27.72,0.8,True,48,2024-01-15
+PH00016,Amoxicillin 500mg,capsule,105.34,121.19,11.9,True,77,2024-01-15
+PH00016,Azithromycin 500mg,tablet,183.28,202.12,12.8,True,64,2024-01-15
+PH00016,Metformin 500mg,tablet,59.43,74.69,7.2,True,80,2024-01-15
+PH00016,Amlodipine 5mg,tablet,26.55,31.67,1.1,False,66,2024-01-15
+PH00016,Losartan 50mg,tablet,74.37,94.68,6.9,True,72,2024-01-15
+PH00016,Atorvastatin 10mg,tablet,33.7,42.61,9.1,False,80,2024-01-15
+PH00016,Omeprazole 20mg,capsule,32.84,43.94,12.2,False,57,2024-01-15
+PH00016,Cetirizine 10mg,tablet,25.74,35.61,3.0,True,65,2024-01-15
+PH00016,Vitamin D3 60000 IU,capsule,72.55,82.46,18.2,True,52,2024-01-15
+PH00016,Folic Acid 5mg,tablet,6.14,7.29,5.9,True,92,2024-01-15
+PH00016,Calcium Carbonate 500mg,tablet,26.57,35.85,3.0,True,18,2024-01-15
+PH00016,Multivitamin,tablet,82.1,107.38,18.6,True,49,2024-01-15
+PH00016,ORS Powder,sachet,12.6,15.58,9.5,False,21,2024-01-15
+PH00017,Paracetamol 500mg,tablet,20.86,23.29,13.4,True,22,2024-01-15
+PH00017,Ibuprofen 400mg,tablet,31.41,41.2,3.8,True,63,2024-01-15
+PH00017,Amoxicillin 500mg,capsule,116.09,150.94,6.7,False,26,2024-01-15
+PH00017,Azithromycin 500mg,tablet,131.19,157.95,8.7,False,79,2024-01-15
+PH00017,Metformin 500mg,tablet,48.91,63.53,2.4,False,34,2024-01-15
+PH00017,Amlodipine 5mg,tablet,48.98,64.89,3.8,False,6,2024-01-15
+PH00017,Losartan 50mg,tablet,50.69,67.84,11.3,False,87,2024-01-15
+PH00017,Atorvastatin 10mg,tablet,95.91,127.56,7.1,True,48,2024-01-15
+PH00017,Omeprazole 20mg,capsule,57.86,64.43,9.9,True,56,2024-01-15
+PH00017,Cetirizine 10mg,tablet,35.26,41.8,10.5,True,29,2024-01-15
+PH00017,Vitamin D3 60000 IU,capsule,54.44,62.89,8.7,True,43,2024-01-15
+PH00017,Folic Acid 5mg,tablet,8.59,9.65,7.9,True,5,2024-01-15
+PH00017,Calcium Carbonate 500mg,tablet,28.19,38.16,13.8,True,97,2024-01-15
+PH00017,Multivitamin,tablet,101.58,122.49,17.0,True,42,2024-01-15
+PH00017,ORS Powder,sachet,28.96,38.96,8.5,True,65,2024-01-15
+PH00018,Paracetamol 500mg,tablet,16.67,20.24,10.9,False,57,2024-01-15
+PH00018,Ibuprofen 400mg,tablet,18.07,22.0,7.6,True,94,2024-01-15
+PH00018,Amoxicillin 500mg,capsule,82.08,99.7,14.2,True,54,2024-01-15
+PH00018,Azithromycin 500mg,tablet,92.72,116.87,4.8,True,44,2024-01-15
+PH00018,Metformin 500mg,tablet,46.76,63.77,9.9,True,96,2024-01-15
+PH00018,Amlodipine 5mg,tablet,32.66,39.84,2.7,True,8,2024-01-15
+PH00018,Losartan 50mg,tablet,44.01,57.43,9.7,True,25,2024-01-15
+PH00018,Atorvastatin 10mg,tablet,72.66,101.57,5.6,True,24,2024-01-15
+PH00018,Omeprazole 20mg,capsule,54.92,74.57,9.5,True,51,2024-01-15
+PH00018,Cetirizine 10mg,tablet,15.46,20.01,2.1,True,70,2024-01-15
+PH00018,Vitamin D3 60000 IU,capsule,78.84,95.59,9.6,True,13,2024-01-15
+PH00018,Folic Acid 5mg,tablet,13.51,18.63,0.3,True,47,2024-01-15
+PH00018,Calcium Carbonate 500mg,tablet,30.18,36.38,2.1,True,45,2024-01-15
+PH00018,Multivitamin,tablet,86.15,115.86,17.3,True,46,2024-01-15
+PH00018,ORS Powder,sachet,15.87,21.01,0.1,True,5,2024-01-15
+PH00019,Paracetamol 500mg,tablet,13.85,16.49,12.8,True,12,2024-01-15
+PH00019,Ibuprofen 400mg,tablet,34.4,42.56,5.6,True,7,2024-01-15
+PH00019,Amoxicillin 500mg,capsule,109.16,145.77,17.3,True,28,2024-01-15
+PH00019,Azithromycin 500mg,tablet,154.37,173.19,17.4,True,64,2024-01-15
+PH00019,Metformin 500mg,tablet,37.4,42.31,18.9,True,90,2024-01-15
+PH00019,Amlodipine 5mg,tablet,44.08,53.46,1.2,True,48,2024-01-15
+PH00019,Losartan 50mg,tablet,72.24,90.71,9.4,True,31,2024-01-15
+PH00019,Atorvastatin 10mg,tablet,77.52,94.05,2.0,True,54,2024-01-15
+PH00019,Omeprazole 20mg,capsule,47.49,56.15,15.3,True,72,2024-01-15
+PH00019,Cetirizine 10mg,tablet,17.64,21.29,18.8,False,33,2024-01-15
+PH00019,Vitamin D3 60000 IU,capsule,95.32,123.09,6.3,True,64,2024-01-15
+PH00019,Folic Acid 5mg,tablet,11.49,16.03,13.8,False,55,2024-01-15
+PH00019,Calcium Carbonate 500mg,tablet,36.47,45.88,19.7,True,2,2024-01-15
+PH00019,Multivitamin,tablet,89.49,123.64,12.1,True,66,2024-01-15
+PH00019,ORS Powder,sachet,18.01,20.12,19.3,True,61,2024-01-15
+PH00020,Paracetamol 500mg,tablet,26.75,30.91,14.8,True,6,2024-01-15
+PH00020,Ibuprofen 400mg,tablet,25.74,35.6,18.1,False,49,2024-01-15
+PH00020,Amoxicillin 500mg,capsule,59.29,71.31,2.2,True,63,2024-01-15
+PH00020,Azithromycin 500mg,tablet,149.65,171.04,14.9,True,51,2024-01-15
+PH00020,Metformin 500mg,tablet,20.13,25.3,0.5,True,61,2024-01-15
+PH00020,Amlodipine 5mg,tablet,17.03,22.08,3.2,True,54,2024-01-15
+PH00020,Losartan 50mg,tablet,69.5,93.36,11.1,True,30,2024-01-15
+PH00020,Atorvastatin 10mg,tablet,47.27,53.9,10.6,True,29,2024-01-15
+PH00020,Omeprazole 20mg,capsule,37.1,51.74,19.5,True,75,2024-01-15
+PH00020,Cetirizine 10mg,tablet,29.71,37.07,8.4,False,21,2024-01-15
+PH00020,Vitamin D3 60000 IU,capsule,44.33,55.61,0.5,True,17,2024-01-15
+PH00020,Folic Acid 5mg,tablet,6.89,8.03,10.3,False,4,2024-01-15
+PH00020,Calcium Carbonate 500mg,tablet,16.61,23.13,14.8,True,10,2024-01-15
+PH00020,Multivitamin,tablet,146.25,172.35,7.1,True,89,2024-01-15
+PH00020,ORS Powder,sachet,11.32,13.76,13.4,False,18,2024-01-15
+PH00021,Paracetamol 500mg,tablet,19.74,26.6,2.2,True,63,2024-01-15
+PH00021,Ibuprofen 400mg,tablet,28.43,35.47,19.1,True,24,2024-01-15
+PH00021,Amoxicillin 500mg,capsule,90.1,103.53,6.8,True,21,2024-01-15
+PH00021,Azithromycin 500mg,tablet,155.82,197.98,5.8,True,31,2024-01-15
+PH00021,Metformin 500mg,tablet,22.2,27.1,12.8,True,85,2024-01-15
+PH00021,Amlodipine 5mg,tablet,34.84,45.74,18.9,True,49,2024-01-15
+PH00021,Losartan 50mg,tablet,33.78,37.61,9.7,True,72,2024-01-15
+PH00021,Atorvastatin 10mg,tablet,61.67,70.92,6.5,True,34,2024-01-15
+PH00021,Omeprazole 20mg,capsule,41.4,55.68,11.0,False,73,2024-01-15
+PH00021,Cetirizine 10mg,tablet,18.77,21.36,15.9,True,38,2024-01-15
+PH00021,Vitamin D3 60000 IU,capsule,47.98,65.89,5.1,True,60,2024-01-15
+PH00021,Folic Acid 5mg,tablet,14.17,19.33,3.8,True,13,2024-01-15
+PH00021,Calcium Carbonate 500mg,tablet,35.45,46.91,1.8,True,65,2024-01-15
+PH00021,Multivitamin,tablet,85.97,95.54,13.8,True,91,2024-01-15
+PH00021,ORS Powder,sachet,16.8,21.23,10.1,True,79,2024-01-15
+PH00022,Paracetamol 500mg,tablet,20.34,26.92,2.0,True,66,2024-01-15
+PH00022,Ibuprofen 400mg,tablet,17.75,23.37,5.8,True,66,2024-01-15
+PH00022,Amoxicillin 500mg,capsule,105.98,134.91,17.9,True,31,2024-01-15
+PH00022,Azithromycin 500mg,tablet,185.93,212.97,19.4,True,59,2024-01-15
+PH00022,Metformin 500mg,tablet,50.26,67.87,4.6,False,91,2024-01-15
+PH00022,Amlodipine 5mg,tablet,20.06,26.02,4.4,True,25,2024-01-15
+PH00022,Losartan 50mg,tablet,42.0,51.13,9.5,True,23,2024-01-15
+PH00022,Atorvastatin 10mg,tablet,56.19,76.82,5.4,True,46,2024-01-15
+PH00022,Omeprazole 20mg,capsule,28.12,33.87,11.8,True,74,2024-01-15
+PH00022,Cetirizine 10mg,tablet,16.07,18.41,12.1,False,64,2024-01-15
+PH00022,Vitamin D3 60000 IU,capsule,55.58,66.31,15.3,True,62,2024-01-15
+PH00022,Folic Acid 5mg,tablet,8.57,9.61,7.7,True,78,2024-01-15
+PH00022,Calcium Carbonate 500mg,tablet,37.81,50.72,13.0,True,50,2024-01-15
+PH00022,Multivitamin,tablet,121.23,135.06,0.6,True,99,2024-01-15
+PH00022,ORS Powder,sachet,13.31,16.01,6.3,False,26,2024-01-15
+PH00023,Paracetamol 500mg,tablet,19.08,21.8,13.9,True,59,2024-01-15
+PH00023,Ibuprofen 400mg,tablet,15.26,21.28,9.5,True,31,2024-01-15
+PH00023,Amoxicillin 500mg,capsule,74.34,91.25,10.4,True,74,2024-01-15
+PH00023,Azithromycin 500mg,tablet,96.2,114.48,9.6,True,75,2024-01-15
+PH00023,Metformin 500mg,tablet,28.39,31.36,3.3,True,36,2024-01-15
+PH00023,Amlodipine 5mg,tablet,28.48,31.78,14.1,True,86,2024-01-15
+PH00023,Losartan 50mg,tablet,66.16,77.26,7.0,True,30,2024-01-15
+PH00023,Atorvastatin 10mg,tablet,55.73,72.59,10.8,False,81,2024-01-15
+PH00023,Omeprazole 20mg,capsule,44.63,62.28,16.7,False,56,2024-01-15
+PH00023,Cetirizine 10mg,tablet,23.89,32.95,2.2,True,34,2024-01-15
+PH00023,Vitamin D3 60000 IU,capsule,91.12,101.82,14.8,True,93,2024-01-15
+PH00023,Folic Acid 5mg,tablet,11.57,15.96,1.8,True,57,2024-01-15
+PH00023,Calcium Carbonate 500mg,tablet,35.9,42.34,5.0,True,3,2024-01-15
+PH00023,Multivitamin,tablet,54.07,66.61,4.3,True,46,2024-01-15
+PH00023,ORS Powder,sachet,18.57,24.03,6.7,True,20,2024-01-15
+PH00024,Paracetamol 500mg,tablet,15.08,19.91,17.2,True,46,2024-01-15
+PH00024,Ibuprofen 400mg,tablet,20.82,27.73,1.6,True,38,2024-01-15
+PH00024,Amoxicillin 500mg,capsule,66.42,84.71,10.9,True,64,2024-01-15
+PH00024,Azithromycin 500mg,tablet,184.49,238.88,6.8,False,15,2024-01-15
+PH00024,Metformin 500mg,tablet,27.64,33.59,17.7,False,14,2024-01-15
+PH00024,Amlodipine 5mg,tablet,33.53,44.94,7.9,True,70,2024-01-15
+PH00024,Losartan 50mg,tablet,30.82,37.17,10.2,True,88,2024-01-15
+PH00024,Atorvastatin 10mg,tablet,32.98,41.51,11.8,False,3,2024-01-15
+PH00024,Omeprazole 20mg,capsule,44.46,50.2,18.7,True,61,2024-01-15
+PH00024,Cetirizine 10mg,tablet,16.27,21.31,2.3,False,75,2024-01-15
+PH00024,Vitamin D3 60000 IU,capsule,42.21,53.85,19.3,False,75,2024-01-15
+PH00024,Folic Acid 5mg,tablet,5.19,6.82,7.1,False,75,2024-01-15
+PH00024,Calcium Carbonate 500mg,tablet,26.61,32.94,19.8,False,69,2024-01-15
+PH00024,Multivitamin,tablet,100.15,131.4,16.6,True,32,2024-01-15
+PH00024,ORS Powder,sachet,18.37,21.3,1.3,False,31,2024-01-15
+PH00025,Paracetamol 500mg,tablet,27.23,37.09,10.1,False,83,2024-01-15
+PH00025,Ibuprofen 400mg,tablet,21.65,25.71,12.6,True,37,2024-01-15
+PH00025,Amoxicillin 500mg,capsule,57.93,66.94,11.7,True,66,2024-01-15
+PH00025,Azithromycin 500mg,tablet,84.24,112.06,15.6,True,44,2024-01-15
+PH00025,Metformin 500mg,tablet,58.52,80.96,4.5,False,99,2024-01-15
+PH00025,Amlodipine 5mg,tablet,42.15,58.69,6.1,True,39,2024-01-15
+PH00025,Losartan 50mg,tablet,56.74,72.75,19.7,True,76,2024-01-15
+PH00025,Atorvastatin 10mg,tablet,62.64,79.72,4.3,True,24,2024-01-15
+PH00025,Omeprazole 20mg,capsule,39.55,44.82,12.0,True,94,2024-01-15
+PH00025,Cetirizine 10mg,tablet,27.82,33.43,14.2,False,27,2024-01-15
+PH00025,Vitamin D3 60000 IU,capsule,65.33,88.09,11.6,True,57,2024-01-15
+PH00025,Folic Acid 5mg,tablet,12.71,16.78,6.6,True,89,2024-01-15
+PH00025,Calcium Carbonate 500mg,tablet,29.32,32.74,1.8,False,27,2024-01-15
+PH00025,Multivitamin,tablet,118.05,162.57,11.7,True,59,2024-01-15
+PH00025,ORS Powder,sachet,24.23,28.45,13.4,True,35,2024-01-15
+PH00026,Paracetamol 500mg,tablet,11.14,15.25,3.3,True,57,2024-01-15
+PH00026,Ibuprofen 400mg,tablet,25.61,30.91,17.5,True,95,2024-01-15
+PH00026,Amoxicillin 500mg,capsule,107.89,125.25,0.9,True,88,2024-01-15
+PH00026,Azithromycin 500mg,tablet,111.59,136.08,17.8,False,77,2024-01-15
+PH00026,Metformin 500mg,tablet,29.35,33.97,8.8,True,59,2024-01-15
+PH00026,Amlodipine 5mg,tablet,23.53,27.86,10.0,False,92,2024-01-15
+PH00026,Losartan 50mg,tablet,57.11,69.87,14.6,True,88,2024-01-15
+PH00026,Atorvastatin 10mg,tablet,51.26,67.04,12.7,False,80,2024-01-15
+PH00026,Omeprazole 20mg,capsule,29.23,39.06,3.1,True,82,2024-01-15
+PH00026,Cetirizine 10mg,tablet,25.32,31.8,9.5,True,37,2024-01-15
+PH00026,Vitamin D3 60000 IU,capsule,72.57,100.57,15.2,False,92,2024-01-15
+PH00026,Folic Acid 5mg,tablet,9.43,11.78,11.2,True,13,2024-01-15
+PH00026,Calcium Carbonate 500mg,tablet,25.47,32.7,2.7,False,48,2024-01-15
+PH00026,Multivitamin,tablet,114.24,129.39,13.6,True,5,2024-01-15
+PH00026,ORS Powder,sachet,13.37,17.37,13.7,False,100,2024-01-15
+PH00027,Paracetamol 500mg,tablet,26.52,36.11,16.1,True,61,2024-01-15
+PH00027,Ibuprofen 400mg,tablet,33.14,44.67,13.2,True,9,2024-01-15
+PH00027,Amoxicillin 500mg,capsule,130.75,167.47,4.7,True,73,2024-01-15
+PH00027,Azithromycin 500mg,tablet,104.27,143.79,0.4,True,48,2024-01-15
+PH00027,Metformin 500mg,tablet,37.61,49.34,1.9,True,59,2024-01-15
+PH00027,Amlodipine 5mg,tablet,23.3,30.65,12.2,True,84,2024-01-15
+PH00027,Losartan 50mg,tablet,64.81,72.89,7.0,False,37,2024-01-15
+PH00027,Atorvastatin 10mg,tablet,37.03,50.18,6.6,False,52,2024-01-15
+PH00027,Omeprazole 20mg,capsule,29.36,38.86,6.6,True,34,2024-01-15
+PH00027,Cetirizine 10mg,tablet,22.63,25.12,19.0,True,11,2024-01-15
+PH00027,Vitamin D3 60000 IU,capsule,44.99,55.95,14.5,True,22,2024-01-15
+PH00027,Folic Acid 5mg,tablet,22.3,28.74,4.7,True,5,2024-01-15
+PH00027,Calcium Carbonate 500mg,tablet,47.4,64.66,10.2,True,6,2024-01-15
+PH00027,Multivitamin,tablet,72.94,87.65,4.5,False,94,2024-01-15
+PH00027,ORS Powder,sachet,14.83,18.08,10.6,True,38,2024-01-15
+PH00028,Paracetamol 500mg,tablet,21.67,29.08,13.6,True,19,2024-01-15
+PH00028,Ibuprofen 400mg,tablet,17.69,23.73,9.4,True,72,2024-01-15
+PH00028,Amoxicillin 500mg,capsule,72.79,82.44,19.4,True,51,2024-01-15
+PH00028,Azithromycin 500mg,tablet,157.14,183.32,13.7,True,58,2024-01-15
+PH00028,Metformin 500mg,tablet,39.16,53.57,9.9,True,19,2024-01-15
+PH00028,Amlodipine 5mg,tablet,20.73,26.73,14.0,True,78,2024-01-15
+PH00028,Losartan 50mg,tablet,60.53,79.9,19.1,True,78,2024-01-15
+PH00028,Atorvastatin 10mg,tablet,53.87,63.49,9.2,True,2,2024-01-15
+PH00028,Omeprazole 20mg,capsule,50.09,69.95,6.3,True,99,2024-01-15
+PH00028,Cetirizine 10mg,tablet,12.72,17.49,16.7,True,27,2024-01-15
+PH00028,Vitamin D3 60000 IU,capsule,55.85,76.3,10.5,True,79,2024-01-15
+PH00028,Folic Acid 5mg,tablet,10.74,14.22,14.4,True,20,2024-01-15
+PH00028,Calcium Carbonate 500mg,tablet,29.97,34.83,12.3,True,44,2024-01-15
+PH00028,Multivitamin,tablet,118.96,137.44,7.6,True,44,2024-01-15
+PH00028,ORS Powder,sachet,20.36,28.17,14.8,True,53,2024-01-15
+PH00029,Paracetamol 500mg,tablet,14.83,18.29,12.5,False,31,2024-01-15
+PH00029,Ibuprofen 400mg,tablet,45.47,53.14,3.3,True,31,2024-01-15
+PH00029,Amoxicillin 500mg,capsule,91.89,106.24,2.0,True,48,2024-01-15
+PH00029,Azithromycin 500mg,tablet,197.25,228.31,17.0,True,5,2024-01-15
+PH00029,Metformin 500mg,tablet,43.64,54.15,8.3,True,49,2024-01-15
+PH00029,Amlodipine 5mg,tablet,35.06,40.75,7.1,True,39,2024-01-15
+PH00029,Losartan 50mg,tablet,52.93,63.9,6.4,False,76,2024-01-15
+PH00029,Atorvastatin 10mg,tablet,48.41,66.06,11.0,False,28,2024-01-15
+PH00029,Omeprazole 20mg,capsule,54.47,66.55,14.4,True,45,2024-01-15
+PH00029,Cetirizine 10mg,tablet,21.79,28.12,12.8,False,68,2024-01-15
+PH00029,Vitamin D3 60000 IU,capsule,57.37,64.34,17.3,True,97,2024-01-15
+PH00029,Folic Acid 5mg,tablet,10.85,12.68,15.8,True,13,2024-01-15
+PH00029,Calcium Carbonate 500mg,tablet,44.78,62.0,4.7,True,9,2024-01-15
+PH00029,Multivitamin,tablet,152.78,182.54,5.6,True,85,2024-01-15
+PH00029,ORS Powder,sachet,21.25,23.78,11.6,True,11,2024-01-15
+PH00030,Paracetamol 500mg,tablet,23.63,30.19,16.0,True,77,2024-01-15
+PH00030,Ibuprofen 400mg,tablet,22.92,27.59,2.2,False,89,2024-01-15
+PH00030,Amoxicillin 500mg,capsule,109.97,139.77,10.8,True,48,2024-01-15
+PH00030,Azithromycin 500mg,tablet,177.01,215.85,2.4,True,22,2024-01-15
+PH00030,Metformin 500mg,tablet,55.9,62.34,11.5,False,94,2024-01-15
+PH00030,Amlodipine 5mg,tablet,19.99,23.15,15.2,True,91,2024-01-15
+PH00030,Losartan 50mg,tablet,25.64,28.22,4.1,True,97,2024-01-15
+PH00030,Atorvastatin 10mg,tablet,70.33,82.04,19.2,True,89,2024-01-15
+PH00030,Omeprazole 20mg,capsule,30.89,42.15,14.8,True,40,2024-01-15
+PH00030,Cetirizine 10mg,tablet,28.99,37.86,19.7,False,46,2024-01-15
+PH00030,Vitamin D3 60000 IU,capsule,88.76,102.39,1.5,False,76,2024-01-15
+PH00030,Folic Acid 5mg,tablet,13.31,18.55,0.1,True,40,2024-01-15
+PH00030,Calcium Carbonate 500mg,tablet,37.64,52.55,15.8,False,92,2024-01-15
+PH00030,Multivitamin,tablet,123.68,151.41,12.7,True,8,2024-01-15
+PH00030,ORS Powder,sachet,11.18,13.82,13.3,True,33,2024-01-15
+PH00031,Paracetamol 500mg,tablet,29.02,32.5,15.9,True,14,2024-01-15
+PH00031,Ibuprofen 400mg,tablet,36.97,41.48,14.1,True,97,2024-01-15
+PH00031,Amoxicillin 500mg,capsule,83.98,114.87,10.1,True,12,2024-01-15
+PH00031,Azithromycin 500mg,tablet,103.83,129.26,19.3,False,44,2024-01-15
+PH00031,Metformin 500mg,tablet,35.72,47.18,13.4,True,49,2024-01-15
+PH00031,Amlodipine 5mg,tablet,15.45,19.94,9.7,True,42,2024-01-15
+PH00031,Losartan 50mg,tablet,30.35,36.83,3.9,True,26,2024-01-15
+PH00031,Atorvastatin 10mg,tablet,87.88,102.31,9.9,True,5,2024-01-15
+PH00031,Omeprazole 20mg,capsule,49.84,60.9,11.2,False,75,2024-01-15
+PH00031,Cetirizine 10mg,tablet,25.16,28.09,12.1,True,45,2024-01-15
+PH00031,Vitamin D3 60000 IU,capsule,69.29,81.85,18.8,True,73,2024-01-15
+PH00031,Folic Acid 5mg,tablet,15.45,21.44,6.9,True,37,2024-01-15
+PH00031,Calcium Carbonate 500mg,tablet,33.27,43.93,5.4,True,12,2024-01-15
+PH00031,Multivitamin,tablet,89.23,122.66,5.5,False,82,2024-01-15
+PH00031,ORS Powder,sachet,24.63,32.75,9.9,True,21,2024-01-15
+PH00032,Paracetamol 500mg,tablet,14.96,19.83,17.2,True,7,2024-01-15
+PH00032,Ibuprofen 400mg,tablet,37.29,42.4,16.0,True,28,2024-01-15
+PH00032,Amoxicillin 500mg,capsule,58.67,75.0,14.9,True,66,2024-01-15
+PH00032,Azithromycin 500mg,tablet,191.87,234.5,19.9,True,77,2024-01-15
+PH00032,Metformin 500mg,tablet,50.58,56.13,4.6,False,0,2024-01-15
+PH00032,Amlodipine 5mg,tablet,37.98,43.29,6.7,False,93,2024-01-15
+PH00032,Losartan 50mg,tablet,63.71,82.34,15.1,False,39,2024-01-15
+PH00032,Atorvastatin 10mg,tablet,53.38,61.27,4.8,True,15,2024-01-15
+PH00032,Omeprazole 20mg,capsule,28.29,31.99,6.2,True,53,2024-01-15
+PH00032,Cetirizine 10mg,tablet,14.58,19.57,14.3,True,53,2024-01-15
+PH00032,Vitamin D3 60000 IU,capsule,79.81,98.66,14.5,False,38,2024-01-15
+PH00032,Folic Acid 5mg,tablet,5.56,6.26,2.4,False,24,2024-01-15
+PH00032,Calcium Carbonate 500mg,tablet,26.97,31.48,14.6,True,81,2024-01-15
+PH00032,Multivitamin,tablet,146.17,161.33,8.8,False,55,2024-01-15
+PH00032,ORS Powder,sachet,17.71,21.46,17.5,False,71,2024-01-15
+PH00033,Paracetamol 500mg,tablet,22.31,25.34,2.5,True,68,2024-01-15
+PH00033,Ibuprofen 400mg,tablet,26.0,31.08,6.3,True,61,2024-01-15
+PH00033,Amoxicillin 500mg,capsule,87.16,115.86,3.3,True,16,2024-01-15
+PH00033,Azithromycin 500mg,tablet,137.27,184.6,0.8,True,94,2024-01-15
+PH00033,Metformin 500mg,tablet,44.86,62.19,9.2,True,62,2024-01-15
+PH00033,Amlodipine 5mg,tablet,33.72,46.32,10.1,True,50,2024-01-15
+PH00033,Losartan 50mg,tablet,52.97,72.84,4.2,False,30,2024-01-15
+PH00033,Atorvastatin 10mg,tablet,70.1,80.28,16.4,True,43,2024-01-15
+PH00033,Omeprazole 20mg,capsule,27.76,32.06,18.0,True,64,2024-01-15
+PH00033,Cetirizine 10mg,tablet,20.88,23.62,13.4,True,5,2024-01-15
+PH00033,Vitamin D3 60000 IU,capsule,58.77,67.58,5.3,True,16,2024-01-15
+PH00033,Folic Acid 5mg,tablet,16.52,21.78,11.7,False,6,2024-01-15
+PH00033,Calcium Carbonate 500mg,tablet,28.86,39.47,8.7,True,24,2024-01-15
+PH00033,Multivitamin,tablet,120.68,160.73,13.1,False,61,2024-01-15
+PH00033,ORS Powder,sachet,16.53,22.73,14.8,True,90,2024-01-15
+PH00034,Paracetamol 500mg,tablet,20.4,27.87,3.4,False,97,2024-01-15
+PH00034,Ibuprofen 400mg,tablet,28.11,33.96,9.8,True,60,2024-01-15
+PH00034,Amoxicillin 500mg,capsule,83.59,101.24,7.7,True,74,2024-01-15
+PH00034,Azithromycin 500mg,tablet,227.66,264.28,11.6,True,71,2024-01-15
+PH00034,Metformin 500mg,tablet,24.87,32.57,14.7,True,16,2024-01-15
+PH00034,Amlodipine 5mg,tablet,51.5,70.98,0.1,True,6,2024-01-15
+PH00034,Losartan 50mg,tablet,93.36,119.18,7.7,False,77,2024-01-15
+PH00034,Atorvastatin 10mg,tablet,68.04,81.19,3.1,False,10,2024-01-15
+PH00034,Omeprazole 20mg,capsule,39.22,48.72,9.0,True,91,2024-01-15
+PH00034,Cetirizine 10mg,tablet,23.69,28.02,10.7,True,11,2024-01-15
+PH00034,Vitamin D3 60000 IU,capsule,87.19,118.45,10.7,True,56,2024-01-15
+PH00034,Folic Acid 5mg,tablet,12.25,14.66,14.4,True,17,2024-01-15
+PH00034,Calcium Carbonate 500mg,tablet,47.07,58.44,9.8,False,81,2024-01-15
+PH00034,Multivitamin,tablet,120.76,144.99,16.8,True,42,2024-01-15
+PH00034,ORS Powder,sachet,24.64,30.53,1.3,True,43,2024-01-15
+PH00035,Paracetamol 500mg,tablet,17.52,19.88,10.1,True,98,2024-01-15
+PH00035,Ibuprofen 400mg,tablet,38.06,52.41,2.8,True,59,2024-01-15
+PH00035,Amoxicillin 500mg,capsule,70.44,95.34,16.2,True,34,2024-01-15
+PH00035,Azithromycin 500mg,tablet,114.11,141.34,0.7,True,53,2024-01-15
+PH00035,Metformin 500mg,tablet,40.46,49.66,18.7,True,43,2024-01-15
+PH00035,Amlodipine 5mg,tablet,15.66,20.63,15.8,True,4,2024-01-15
+PH00035,Losartan 50mg,tablet,29.58,38.06,8.8,True,14,2024-01-15
+PH00035,Atorvastatin 10mg,tablet,78.44,108.66,13.3,True,37,2024-01-15
+PH00035,Omeprazole 20mg,capsule,27.98,38.94,8.6,False,52,2024-01-15
+PH00035,Cetirizine 10mg,tablet,23.21,29.69,8.9,True,37,2024-01-15
+PH00035,Vitamin D3 60000 IU,capsule,87.19,109.58,8.1,True,20,2024-01-15
+PH00035,Folic Acid 5mg,tablet,15.99,20.6,2.4,True,52,2024-01-15
+PH00035,Calcium Carbonate 500mg,tablet,20.09,24.78,10.1,False,47,2024-01-15
+PH00035,Multivitamin,tablet,140.98,161.31,7.2,True,69,2024-01-15
+PH00035,ORS Powder,sachet,23.12,31.08,12.4,False,90,2024-01-15
+PH00036,Paracetamol 500mg,tablet,31.77,44.46,15.7,True,17,2024-01-15
+PH00036,Ibuprofen 400mg,tablet,29.68,34.07,7.2,True,16,2024-01-15
+PH00036,Amoxicillin 500mg,capsule,82.38,92.83,0.7,True,5,2024-01-15
+PH00036,Azithromycin 500mg,tablet,228.11,319.18,2.8,True,63,2024-01-15
+PH00036,Metformin 500mg,tablet,59.94,82.37,0.1,True,40,2024-01-15
+PH00036,Amlodipine 5mg,tablet,52.19,58.1,18.7,True,0,2024-01-15
+PH00036,Losartan 50mg,tablet,30.77,37.49,8.2,True,0,2024-01-15
+PH00036,Atorvastatin 10mg,tablet,45.54,51.11,3.7,True,78,2024-01-15
+PH00036,Omeprazole 20mg,capsule,53.18,58.93,3.8,True,12,2024-01-15
+PH00036,Cetirizine 10mg,tablet,34.62,46.39,12.1,True,63,2024-01-15
+PH00036,Vitamin D3 60000 IU,capsule,81.09,109.47,11.8,True,23,2024-01-15
+PH00036,Folic Acid 5mg,tablet,18.05,21.64,14.2,True,49,2024-01-15
+PH00036,Calcium Carbonate 500mg,tablet,20.12,27.69,16.4,False,37,2024-01-15
+PH00036,Multivitamin,tablet,85.54,96.02,16.6,True,8,2024-01-15
+PH00036,ORS Powder,sachet,19.06,23.98,6.5,True,15,2024-01-15
+PH00037,Paracetamol 500mg,tablet,23.05,25.9,9.1,True,50,2024-01-15
+PH00037,Ibuprofen 400mg,tablet,34.41,45.32,9.6,False,53,2024-01-15
+PH00037,Amoxicillin 500mg,capsule,63.44,69.82,15.8,True,70,2024-01-15
+PH00037,Azithromycin 500mg,tablet,182.01,239.26,18.6,True,38,2024-01-15
+PH00037,Metformin 500mg,tablet,35.16,43.24,8.2,True,92,2024-01-15
+PH00037,Amlodipine 5mg,tablet,34.42,43.91,1.9,True,100,2024-01-15
+PH00037,Losartan 50mg,tablet,64.63,83.63,3.9,False,12,2024-01-15
+PH00037,Atorvastatin 10mg,tablet,75.66,101.85,8.3,True,87,2024-01-15
+PH00037,Omeprazole 20mg,capsule,69.8,88.54,19.4,False,28,2024-01-15
+PH00037,Cetirizine 10mg,tablet,32.81,44.11,18.3,True,7,2024-01-15
+PH00037,Vitamin D3 60000 IU,capsule,54.08,75.26,15.4,True,54,2024-01-15
+PH00037,Folic Acid 5mg,tablet,22.83,27.73,0.4,True,65,2024-01-15
+PH00037,Calcium Carbonate 500mg,tablet,31.48,38.43,19.5,True,72,2024-01-15
+PH00037,Multivitamin,tablet,176.25,213.6,3.6,True,95,2024-01-15
+PH00037,ORS Powder,sachet,12.4,15.52,12.9,True,6,2024-01-15
+PH00038,Paracetamol 500mg,tablet,24.72,29.25,18.5,False,98,2024-01-15
+PH00038,Ibuprofen 400mg,tablet,36.58,40.59,0.4,True,23,2024-01-15
+PH00038,Amoxicillin 500mg,capsule,92.72,111.2,18.5,True,52,2024-01-15
+PH00038,Azithromycin 500mg,tablet,117.33,155.24,9.9,True,65,2024-01-15
+PH00038,Metformin 500mg,tablet,24.71,28.99,12.5,True,8,2024-01-15
+PH00038,Amlodipine 5mg,tablet,33.29,37.16,2.1,True,84,2024-01-15
+PH00038,Losartan 50mg,tablet,76.92,95.85,1.7,False,72,2024-01-15
+PH00038,Atorvastatin 10mg,tablet,34.77,42.44,3.3,True,63,2024-01-15
+PH00038,Omeprazole 20mg,capsule,40.54,53.85,13.4,False,79,2024-01-15
+PH00038,Cetirizine 10mg,tablet,10.67,13.29,1.4,True,4,2024-01-15
+PH00038,Vitamin D3 60000 IU,capsule,79.2,92.83,6.4,True,7,2024-01-15
+PH00038,Folic Acid 5mg,tablet,10.45,14.39,19.0,True,85,2024-01-15
+PH00038,Calcium Carbonate 500mg,tablet,15.96,20.39,12.3,True,42,2024-01-15
+PH00038,Multivitamin,tablet,61.92,84.38,8.2,False,90,2024-01-15
+PH00038,ORS Powder,sachet,24.3,32.28,10.5,True,95,2024-01-15
+PH00039,Paracetamol 500mg,tablet,25.27,30.57,12.3,True,54,2024-01-15
+PH00039,Ibuprofen 400mg,tablet,36.12,50.49,19.3,True,56,2024-01-15
+PH00039,Amoxicillin 500mg,capsule,56.66,72.62,11.5,False,60,2024-01-15
+PH00039,Azithromycin 500mg,tablet,174.32,243.49,5.2,False,88,2024-01-15
+PH00039,Metformin 500mg,tablet,54.03,61.34,10.7,True,24,2024-01-15
+PH00039,Amlodipine 5mg,tablet,31.23,40.4,2.1,True,55,2024-01-15
+PH00039,Losartan 50mg,tablet,63.3,79.0,15.0,True,1,2024-01-15
+PH00039,Atorvastatin 10mg,tablet,82.14,114.36,17.3,True,45,2024-01-15
+PH00039,Omeprazole 20mg,capsule,26.11,34.42,14.7,True,95,2024-01-15
+PH00039,Cetirizine 10mg,tablet,21.88,27.21,19.8,True,67,2024-01-15
+PH00039,Vitamin D3 60000 IU,capsule,60.36,74.81,8.3,False,74,2024-01-15
+PH00039,Folic Acid 5mg,tablet,17.61,24.01,3.6,True,28,2024-01-15
+PH00039,Calcium Carbonate 500mg,tablet,23.16,29.11,3.3,True,68,2024-01-15
+PH00039,Multivitamin,tablet,74.65,98.54,2.7,True,53,2024-01-15
+PH00039,ORS Powder,sachet,11.35,12.85,2.5,True,64,2024-01-15
+PH00040,Paracetamol 500mg,tablet,12.92,16.79,8.5,True,29,2024-01-15
+PH00040,Ibuprofen 400mg,tablet,35.69,44.11,4.5,True,79,2024-01-15
+PH00040,Amoxicillin 500mg,capsule,117.63,150.41,18.2,True,67,2024-01-15
+PH00040,Azithromycin 500mg,tablet,119.06,158.58,5.3,True,77,2024-01-15
+PH00040,Metformin 500mg,tablet,48.27,65.23,1.1,True,21,2024-01-15
+PH00040,Amlodipine 5mg,tablet,31.44,37.58,7.8,True,89,2024-01-15
+PH00040,Losartan 50mg,tablet,32.94,43.55,12.8,True,71,2024-01-15
+PH00040,Atorvastatin 10mg,tablet,84.81,109.93,0.8,False,34,2024-01-15
+PH00040,Omeprazole 20mg,capsule,30.95,37.16,10.1,True,89,2024-01-15
+PH00040,Cetirizine 10mg,tablet,22.16,28.85,12.5,True,55,2024-01-15
+PH00040,Vitamin D3 60000 IU,capsule,30.9,41.75,0.9,True,22,2024-01-15
+PH00040,Folic Acid 5mg,tablet,12.16,15.69,11.0,False,51,2024-01-15
+PH00040,Calcium Carbonate 500mg,tablet,32.95,39.6,0.9,False,18,2024-01-15
+PH00040,Multivitamin,tablet,115.27,146.75,4.8,True,80,2024-01-15
+PH00040,ORS Powder,sachet,20.06,24.8,2.3,False,66,2024-01-15
+PH00041,Paracetamol 500mg,tablet,6.67,8.88,9.4,True,81,2024-01-15
+PH00041,Ibuprofen 400mg,tablet,18.23,24.2,19.1,True,52,2024-01-15
+PH00041,Amoxicillin 500mg,capsule,71.57,93.87,2.9,True,78,2024-01-15
+PH00041,Azithromycin 500mg,tablet,96.41,112.98,0.1,False,19,2024-01-15
+PH00041,Metformin 500mg,tablet,12.03,16.27,9.4,True,78,2024-01-15
+PH00041,Amlodipine 5mg,tablet,16.96,22.74,1.1,True,32,2024-01-15
+PH00041,Losartan 50mg,tablet,21.95,24.84,15.9,False,94,2024-01-15
+PH00041,Atorvastatin 10mg,tablet,20.06,24.99,11.0,False,34,2024-01-15
+PH00041,Omeprazole 20mg,capsule,24.25,33.34,11.0,True,75,2024-01-15
+PH00041,Cetirizine 10mg,tablet,10.2,11.29,12.8,True,25,2024-01-15
+PH00041,Vitamin D3 60000 IU,capsule,51.55,59.9,17.8,False,24,2024-01-15
+PH00041,Folic Acid 5mg,tablet,10.58,13.41,14.1,True,14,2024-01-15
+PH00041,Calcium Carbonate 500mg,tablet,17.0,20.32,6.1,True,4,2024-01-15
+PH00041,Multivitamin,tablet,38.56,46.35,1.0,True,38,2024-01-15
+PH00041,ORS Powder,sachet,12.52,17.11,11.0,True,61,2024-01-15
+PH00042,Paracetamol 500mg,tablet,16.9,20.86,13.3,True,72,2024-01-15
+PH00042,Ibuprofen 400mg,tablet,24.75,34.54,14.5,True,78,2024-01-15
+PH00042,Amoxicillin 500mg,capsule,77.0,93.56,17.0,True,38,2024-01-15
+PH00042,Azithromycin 500mg,tablet,115.16,148.2,18.6,True,31,2024-01-15
+PH00042,Metformin 500mg,tablet,32.45,45.1,7.5,True,36,2024-01-15
+PH00042,Amlodipine 5mg,tablet,33.07,37.34,19.9,True,57,2024-01-15
+PH00042,Losartan 50mg,tablet,39.34,51.7,7.9,False,81,2024-01-15
+PH00042,Atorvastatin 10mg,tablet,57.04,67.86,17.5,True,67,2024-01-15
+PH00042,Omeprazole 20mg,capsule,55.86,76.79,6.6,True,100,2024-01-15
+PH00042,Cetirizine 10mg,tablet,14.23,16.45,2.5,False,3,2024-01-15
+PH00042,Vitamin D3 60000 IU,capsule,66.8,90.87,2.0,True,35,2024-01-15
+PH00042,Folic Acid 5mg,tablet,7.65,10.67,18.3,False,23,2024-01-15
+PH00042,Calcium Carbonate 500mg,tablet,15.87,21.72,18.6,True,86,2024-01-15
+PH00042,Multivitamin,tablet,106.52,129.83,3.4,False,30,2024-01-15
+PH00042,ORS Powder,sachet,24.15,32.58,10.4,True,18,2024-01-15
+PH00043,Paracetamol 500mg,tablet,13.14,14.47,1.0,False,35,2024-01-15
+PH00043,Ibuprofen 400mg,tablet,18.37,25.68,12.2,True,0,2024-01-15
+PH00043,Amoxicillin 500mg,capsule,70.63,82.18,0.1,True,67,2024-01-15
+PH00043,Azithromycin 500mg,tablet,120.21,164.04,12.2,True,88,2024-01-15
+PH00043,Metformin 500mg,tablet,23.15,27.43,18.1,False,88,2024-01-15
+PH00043,Amlodipine 5mg,tablet,26.53,35.7,16.3,False,0,2024-01-15
+PH00043,Losartan 50mg,tablet,62.97,87.37,16.3,True,5,2024-01-15
+PH00043,Atorvastatin 10mg,tablet,54.72,72.14,11.2,True,45,2024-01-15
+PH00043,Omeprazole 20mg,capsule,58.78,70.57,3.7,True,30,2024-01-15
+PH00043,Cetirizine 10mg,tablet,11.02,12.73,8.9,True,84,2024-01-15
+PH00043,Vitamin D3 60000 IU,capsule,65.34,81.59,1.9,True,32,2024-01-15
+PH00043,Folic Acid 5mg,tablet,12.48,14.36,9.7,True,86,2024-01-15
+PH00043,Calcium Carbonate 500mg,tablet,23.66,32.9,12.4,True,72,2024-01-15
+PH00043,Multivitamin,tablet,64.67,78.04,19.3,True,98,2024-01-15
+PH00043,ORS Powder,sachet,16.47,20.75,16.7,True,22,2024-01-15
+PH00044,Paracetamol 500mg,tablet,16.57,22.52,4.2,True,50,2024-01-15
+PH00044,Ibuprofen 400mg,tablet,42.56,48.27,8.3,True,52,2024-01-15
+PH00044,Amoxicillin 500mg,capsule,104.51,115.9,10.8,True,45,2024-01-15
+PH00044,Azithromycin 500mg,tablet,167.54,199.71,4.7,True,51,2024-01-15
+PH00044,Metformin 500mg,tablet,27.12,37.2,11.8,True,14,2024-01-15
+PH00044,Amlodipine 5mg,tablet,29.49,34.69,11.1,True,63,2024-01-15
+PH00044,Losartan 50mg,tablet,63.74,86.11,0.5,True,61,2024-01-15
+PH00044,Atorvastatin 10mg,tablet,72.38,95.98,9.8,True,83,2024-01-15
+PH00044,Omeprazole 20mg,capsule,55.69,75.69,15.6,True,75,2024-01-15
+PH00044,Cetirizine 10mg,tablet,24.11,27.02,7.5,False,63,2024-01-15
+PH00044,Vitamin D3 60000 IU,capsule,41.59,55.2,12.7,False,54,2024-01-15
+PH00044,Folic Acid 5mg,tablet,9.27,12.9,16.7,True,29,2024-01-15
+PH00044,Calcium Carbonate 500mg,tablet,45.73,57.41,2.8,True,2,2024-01-15
+PH00044,Multivitamin,tablet,112.33,141.69,8.8,True,86,2024-01-15
+PH00044,ORS Powder,sachet,23.76,30.22,3.5,True,36,2024-01-15
+PH00045,Paracetamol 500mg,tablet,31.86,35.35,14.8,True,47,2024-01-15
+PH00045,Ibuprofen 400mg,tablet,20.98,27.7,12.0,True,32,2024-01-15
+PH00045,Amoxicillin 500mg,capsule,133.85,182.03,16.2,False,45,2024-01-15
+PH00045,Azithromycin 500mg,tablet,110.56,143.07,2.3,True,5,2024-01-15
+PH00045,Metformin 500mg,tablet,29.55,39.31,11.1,False,30,2024-01-15
+PH00045,Amlodipine 5mg,tablet,46.4,52.42,18.7,True,43,2024-01-15
+PH00045,Losartan 50mg,tablet,50.19,68.46,8.7,True,95,2024-01-15
+PH00045,Atorvastatin 10mg,tablet,70.85,95.23,14.8,True,1,2024-01-15
+PH00045,Omeprazole 20mg,capsule,32.61,37.35,17.6,True,19,2024-01-15
+PH00045,Cetirizine 10mg,tablet,12.14,16.09,5.4,True,96,2024-01-15
+PH00045,Vitamin D3 60000 IU,capsule,75.32,98.28,11.1,False,4,2024-01-15
+PH00045,Folic Acid 5mg,tablet,20.76,27.46,16.3,True,67,2024-01-15
+PH00045,Calcium Carbonate 500mg,tablet,37.7,42.94,17.8,True,37,2024-01-15
+PH00045,Multivitamin,tablet,79.55,94.43,4.9,True,40,2024-01-15
+PH00045,ORS Powder,sachet,14.4,19.74,18.1,True,88,2024-01-15
+PH00046,Paracetamol 500mg,tablet,17.68,23.78,7.6,True,16,2024-01-15
+PH00046,Ibuprofen 400mg,tablet,32.33,43.86,12.2,True,53,2024-01-15
+PH00046,Amoxicillin 500mg,capsule,54.95,64.55,9.5,True,71,2024-01-15
+PH00046,Azithromycin 500mg,tablet,175.61,221.21,16.5,True,96,2024-01-15
+PH00046,Metformin 500mg,tablet,24.91,30.03,11.8,False,31,2024-01-15
+PH00046,Amlodipine 5mg,tablet,18.58,22.42,12.0,False,10,2024-01-15
+PH00046,Losartan 50mg,tablet,54.47,61.2,19.9,True,99,2024-01-15
+PH00046,Atorvastatin 10mg,tablet,40.43,56.36,16.1,True,63,2024-01-15
+PH00046,Omeprazole 20mg,capsule,34.31,44.81,16.4,True,65,2024-01-15
+PH00046,Cetirizine 10mg,tablet,16.13,19.41,7.0,False,41,2024-01-15
+PH00046,Vitamin D3 60000 IU,capsule,60.58,84.28,16.8,False,12,2024-01-15
+PH00046,Folic Acid 5mg,tablet,9.58,11.37,8.6,True,20,2024-01-15
+PH00046,Calcium Carbonate 500mg,tablet,18.38,24.72,16.5,True,48,2024-01-15
+PH00046,Multivitamin,tablet,69.13,85.83,12.1,True,9,2024-01-15
+PH00046,ORS Powder,sachet,14.81,18.23,3.5,False,53,2024-01-15
+PH00047,Paracetamol 500mg,tablet,20.26,25.46,10.3,True,85,2024-01-15
+PH00047,Ibuprofen 400mg,tablet,34.54,42.42,17.1,True,25,2024-01-15
+PH00047,Amoxicillin 500mg,capsule,71.34,80.76,14.5,True,78,2024-01-15
+PH00047,Azithromycin 500mg,tablet,102.18,140.7,13.5,True,76,2024-01-15
+PH00047,Metformin 500mg,tablet,47.76,57.56,11.1,True,99,2024-01-15
+PH00047,Amlodipine 5mg,tablet,19.75,21.89,16.8,True,71,2024-01-15
+PH00047,Losartan 50mg,tablet,51.1,56.32,15.6,True,11,2024-01-15
+PH00047,Atorvastatin 10mg,tablet,43.04,59.69,8.6,False,7,2024-01-15
+PH00047,Omeprazole 20mg,capsule,36.99,47.34,7.9,True,23,2024-01-15
+PH00047,Cetirizine 10mg,tablet,29.95,34.13,5.9,False,82,2024-01-15
+PH00047,Vitamin D3 60000 IU,capsule,47.78,53.49,7.3,True,1,2024-01-15
+PH00047,Folic Acid 5mg,tablet,11.79,15.08,9.5,True,51,2024-01-15
+PH00047,Calcium Carbonate 500mg,tablet,17.07,19.59,12.6,False,88,2024-01-15
+PH00047,Multivitamin,tablet,141.64,163.98,14.8,True,56,2024-01-15
+PH00047,ORS Powder,sachet,22.47,30.41,5.8,False,44,2024-01-15
+PH00048,Paracetamol 500mg,tablet,12.86,16.44,2.2,True,2,2024-01-15
+PH00048,Ibuprofen 400mg,tablet,9.96,12.11,11.2,True,95,2024-01-15
+PH00048,Amoxicillin 500mg,capsule,61.44,69.6,17.3,False,33,2024-01-15
+PH00048,Azithromycin 500mg,tablet,51.03,60.5,5.1,True,29,2024-01-15
+PH00048,Metformin 500mg,tablet,15.51,20.05,14.2,False,67,2024-01-15
+PH00048,Amlodipine 5mg,tablet,12.32,15.47,16.3,True,24,2024-01-15
+PH00048,Losartan 50mg,tablet,15.87,20.6,7.6,True,46,2024-01-15
+PH00048,Atorvastatin 10mg,tablet,37.95,47.03,15.9,True,29,2024-01-15
+PH00048,Omeprazole 20mg,capsule,32.37,37.28,7.9,False,76,2024-01-15
+PH00048,Cetirizine 10mg,tablet,8.16,11.01,6.6,False,69,2024-01-15
+PH00048,Vitamin D3 60000 IU,capsule,48.25,55.6,19.7,True,5,2024-01-15
+PH00048,Folic Acid 5mg,tablet,9.42,11.76,3.6,True,82,2024-01-15
+PH00048,Calcium Carbonate 500mg,tablet,21.98,29.75,18.3,True,36,2024-01-15
+PH00048,Multivitamin,tablet,48.53,63.15,3.3,True,31,2024-01-15
+PH00048,ORS Powder,sachet,11.83,15.65,11.0,False,5,2024-01-15
+PH00049,Paracetamol 500mg,tablet,11.05,14.43,9.2,False,70,2024-01-15
+PH00049,Ibuprofen 400mg,tablet,19.01,24.84,4.6,True,73,2024-01-15
+PH00049,Amoxicillin 500mg,capsule,112.92,131.8,17.0,True,40,2024-01-15
+PH00049,Azithromycin 500mg,tablet,193.11,254.46,11.9,True,33,2024-01-15
+PH00049,Metformin 500mg,tablet,35.86,50.2,14.3,True,76,2024-01-15
+PH00049,Amlodipine 5mg,tablet,32.56,44.27,10.0,True,36,2024-01-15
+PH00049,Losartan 50mg,tablet,69.83,97.68,10.2,True,100,2024-01-15
+PH00049,Atorvastatin 10mg,tablet,65.03,77.8,6.6,False,4,2024-01-15
+PH00049,Omeprazole 20mg,capsule,20.4,26.47,3.4,True,52,2024-01-15
+PH00049,Cetirizine 10mg,tablet,15.26,20.38,11.2,True,2,2024-01-15
+PH00049,Vitamin D3 60000 IU,capsule,76.9,95.74,13.3,True,80,2024-01-15
+PH00049,Folic Acid 5mg,tablet,5.6,7.55,19.0,True,81,2024-01-15
+PH00049,Calcium Carbonate 500mg,tablet,21.73,24.37,0.0,True,80,2024-01-15
+PH00049,Multivitamin,tablet,104.09,130.97,3.1,False,53,2024-01-15
+PH00049,ORS Powder,sachet,13.41,17.8,2.1,True,13,2024-01-15
+PH00050,Paracetamol 500mg,tablet,27.14,33.08,1.4,True,50,2024-01-15
+PH00050,Ibuprofen 400mg,tablet,25.78,32.07,19.0,True,22,2024-01-15
+PH00050,Amoxicillin 500mg,capsule,61.51,80.53,18.4,True,63,2024-01-15
+PH00050,Azithromycin 500mg,tablet,129.9,176.3,7.1,True,5,2024-01-15
+PH00050,Metformin 500mg,tablet,39.66,49.33,17.2,False,12,2024-01-15
+PH00050,Amlodipine 5mg,tablet,27.03,34.57,18.8,True,92,2024-01-15
+PH00050,Losartan 50mg,tablet,61.3,82.82,4.6,True,60,2024-01-15
+PH00050,Atorvastatin 10mg,tablet,75.54,101.22,18.5,True,18,2024-01-15
+PH00050,Omeprazole 20mg,capsule,38.02,45.74,1.8,True,97,2024-01-15
+PH00050,Cetirizine 10mg,tablet,29.18,40.34,1.1,True,43,2024-01-15
+PH00050,Vitamin D3 60000 IU,capsule,60.11,67.71,16.8,True,28,2024-01-15
+PH00050,Folic Acid 5mg,tablet,18.89,24.16,4.7,True,31,2024-01-15
+PH00050,Calcium Carbonate 500mg,tablet,32.07,37.83,19.4,False,1,2024-01-15
+PH00050,Multivitamin,tablet,79.46,102.24,17.3,True,79,2024-01-15
+PH00050,ORS Powder,sachet,16.61,19.61,3.2,False,47,2024-01-15
+PH00051,Paracetamol 500mg,tablet,15.81,21.07,12.7,True,28,2024-01-15
+PH00051,Ibuprofen 400mg,tablet,24.49,30.45,13.7,True,95,2024-01-15
+PH00051,Amoxicillin 500mg,capsule,102.41,130.03,4.5,True,68,2024-01-15
+PH00051,Azithromycin 500mg,tablet,157.3,182.92,15.4,True,85,2024-01-15
+PH00051,Metformin 500mg,tablet,35.45,46.55,3.8,True,39,2024-01-15
+PH00051,Amlodipine 5mg,tablet,45.73,56.19,15.1,True,55,2024-01-15
+PH00051,Losartan 50mg,tablet,89.33,100.66,1.6,True,70,2024-01-15
+PH00051,Atorvastatin 10mg,tablet,75.16,87.37,1.8,True,72,2024-01-15
+PH00051,Omeprazole 20mg,capsule,26.59,30.82,16.8,False,15,2024-01-15
+PH00051,Cetirizine 10mg,tablet,33.35,43.84,11.2,True,58,2024-01-15
+PH00051,Vitamin D3 60000 IU,capsule,42.12,51.23,16.2,True,58,2024-01-15
+PH00051,Folic Acid 5mg,tablet,15.93,21.48,17.3,True,63,2024-01-15
+PH00051,Calcium Carbonate 500mg,tablet,46.85,65.36,0.9,False,7,2024-01-15
+PH00051,Multivitamin,tablet,179.52,225.23,10.2,True,41,2024-01-15
+PH00051,ORS Powder,sachet,25.79,32.92,5.4,True,66,2024-01-15
+PH00052,Paracetamol 500mg,tablet,15.1,19.45,11.7,False,7,2024-01-15
+PH00052,Ibuprofen 400mg,tablet,39.85,52.27,9.8,True,67,2024-01-15
+PH00052,Amoxicillin 500mg,capsule,60.45,69.08,4.0,False,66,2024-01-15
+PH00052,Azithromycin 500mg,tablet,131.18,150.14,12.1,True,42,2024-01-15
+PH00052,Metformin 500mg,tablet,40.97,56.85,19.6,True,83,2024-01-15
+PH00052,Amlodipine 5mg,tablet,22.32,30.16,2.9,True,16,2024-01-15
+PH00052,Losartan 50mg,tablet,66.21,90.7,4.8,True,74,2024-01-15
+PH00052,Atorvastatin 10mg,tablet,72.23,81.24,3.4,True,62,2024-01-15
+PH00052,Omeprazole 20mg,capsule,31.06,39.51,19.1,True,80,2024-01-15
+PH00052,Cetirizine 10mg,tablet,17.12,22.12,13.0,True,100,2024-01-15
+PH00052,Vitamin D3 60000 IU,capsule,80.8,92.86,17.3,True,58,2024-01-15
+PH00052,Folic Acid 5mg,tablet,13.78,17.04,0.1,True,98,2024-01-15
+PH00052,Calcium Carbonate 500mg,tablet,30.75,38.5,13.8,False,68,2024-01-15
+PH00052,Multivitamin,tablet,89.89,106.67,13.5,True,36,2024-01-15
+PH00052,ORS Powder,sachet,14.87,18.82,18.5,True,69,2024-01-15
+PH00053,Paracetamol 500mg,tablet,7.2,8.53,6.2,True,95,2024-01-15
+PH00053,Ibuprofen 400mg,tablet,19.3,24.31,0.0,True,83,2024-01-15
+PH00053,Amoxicillin 500mg,capsule,53.12,62.88,17.0,True,58,2024-01-15
+PH00053,Azithromycin 500mg,tablet,78.43,107.32,7.1,True,58,2024-01-15
+PH00053,Metformin 500mg,tablet,12.83,17.12,6.2,False,50,2024-01-15
+PH00053,Amlodipine 5mg,tablet,18.93,26.11,16.9,True,9,2024-01-15
+PH00053,Losartan 50mg,tablet,27.08,34.29,13.5,True,12,2024-01-15
+PH00053,Atorvastatin 10mg,tablet,39.38,46.65,11.3,False,47,2024-01-15
+PH00053,Omeprazole 20mg,capsule,13.76,17.06,13.2,True,53,2024-01-15
+PH00053,Cetirizine 10mg,tablet,12.3,15.06,8.2,True,5,2024-01-15
+PH00053,Vitamin D3 60000 IU,capsule,45.96,59.58,19.2,True,37,2024-01-15
+PH00053,Folic Acid 5mg,tablet,8.54,9.64,8.0,True,54,2024-01-15
+PH00053,Calcium Carbonate 500mg,tablet,18.7,23.39,1.2,False,6,2024-01-15
+PH00053,Multivitamin,tablet,36.31,41.85,9.6,False,46,2024-01-15
+PH00053,ORS Powder,sachet,10.06,14.08,14.0,True,65,2024-01-15
+PH00054,Paracetamol 500mg,tablet,16.96,19.33,4.4,True,40,2024-01-15
+PH00054,Ibuprofen 400mg,tablet,16.27,18.02,9.0,False,92,2024-01-15
+PH00054,Amoxicillin 500mg,capsule,46.39,51.64,16.6,True,61,2024-01-15
+PH00054,Azithromycin 500mg,tablet,118.99,145.41,6.1,True,36,2024-01-15
+PH00054,Metformin 500mg,tablet,27.13,30.41,16.8,True,78,2024-01-15
+PH00054,Amlodipine 5mg,tablet,9.78,10.92,0.4,True,22,2024-01-15
+PH00054,Losartan 50mg,tablet,41.54,52.29,13.8,False,7,2024-01-15
+PH00054,Atorvastatin 10mg,tablet,33.77,45.67,10.6,True,91,2024-01-15
+PH00054,Omeprazole 20mg,capsule,20.3,25.84,13.4,True,20,2024-01-15
+PH00054,Cetirizine 10mg,tablet,17.34,19.25,8.0,False,11,2024-01-15
+PH00054,Vitamin D3 60000 IU,capsule,21.61,29.36,9.8,True,76,2024-01-15
+PH00054,Folic Acid 5mg,tablet,9.63,13.31,1.4,False,100,2024-01-15
+PH00054,Calcium Carbonate 500mg,tablet,13.11,17.79,11.0,False,27,2024-01-15
+PH00054,Multivitamin,tablet,78.5,97.08,8.6,True,15,2024-01-15
+PH00054,ORS Powder,sachet,8.96,10.87,2.5,True,60,2024-01-15
+PH00055,Paracetamol 500mg,tablet,27.44,30.9,11.4,True,26,2024-01-15
+PH00055,Ibuprofen 400mg,tablet,38.35,53.15,0.3,True,88,2024-01-15
+PH00055,Amoxicillin 500mg,capsule,62.35,75.91,19.8,True,49,2024-01-15
+PH00055,Azithromycin 500mg,tablet,92.57,116.93,2.3,True,8,2024-01-15
+PH00055,Metformin 500mg,tablet,45.13,60.67,18.9,True,77,2024-01-15
+PH00055,Amlodipine 5mg,tablet,43.73,56.09,4.4,True,95,2024-01-15
+PH00055,Losartan 50mg,tablet,63.66,76.54,0.9,True,15,2024-01-15
+PH00055,Atorvastatin 10mg,tablet,58.88,75.91,3.7,False,95,2024-01-15
+PH00055,Omeprazole 20mg,capsule,36.85,45.26,0.9,True,35,2024-01-15
+PH00055,Cetirizine 10mg,tablet,22.19,29.44,19.3,True,84,2024-01-15
+PH00055,Vitamin D3 60000 IU,capsule,74.63,96.37,17.1,True,43,2024-01-15
+PH00055,Folic Acid 5mg,tablet,8.74,11.69,17.2,False,53,2024-01-15
+PH00055,Calcium Carbonate 500mg,tablet,26.72,29.65,8.5,True,87,2024-01-15
+PH00055,Multivitamin,tablet,119.1,163.93,19.0,True,80,2024-01-15
+PH00055,ORS Powder,sachet,14.72,19.57,16.1,True,55,2024-01-15
+PH00056,Paracetamol 500mg,tablet,21.52,29.09,6.5,True,52,2024-01-15
+PH00056,Ibuprofen 400mg,tablet,22.58,28.35,17.3,True,20,2024-01-15
+PH00056,Amoxicillin 500mg,capsule,82.51,104.83,19.4,True,60,2024-01-15
+PH00056,Azithromycin 500mg,tablet,189.56,229.66,19.3,True,95,2024-01-15
+PH00056,Metformin 500mg,tablet,22.72,29.27,10.4,True,55,2024-01-15
+PH00056,Amlodipine 5mg,tablet,26.24,30.21,1.1,True,9,2024-01-15
+PH00056,Losartan 50mg,tablet,66.01,84.29,14.9,False,23,2024-01-15
+PH00056,Atorvastatin 10mg,tablet,52.41,64.9,18.7,False,22,2024-01-15
+PH00056,Omeprazole 20mg,capsule,29.48,39.62,18.3,True,42,2024-01-15
+PH00056,Cetirizine 10mg,tablet,11.31,12.63,1.2,True,86,2024-01-15
+PH00056,Vitamin D3 60000 IU,capsule,73.4,92.33,19.2,False,51,2024-01-15
+PH00056,Folic Acid 5mg,tablet,16.34,21.42,2.8,False,18,2024-01-15
+PH00056,Calcium Carbonate 500mg,tablet,26.38,30.14,16.0,True,50,2024-01-15
+PH00056,Multivitamin,tablet,122.27,135.33,19.1,True,42,2024-01-15
+PH00056,ORS Powder,sachet,11.18,14.58,18.0,True,10,2024-01-15
+PH00057,Paracetamol 500mg,tablet,11.64,15.46,11.7,True,10,2024-01-15
+PH00057,Ibuprofen 400mg,tablet,29.19,32.65,17.0,True,3,2024-01-15
+PH00057,Amoxicillin 500mg,capsule,78.22,95.75,3.2,False,39,2024-01-15
+PH00057,Azithromycin 500mg,tablet,104.51,115.02,11.2,True,45,2024-01-15
+PH00057,Metformin 500mg,tablet,59.95,82.31,19.7,True,64,2024-01-15
+PH00057,Amlodipine 5mg,tablet,33.46,44.94,2.0,True,11,2024-01-15
+PH00057,Losartan 50mg,tablet,43.19,57.16,12.2,True,65,2024-01-15
+PH00057,Atorvastatin 10mg,tablet,56.95,76.07,16.2,True,86,2024-01-15
+PH00057,Omeprazole 20mg,capsule,35.48,42.95,2.8,False,100,2024-01-15
+PH00057,Cetirizine 10mg,tablet,20.26,24.87,19.6,True,46,2024-01-15
+PH00057,Vitamin D3 60000 IU,capsule,69.29,89.16,5.6,True,36,2024-01-15
+PH00057,Folic Acid 5mg,tablet,10.77,14.75,17.7,False,86,2024-01-15
+PH00057,Calcium Carbonate 500mg,tablet,33.61,44.84,10.6,True,96,2024-01-15
+PH00057,Multivitamin,tablet,117.77,157.82,7.4,True,7,2024-01-15
+PH00057,ORS Powder,sachet,22.66,27.98,5.4,True,64,2024-01-15
+PH00058,Paracetamol 500mg,tablet,14.93,19.27,19.3,False,47,2024-01-15
+PH00058,Ibuprofen 400mg,tablet,33.88,39.96,9.7,True,98,2024-01-15
+PH00058,Amoxicillin 500mg,capsule,62.12,83.27,10.6,True,26,2024-01-15
+PH00058,Azithromycin 500mg,tablet,136.65,156.59,6.0,True,83,2024-01-15
+PH00058,Metformin 500mg,tablet,37.35,50.76,1.5,True,21,2024-01-15
+PH00058,Amlodipine 5mg,tablet,29.63,35.08,7.5,True,6,2024-01-15
+PH00058,Losartan 50mg,tablet,57.62,77.05,5.8,False,86,2024-01-15
+PH00058,Atorvastatin 10mg,tablet,59.26,68.77,9.1,True,100,2024-01-15
+PH00058,Omeprazole 20mg,capsule,47.78,53.04,6.4,False,49,2024-01-15
+PH00058,Cetirizine 10mg,tablet,12.98,17.42,1.0,True,13,2024-01-15
+PH00058,Vitamin D3 60000 IU,capsule,47.25,64.63,13.0,True,37,2024-01-15
+PH00058,Folic Acid 5mg,tablet,13.54,15.16,18.7,True,47,2024-01-15
+PH00058,Calcium Carbonate 500mg,tablet,38.36,48.3,13.8,False,37,2024-01-15
+PH00058,Multivitamin,tablet,69.6,94.47,12.0,True,96,2024-01-15
+PH00058,ORS Powder,sachet,21.4,25.24,4.4,True,33,2024-01-15
+PH00059,Paracetamol 500mg,tablet,19.94,24.84,0.5,True,45,2024-01-15
+PH00059,Ibuprofen 400mg,tablet,19.01,24.35,6.7,False,25,2024-01-15
+PH00059,Amoxicillin 500mg,capsule,113.28,135.35,0.8,False,3,2024-01-15
+PH00059,Azithromycin 500mg,tablet,150.87,187.99,16.6,True,96,2024-01-15
+PH00059,Metformin 500mg,tablet,39.36,45.46,1.1,True,62,2024-01-15
+PH00059,Amlodipine 5mg,tablet,41.59,53.85,13.0,True,57,2024-01-15
+PH00059,Losartan 50mg,tablet,44.43,62.02,4.0,False,52,2024-01-15
+PH00059,Atorvastatin 10mg,tablet,32.51,37.04,17.1,True,81,2024-01-15
+PH00059,Omeprazole 20mg,capsule,41.86,56.59,13.7,True,68,2024-01-15
+PH00059,Cetirizine 10mg,tablet,21.39,23.71,6.0,False,47,2024-01-15
+PH00059,Vitamin D3 60000 IU,capsule,90.51,110.64,5.6,True,51,2024-01-15
+PH00059,Folic Acid 5mg,tablet,19.28,22.12,17.2,True,27,2024-01-15
+PH00059,Calcium Carbonate 500mg,tablet,35.43,39.86,8.8,True,4,2024-01-15
+PH00059,Multivitamin,tablet,134.8,167.35,0.2,True,100,2024-01-15
+PH00059,ORS Powder,sachet,11.84,13.81,17.6,True,77,2024-01-15
+PH00060,Paracetamol 500mg,tablet,15.69,19.32,11.4,False,96,2024-01-15
+PH00060,Ibuprofen 400mg,tablet,23.35,26.92,18.7,True,61,2024-01-15
+PH00060,Amoxicillin 500mg,capsule,51.48,60.95,19.1,False,4,2024-01-15
+PH00060,Azithromycin 500mg,tablet,70.6,79.35,8.2,False,49,2024-01-15
+PH00060,Metformin 500mg,tablet,26.41,29.13,8.9,True,12,2024-01-15
+PH00060,Amlodipine 5mg,tablet,13.54,16.13,11.8,True,71,2024-01-15
+PH00060,Losartan 50mg,tablet,34.15,44.68,2.3,True,90,2024-01-15
+PH00060,Atorvastatin 10mg,tablet,26.12,31.17,15.8,True,92,2024-01-15
+PH00060,Omeprazole 20mg,capsule,35.85,41.61,14.7,True,62,2024-01-15
+PH00060,Cetirizine 10mg,tablet,13.02,17.58,16.5,True,6,2024-01-15
+PH00060,Vitamin D3 60000 IU,capsule,33.67,38.58,2.6,True,80,2024-01-15
+PH00060,Folic Acid 5mg,tablet,6.77,7.64,2.4,True,22,2024-01-15
+PH00060,Calcium Carbonate 500mg,tablet,19.74,22.14,3.8,True,6,2024-01-15
+PH00060,Multivitamin,tablet,75.31,98.5,10.9,True,28,2024-01-15
+PH00060,ORS Powder,sachet,9.98,12.53,17.7,True,30,2024-01-15
+PH00061,Paracetamol 500mg,tablet,32.28,35.99,10.5,True,57,2024-01-15
+PH00061,Ibuprofen 400mg,tablet,40.03,49.85,19.6,True,90,2024-01-15
+PH00061,Amoxicillin 500mg,capsule,99.48,130.92,18.9,True,91,2024-01-15
+PH00061,Azithromycin 500mg,tablet,228.64,263.26,7.7,True,75,2024-01-15
+PH00061,Metformin 500mg,tablet,46.89,51.85,0.6,True,12,2024-01-15
+PH00061,Amlodipine 5mg,tablet,33.12,45.98,7.5,True,17,2024-01-15
+PH00061,Losartan 50mg,tablet,93.14,121.85,8.9,True,29,2024-01-15
+PH00061,Atorvastatin 10mg,tablet,85.42,96.73,7.7,True,23,2024-01-15
+PH00061,Omeprazole 20mg,capsule,36.49,42.83,14.7,False,5,2024-01-15
+PH00061,Cetirizine 10mg,tablet,18.26,24.04,5.9,False,44,2024-01-15
+PH00061,Vitamin D3 60000 IU,capsule,101.59,137.53,15.5,True,48,2024-01-15
+PH00061,Folic Acid 5mg,tablet,14.39,16.53,9.7,True,100,2024-01-15
+PH00061,Calcium Carbonate 500mg,tablet,37.26,49.17,3.1,True,26,2024-01-15
+PH00061,Multivitamin,tablet,165.78,195.94,2.3,True,71,2024-01-15
+PH00061,ORS Powder,sachet,18.39,20.5,17.3,True,6,2024-01-15
+PH00062,Paracetamol 500mg,tablet,26.38,32.99,16.1,True,92,2024-01-15
+PH00062,Ibuprofen 400mg,tablet,34.77,42.79,15.4,True,59,2024-01-15
+PH00062,Amoxicillin 500mg,capsule,88.81,112.34,9.6,True,70,2024-01-15
+PH00062,Azithromycin 500mg,tablet,218.84,278.78,7.4,False,98,2024-01-15
+PH00062,Metformin 500mg,tablet,31.2,39.76,5.9,False,62,2024-01-15
+PH00062,Amlodipine 5mg,tablet,26.67,35.9,11.1,True,92,2024-01-15
+PH00062,Losartan 50mg,tablet,68.32,94.48,13.5,True,40,2024-01-15
+PH00062,Atorvastatin 10mg,tablet,60.96,82.03,4.2,True,63,2024-01-15
+PH00062,Omeprazole 20mg,capsule,37.01,42.68,1.9,False,65,2024-01-15
+PH00062,Cetirizine 10mg,tablet,35.63,40.99,14.3,False,88,2024-01-15
+PH00062,Vitamin D3 60000 IU,capsule,94.97,118.2,12.1,False,70,2024-01-15
+PH00062,Folic Acid 5mg,tablet,21.27,24.53,15.5,True,89,2024-01-15
+PH00062,Calcium Carbonate 500mg,tablet,25.0,29.62,3.8,True,65,2024-01-15
+PH00062,Multivitamin,tablet,86.96,115.75,6.4,True,31,2024-01-15
+PH00062,ORS Powder,sachet,26.79,30.21,12.5,True,25,2024-01-15
+PH00063,Paracetamol 500mg,tablet,20.57,22.97,13.2,False,82,2024-01-15
+PH00063,Ibuprofen 400mg,tablet,16.75,21.72,9.4,True,85,2024-01-15
+PH00063,Amoxicillin 500mg,capsule,69.78,91.97,1.0,True,46,2024-01-15
+PH00063,Azithromycin 500mg,tablet,182.46,249.21,14.8,True,44,2024-01-15
+PH00063,Metformin 500mg,tablet,29.93,41.67,5.9,True,19,2024-01-15
+PH00063,Amlodipine 5mg,tablet,29.71,35.57,17.1,True,60,2024-01-15
+PH00063,Losartan 50mg,tablet,55.36,73.79,12.5,False,21,2024-01-15
+PH00063,Atorvastatin 10mg,tablet,68.75,84.19,5.0,False,57,2024-01-15
+PH00063,Omeprazole 20mg,capsule,37.7,50.53,18.3,True,74,2024-01-15
+PH00063,Cetirizine 10mg,tablet,15.37,21.36,11.7,True,23,2024-01-15
+PH00063,Vitamin D3 60000 IU,capsule,82.85,101.42,10.8,True,33,2024-01-15
+PH00063,Folic Acid 5mg,tablet,6.11,7.58,0.7,False,65,2024-01-15
+PH00063,Calcium Carbonate 500mg,tablet,31.06,36.76,9.5,True,99,2024-01-15
+PH00063,Multivitamin,tablet,65.87,91.28,2.1,True,59,2024-01-15
+PH00063,ORS Powder,sachet,24.7,32.86,8.9,True,7,2024-01-15
+PH00064,Paracetamol 500mg,tablet,14.29,16.59,14.9,False,40,2024-01-15
+PH00064,Ibuprofen 400mg,tablet,10.03,12.87,18.3,True,97,2024-01-15
+PH00064,Amoxicillin 500mg,capsule,38.86,49.19,13.9,True,8,2024-01-15
+PH00064,Azithromycin 500mg,tablet,88.31,122.0,15.1,True,99,2024-01-15
+PH00064,Metformin 500mg,tablet,26.21,36.39,0.2,True,71,2024-01-15
+PH00064,Amlodipine 5mg,tablet,25.01,33.87,19.9,True,62,2024-01-15
+PH00064,Losartan 50mg,tablet,46.22,52.14,2.6,True,77,2024-01-15
+PH00064,Atorvastatin 10mg,tablet,41.95,51.69,12.9,False,30,2024-01-15
+PH00064,Omeprazole 20mg,capsule,26.71,33.92,14.3,False,57,2024-01-15
+PH00064,Cetirizine 10mg,tablet,11.41,13.74,1.5,True,70,2024-01-15
+PH00064,Vitamin D3 60000 IU,capsule,59.06,80.83,3.2,True,30,2024-01-15
+PH00064,Folic Acid 5mg,tablet,5.35,6.73,12.7,True,84,2024-01-15
+PH00064,Calcium Carbonate 500mg,tablet,10.07,11.8,1.6,True,21,2024-01-15
+PH00064,Multivitamin,tablet,63.38,74.49,3.0,True,48,2024-01-15
+PH00064,ORS Powder,sachet,9.57,12.99,11.9,True,43,2024-01-15
+PH00065,Paracetamol 500mg,tablet,23.82,26.46,17.0,False,21,2024-01-15
+PH00065,Ibuprofen 400mg,tablet,25.9,30.58,17.6,True,79,2024-01-15
+PH00065,Amoxicillin 500mg,capsule,88.17,99.59,1.2,True,4,2024-01-15
+PH00065,Azithromycin 500mg,tablet,165.43,229.39,0.7,True,61,2024-01-15
+PH00065,Metformin 500mg,tablet,31.68,43.8,12.4,False,74,2024-01-15
+PH00065,Amlodipine 5mg,tablet,47.04,64.76,6.5,True,36,2024-01-15
+PH00065,Losartan 50mg,tablet,93.29,122.83,9.3,True,13,2024-01-15
+PH00065,Atorvastatin 10mg,tablet,76.76,101.11,2.8,False,55,2024-01-15
+PH00065,Omeprazole 20mg,capsule,45.04,57.89,18.6,True,50,2024-01-15
+PH00065,Cetirizine 10mg,tablet,18.66,23.9,18.6,True,93,2024-01-15
+PH00065,Vitamin D3 60000 IU,capsule,102.53,130.91,7.5,True,91,2024-01-15
+PH00065,Folic Acid 5mg,tablet,8.61,12.01,3.6,True,23,2024-01-15
+PH00065,Calcium Carbonate 500mg,tablet,25.8,35.14,19.3,True,65,2024-01-15
+PH00065,Multivitamin,tablet,140.35,178.57,10.1,True,96,2024-01-15
+PH00065,ORS Powder,sachet,21.88,24.73,7.1,True,81,2024-01-15
+PH00066,Paracetamol 500mg,tablet,14.23,18.73,14.6,True,50,2024-01-15
+PH00066,Ibuprofen 400mg,tablet,28.28,37.42,10.0,True,44,2024-01-15
+PH00066,Amoxicillin 500mg,capsule,68.76,90.35,13.0,True,36,2024-01-15
+PH00066,Azithromycin 500mg,tablet,136.0,185.22,13.3,True,16,2024-01-15
+PH00066,Metformin 500mg,tablet,53.59,64.28,0.8,True,52,2024-01-15
+PH00066,Amlodipine 5mg,tablet,33.2,39.96,8.6,True,16,2024-01-15
+PH00066,Losartan 50mg,tablet,27.21,37.98,14.3,False,25,2024-01-15
+PH00066,Atorvastatin 10mg,tablet,42.59,50.37,10.6,True,85,2024-01-15
+PH00066,Omeprazole 20mg,capsule,46.38,61.72,19.1,True,26,2024-01-15
+PH00066,Cetirizine 10mg,tablet,28.76,34.2,17.3,True,59,2024-01-15
+PH00066,Vitamin D3 60000 IU,capsule,88.59,105.06,6.4,False,45,2024-01-15
+PH00066,Folic Acid 5mg,tablet,17.49,19.9,17.1,True,78,2024-01-15
+PH00066,Calcium Carbonate 500mg,tablet,33.5,37.56,1.7,True,63,2024-01-15
+PH00066,Multivitamin,tablet,101.49,133.57,15.3,True,10,2024-01-15
+PH00066,ORS Powder,sachet,13.08,16.4,5.3,True,72,2024-01-15
+PH00067,Paracetamol 500mg,tablet,14.37,19.12,19.6,True,99,2024-01-15
+PH00067,Ibuprofen 400mg,tablet,35.59,41.39,0.7,True,22,2024-01-15
+PH00067,Amoxicillin 500mg,capsule,55.09,61.2,4.3,True,96,2024-01-15
+PH00067,Azithromycin 500mg,tablet,103.22,127.88,16.8,True,41,2024-01-15
+PH00067,Metformin 500mg,tablet,32.46,44.59,8.3,True,42,2024-01-15
+PH00067,Amlodipine 5mg,tablet,40.91,52.9,7.4,False,82,2024-01-15
+PH00067,Losartan 50mg,tablet,44.12,61.72,14.4,False,57,2024-01-15
+PH00067,Atorvastatin 10mg,tablet,84.33,118.06,5.2,True,28,2024-01-15
+PH00067,Omeprazole 20mg,capsule,56.78,71.38,16.3,False,37,2024-01-15
+PH00067,Cetirizine 10mg,tablet,16.63,21.32,19.6,True,9,2024-01-15
+PH00067,Vitamin D3 60000 IU,capsule,55.12,68.51,17.3,False,77,2024-01-15
+PH00067,Folic Acid 5mg,tablet,15.12,19.64,10.1,False,91,2024-01-15
+PH00067,Calcium Carbonate 500mg,tablet,29.85,34.46,6.4,False,100,2024-01-15
+PH00067,Multivitamin,tablet,54.54,70.06,14.3,False,85,2024-01-15
+PH00067,ORS Powder,sachet,24.81,29.74,15.2,False,56,2024-01-15
+PH00068,Paracetamol 500mg,tablet,22.64,30.03,0.6,True,11,2024-01-15
+PH00068,Ibuprofen 400mg,tablet,30.38,42.44,1.2,False,100,2024-01-15
+PH00068,Amoxicillin 500mg,capsule,112.56,142.7,5.6,True,66,2024-01-15
+PH00068,Azithromycin 500mg,tablet,94.85,122.54,13.2,True,66,2024-01-15
+PH00068,Metformin 500mg,tablet,47.43,53.0,15.2,False,66,2024-01-15
+PH00068,Amlodipine 5mg,tablet,25.58,30.84,17.4,True,5,2024-01-15
+PH00068,Losartan 50mg,tablet,71.21,84.8,18.3,True,22,2024-01-15
+PH00068,Atorvastatin 10mg,tablet,71.91,84.24,11.9,True,25,2024-01-15
+PH00068,Omeprazole 20mg,capsule,23.5,32.25,7.8,True,84,2024-01-15
+PH00068,Cetirizine 10mg,tablet,24.79,32.73,3.9,True,10,2024-01-15
+PH00068,Vitamin D3 60000 IU,capsule,55.79,68.26,12.6,True,64,2024-01-15
+PH00068,Folic Acid 5mg,tablet,14.81,18.11,12.1,True,31,2024-01-15
+PH00068,Calcium Carbonate 500mg,tablet,15.56,20.05,15.2,True,14,2024-01-15
+PH00068,Multivitamin,tablet,71.31,83.54,2.6,False,21,2024-01-15
+PH00068,ORS Powder,sachet,21.24,24.93,5.2,True,87,2024-01-15
+PH00069,Paracetamol 500mg,tablet,25.02,28.87,7.2,True,22,2024-01-15
+PH00069,Ibuprofen 400mg,tablet,24.17,28.46,13.2,False,43,2024-01-15
+PH00069,Amoxicillin 500mg,capsule,99.06,117.52,7.1,True,38,2024-01-15
+PH00069,Azithromycin 500mg,tablet,141.25,160.14,6.4,True,61,2024-01-15
+PH00069,Metformin 500mg,tablet,37.76,49.44,5.2,True,54,2024-01-15
+PH00069,Amlodipine 5mg,tablet,29.3,34.55,0.9,True,21,2024-01-15
+PH00069,Losartan 50mg,tablet,56.62,77.6,9.7,True,42,2024-01-15
+PH00069,Atorvastatin 10mg,tablet,32.75,42.92,9.1,True,92,2024-01-15
+PH00069,Omeprazole 20mg,capsule,23.09,27.36,0.8,True,9,2024-01-15
+PH00069,Cetirizine 10mg,tablet,14.09,17.86,7.5,False,6,2024-01-15
+PH00069,Vitamin D3 60000 IU,capsule,86.01,98.64,7.0,True,79,2024-01-15
+PH00069,Folic Acid 5mg,tablet,5.65,7.26,15.3,False,48,2024-01-15
+PH00069,Calcium Carbonate 500mg,tablet,26.26,32.52,6.6,False,25,2024-01-15
+PH00069,Multivitamin,tablet,77.54,93.82,3.3,True,34,2024-01-15
+PH00069,ORS Powder,sachet,13.46,16.9,6.6,True,85,2024-01-15
+PH00070,Paracetamol 500mg,tablet,29.44,37.95,19.7,True,92,2024-01-15
+PH00070,Ibuprofen 400mg,tablet,29.19,35.56,6.7,True,46,2024-01-15
+PH00070,Amoxicillin 500mg,capsule,60.42,78.65,11.8,True,9,2024-01-15
+PH00070,Azithromycin 500mg,tablet,163.56,225.64,2.9,False,83,2024-01-15
+PH00070,Metformin 500mg,tablet,41.47,46.36,10.6,False,9,2024-01-15
+PH00070,Amlodipine 5mg,tablet,18.36,20.54,9.3,True,81,2024-01-15
+PH00070,Losartan 50mg,tablet,34.18,38.71,15.8,True,11,2024-01-15
+PH00070,Atorvastatin 10mg,tablet,35.52,41.99,16.5,True,89,2024-01-15
+PH00070,Omeprazole 20mg,capsule,32.73,40.62,6.5,True,3,2024-01-15
+PH00070,Cetirizine 10mg,tablet,20.54,24.74,14.0,True,39,2024-01-15
+PH00070,Vitamin D3 60000 IU,capsule,95.1,123.88,20.0,False,48,2024-01-15
+PH00070,Folic Acid 5mg,tablet,19.89,22.64,9.6,True,7,2024-01-15
+PH00070,Calcium Carbonate 500mg,tablet,23.77,32.2,0.5,True,50,2024-01-15
+PH00070,Multivitamin,tablet,101.79,140.12,0.4,True,83,2024-01-15
+PH00070,ORS Powder,sachet,12.95,14.45,6.8,True,72,2024-01-15
+PH00071,Paracetamol 500mg,tablet,7.47,8.95,1.4,True,20,2024-01-15
+PH00071,Ibuprofen 400mg,tablet,13.37,16.58,11.7,True,71,2024-01-15
+PH00071,Amoxicillin 500mg,capsule,50.39,59.7,18.0,True,37,2024-01-15
+PH00071,Azithromycin 500mg,tablet,110.72,148.86,7.1,True,81,2024-01-15
+PH00071,Metformin 500mg,tablet,22.25,26.54,7.2,True,96,2024-01-15
+PH00071,Amlodipine 5mg,tablet,21.84,30.32,17.1,True,78,2024-01-15
+PH00071,Losartan 50mg,tablet,34.49,40.85,0.7,True,43,2024-01-15
+PH00071,Atorvastatin 10mg,tablet,30.78,36.43,1.4,False,66,2024-01-15
+PH00071,Omeprazole 20mg,capsule,13.05,16.72,15.2,True,82,2024-01-15
+PH00071,Cetirizine 10mg,tablet,9.84,10.99,8.0,True,29,2024-01-15
+PH00071,Vitamin D3 60000 IU,capsule,56.74,68.86,2.2,True,31,2024-01-15
+PH00071,Folic Acid 5mg,tablet,5.19,6.99,12.5,True,23,2024-01-15
+PH00071,Calcium Carbonate 500mg,tablet,12.34,13.71,3.0,True,65,2024-01-15
+PH00071,Multivitamin,tablet,42.13,50.68,2.3,True,59,2024-01-15
+PH00071,ORS Powder,sachet,9.7,13.0,6.6,True,81,2024-01-15
+PH00072,Paracetamol 500mg,tablet,25.39,32.28,15.5,False,99,2024-01-15
+PH00072,Ibuprofen 400mg,tablet,38.2,51.92,2.0,True,96,2024-01-15
+PH00072,Amoxicillin 500mg,capsule,109.25,145.99,17.0,True,67,2024-01-15
+PH00072,Azithromycin 500mg,tablet,167.08,206.89,1.4,True,40,2024-01-15
+PH00072,Metformin 500mg,tablet,26.36,34.6,6.3,True,96,2024-01-15
+PH00072,Amlodipine 5mg,tablet,27.36,33.69,6.7,True,13,2024-01-15
+PH00072,Losartan 50mg,tablet,44.23,57.75,8.9,True,95,2024-01-15
+PH00072,Atorvastatin 10mg,tablet,72.81,97.36,8.7,True,23,2024-01-15
+PH00072,Omeprazole 20mg,capsule,33.28,37.01,13.0,True,37,2024-01-15
+PH00072,Cetirizine 10mg,tablet,10.88,15.14,8.8,False,13,2024-01-15
+PH00072,Vitamin D3 60000 IU,capsule,78.18,87.69,4.3,True,18,2024-01-15
+PH00072,Folic Acid 5mg,tablet,11.18,14.77,2.5,True,61,2024-01-15
+PH00072,Calcium Carbonate 500mg,tablet,33.46,37.92,1.4,True,23,2024-01-15
+PH00072,Multivitamin,tablet,80.82,111.48,17.8,True,31,2024-01-15
+PH00072,ORS Powder,sachet,20.39,27.17,2.8,False,4,2024-01-15
+PH00073,Paracetamol 500mg,tablet,10.31,11.74,16.1,True,55,2024-01-15
+PH00073,Ibuprofen 400mg,tablet,30.84,35.73,11.4,True,49,2024-01-15
+PH00073,Amoxicillin 500mg,capsule,67.53,79.61,4.6,True,85,2024-01-15
+PH00073,Azithromycin 500mg,tablet,183.43,237.86,12.9,True,40,2024-01-15
+PH00073,Metformin 500mg,tablet,32.95,39.69,17.5,True,32,2024-01-15
+PH00073,Amlodipine 5mg,tablet,39.73,54.86,16.8,True,100,2024-01-15
+PH00073,Losartan 50mg,tablet,74.81,89.95,10.8,True,48,2024-01-15
+PH00073,Atorvastatin 10mg,tablet,85.28,106.36,11.7,True,16,2024-01-15
+PH00073,Omeprazole 20mg,capsule,20.04,23.11,12.4,False,84,2024-01-15
+PH00073,Cetirizine 10mg,tablet,29.9,40.6,8.6,True,4,2024-01-15
+PH00073,Vitamin D3 60000 IU,capsule,90.19,119.24,7.1,False,24,2024-01-15
+PH00073,Folic Acid 5mg,tablet,6.8,9.15,14.2,True,59,2024-01-15
+PH00073,Calcium Carbonate 500mg,tablet,17.5,21.25,12.7,True,32,2024-01-15
+PH00073,Multivitamin,tablet,132.94,160.46,13.4,True,61,2024-01-15
+PH00073,ORS Powder,sachet,16.04,20.24,17.7,True,70,2024-01-15
+PH00074,Paracetamol 500mg,tablet,20.81,28.64,8.2,True,26,2024-01-15
+PH00074,Ibuprofen 400mg,tablet,37.42,49.58,0.5,True,53,2024-01-15
+PH00074,Amoxicillin 500mg,capsule,53.6,73.99,1.3,True,39,2024-01-15
+PH00074,Azithromycin 500mg,tablet,182.11,223.09,4.2,True,48,2024-01-15
+PH00074,Metformin 500mg,tablet,49.15,61.58,9.2,False,86,2024-01-15
+PH00074,Amlodipine 5mg,tablet,25.6,35.08,5.3,False,48,2024-01-15
+PH00074,Losartan 50mg,tablet,30.41,35.2,8.7,True,29,2024-01-15
+PH00074,Atorvastatin 10mg,tablet,87.58,102.58,12.8,True,12,2024-01-15
+PH00074,Omeprazole 20mg,capsule,58.22,66.71,14.3,False,61,2024-01-15
+PH00074,Cetirizine 10mg,tablet,16.62,18.52,4.2,True,35,2024-01-15
+PH00074,Vitamin D3 60000 IU,capsule,75.27,91.05,12.4,False,50,2024-01-15
+PH00074,Folic Acid 5mg,tablet,6.86,7.77,1.8,False,51,2024-01-15
+PH00074,Calcium Carbonate 500mg,tablet,36.55,49.46,10.5,True,58,2024-01-15
+PH00074,Multivitamin,tablet,115.54,132.65,2.2,True,6,2024-01-15
+PH00074,ORS Powder,sachet,22.6,26.54,2.6,True,19,2024-01-15
+PH00075,Paracetamol 500mg,tablet,14.3,15.77,11.6,True,93,2024-01-15
+PH00075,Ibuprofen 400mg,tablet,28.74,33.7,6.3,True,11,2024-01-15
+PH00075,Amoxicillin 500mg,capsule,107.56,149.54,17.2,False,2,2024-01-15
+PH00075,Azithromycin 500mg,tablet,184.09,224.99,5.4,False,42,2024-01-15
+PH00075,Metformin 500mg,tablet,57.13,77.38,17.5,True,100,2024-01-15
+PH00075,Amlodipine 5mg,tablet,21.78,29.46,14.9,False,42,2024-01-15
+PH00075,Losartan 50mg,tablet,73.35,83.14,17.5,True,42,2024-01-15
+PH00075,Atorvastatin 10mg,tablet,68.52,83.46,5.8,False,44,2024-01-15
+PH00075,Omeprazole 20mg,capsule,46.42,54.91,18.2,True,89,2024-01-15
+PH00075,Cetirizine 10mg,tablet,12.58,15.95,8.8,True,75,2024-01-15
+PH00075,Vitamin D3 60000 IU,capsule,94.66,111.11,18.5,True,57,2024-01-15
+PH00075,Folic Acid 5mg,tablet,18.99,25.82,9.1,True,60,2024-01-15
+PH00075,Calcium Carbonate 500mg,tablet,31.16,36.49,2.5,True,53,2024-01-15
+PH00075,Multivitamin,tablet,105.89,124.06,5.5,False,97,2024-01-15
+PH00075,ORS Powder,sachet,15.37,17.16,17.5,True,48,2024-01-15
+PH00076,Paracetamol 500mg,tablet,15.36,21.12,17.8,False,75,2024-01-15
+PH00076,Ibuprofen 400mg,tablet,17.17,22.83,13.5,True,97,2024-01-15
+PH00076,Amoxicillin 500mg,capsule,86.7,107.1,14.3,True,27,2024-01-15
+PH00076,Azithromycin 500mg,tablet,89.96,110.37,9.8,True,82,2024-01-15
+PH00076,Metformin 500mg,tablet,24.79,31.11,11.5,True,40,2024-01-15
+PH00076,Amlodipine 5mg,tablet,26.88,32.95,16.5,False,82,2024-01-15
+PH00076,Losartan 50mg,tablet,37.78,50.66,17.1,True,14,2024-01-15
+PH00076,Atorvastatin 10mg,tablet,45.55,51.58,17.0,True,69,2024-01-15
+PH00076,Omeprazole 20mg,capsule,53.87,63.99,8.5,False,70,2024-01-15
+PH00076,Cetirizine 10mg,tablet,26.01,33.02,2.0,True,94,2024-01-15
+PH00076,Vitamin D3 60000 IU,capsule,97.0,112.38,11.6,True,58,2024-01-15
+PH00076,Folic Acid 5mg,tablet,15.73,20.56,1.2,True,0,2024-01-15
+PH00076,Calcium Carbonate 500mg,tablet,38.93,48.74,8.9,True,1,2024-01-15
+PH00076,Multivitamin,tablet,149.07,205.56,18.4,False,9,2024-01-15
+PH00076,ORS Powder,sachet,23.77,28.44,18.1,True,59,2024-01-15
+PH00077,Paracetamol 500mg,tablet,23.97,29.35,11.1,False,11,2024-01-15
+PH00077,Ibuprofen 400mg,tablet,29.53,40.94,4.1,True,90,2024-01-15
+PH00077,Amoxicillin 500mg,capsule,88.99,112.17,5.8,True,78,2024-01-15
+PH00077,Azithromycin 500mg,tablet,110.63,154.15,13.4,False,73,2024-01-15
+PH00077,Metformin 500mg,tablet,51.83,57.05,7.1,False,74,2024-01-15
+PH00077,Amlodipine 5mg,tablet,37.49,52.0,12.9,False,99,2024-01-15
+PH00077,Losartan 50mg,tablet,84.42,101.72,1.2,True,11,2024-01-15
+PH00077,Atorvastatin 10mg,tablet,103.64,114.17,9.5,True,20,2024-01-15
+PH00077,Omeprazole 20mg,capsule,50.86,57.78,19.0,False,25,2024-01-15
+PH00077,Cetirizine 10mg,tablet,35.66,49.24,4.4,True,72,2024-01-15
+PH00077,Vitamin D3 60000 IU,capsule,103.88,136.42,17.7,True,40,2024-01-15
+PH00077,Folic Acid 5mg,tablet,22.64,28.65,14.4,True,81,2024-01-15
+PH00077,Calcium Carbonate 500mg,tablet,21.68,29.94,10.6,True,75,2024-01-15
+PH00077,Multivitamin,tablet,170.25,220.12,13.3,True,60,2024-01-15
+PH00077,ORS Powder,sachet,21.43,26.26,14.7,True,80,2024-01-15
+PH00078,Paracetamol 500mg,tablet,16.93,20.72,5.2,False,39,2024-01-15
+PH00078,Ibuprofen 400mg,tablet,21.18,26.14,18.5,True,43,2024-01-15
+PH00078,Amoxicillin 500mg,capsule,109.51,131.72,13.4,True,61,2024-01-15
+PH00078,Azithromycin 500mg,tablet,199.94,275.33,17.2,True,44,2024-01-15
+PH00078,Metformin 500mg,tablet,62.75,71.99,17.3,False,75,2024-01-15
+PH00078,Amlodipine 5mg,tablet,23.5,25.87,3.5,True,1,2024-01-15
+PH00078,Losartan 50mg,tablet,36.35,42.23,7.7,False,39,2024-01-15
+PH00078,Atorvastatin 10mg,tablet,46.87,56.01,17.0,True,95,2024-01-15
+PH00078,Omeprazole 20mg,capsule,24.59,33.25,18.2,True,8,2024-01-15
+PH00078,Cetirizine 10mg,tablet,29.79,37.45,17.7,True,24,2024-01-15
+PH00078,Vitamin D3 60000 IU,capsule,107.47,133.04,19.8,True,7,2024-01-15
+PH00078,Folic Acid 5mg,tablet,6.72,7.61,7.5,True,31,2024-01-15
+PH00078,Calcium Carbonate 500mg,tablet,30.69,41.7,17.6,True,51,2024-01-15
+PH00078,Multivitamin,tablet,176.02,234.89,5.2,True,57,2024-01-15
+PH00078,ORS Powder,sachet,17.76,24.53,19.5,True,24,2024-01-15
+PH00079,Paracetamol 500mg,tablet,35.75,49.93,18.5,True,89,2024-01-15
+PH00079,Ibuprofen 400mg,tablet,19.76,23.02,19.7,True,10,2024-01-15
+PH00079,Amoxicillin 500mg,capsule,69.23,88.0,1.1,False,42,2024-01-15
+PH00079,Azithromycin 500mg,tablet,166.34,215.94,17.4,True,33,2024-01-15
+PH00079,Metformin 500mg,tablet,70.12,98.04,18.7,True,61,2024-01-15
+PH00079,Amlodipine 5mg,tablet,46.89,56.06,10.5,True,61,2024-01-15
+PH00079,Losartan 50mg,tablet,56.76,63.65,18.8,True,65,2024-01-15
+PH00079,Atorvastatin 10mg,tablet,40.78,47.17,16.7,True,35,2024-01-15
+PH00079,Omeprazole 20mg,capsule,63.33,83.36,3.7,True,67,2024-01-15
+PH00079,Cetirizine 10mg,tablet,17.83,20.15,14.8,True,93,2024-01-15
+PH00079,Vitamin D3 60000 IU,capsule,85.96,110.54,14.5,True,82,2024-01-15
+PH00079,Folic Acid 5mg,tablet,7.02,8.93,8.2,True,29,2024-01-15
+PH00079,Calcium Carbonate 500mg,tablet,18.66,21.95,6.7,False,51,2024-01-15
+PH00079,Multivitamin,tablet,106.7,119.7,9.7,False,78,2024-01-15
+PH00079,ORS Powder,sachet,16.03,21.37,10.0,True,61,2024-01-15
+PH00080,Paracetamol 500mg,tablet,12.98,16.3,7.1,True,60,2024-01-15
+PH00080,Ibuprofen 400mg,tablet,28.47,32.18,9.9,False,53,2024-01-15
+PH00080,Amoxicillin 500mg,capsule,72.67,101.72,5.8,True,57,2024-01-15
+PH00080,Azithromycin 500mg,tablet,190.87,253.15,9.6,True,88,2024-01-15
+PH00080,Metformin 500mg,tablet,59.7,75.58,13.3,True,42,2024-01-15
+PH00080,Amlodipine 5mg,tablet,24.38,27.81,4.8,False,99,2024-01-15
+PH00080,Losartan 50mg,tablet,89.23,98.52,14.2,True,23,2024-01-15
+PH00080,Atorvastatin 10mg,tablet,86.85,101.37,14.9,True,97,2024-01-15
+PH00080,Omeprazole 20mg,capsule,37.97,50.18,1.0,True,93,2024-01-15
+PH00080,Cetirizine 10mg,tablet,13.58,18.4,3.5,False,79,2024-01-15
+PH00080,Vitamin D3 60000 IU,capsule,51.59,67.7,5.3,False,95,2024-01-15
+PH00080,Folic Acid 5mg,tablet,6.93,8.71,10.9,False,16,2024-01-15
+PH00080,Calcium Carbonate 500mg,tablet,21.54,27.16,18.4,False,94,2024-01-15
+PH00080,Multivitamin,tablet,87.66,99.12,14.5,False,32,2024-01-15
+PH00080,ORS Powder,sachet,21.77,25.47,19.2,True,18,2024-01-15
+PH00081,Paracetamol 500mg,tablet,32.13,37.53,3.0,True,60,2024-01-15
+PH00081,Ibuprofen 400mg,tablet,22.45,30.43,6.7,True,73,2024-01-15
+PH00081,Amoxicillin 500mg,capsule,88.79,110.66,14.1,True,40,2024-01-15
+PH00081,Azithromycin 500mg,tablet,169.12,214.32,0.7,True,12,2024-01-15
+PH00081,Metformin 500mg,tablet,54.9,74.6,18.5,True,43,2024-01-15
+PH00081,Amlodipine 5mg,tablet,33.47,44.04,7.6,True,82,2024-01-15
+PH00081,Losartan 50mg,tablet,84.67,108.51,14.7,True,59,2024-01-15
+PH00081,Atorvastatin 10mg,tablet,46.66,61.02,17.7,True,52,2024-01-15
+PH00081,Omeprazole 20mg,capsule,47.73,62.16,18.1,True,33,2024-01-15
+PH00081,Cetirizine 10mg,tablet,25.98,33.77,14.4,True,84,2024-01-15
+PH00081,Vitamin D3 60000 IU,capsule,70.24,94.65,17.1,True,29,2024-01-15
+PH00081,Folic Acid 5mg,tablet,14.51,19.36,16.3,False,63,2024-01-15
+PH00081,Calcium Carbonate 500mg,tablet,22.67,31.14,17.1,True,38,2024-01-15
+PH00081,Multivitamin,tablet,152.84,191.31,3.6,True,48,2024-01-15
+PH00081,ORS Powder,sachet,14.03,15.9,1.8,True,64,2024-01-15
+PH00082,Paracetamol 500mg,tablet,15.63,20.19,9.0,True,2,2024-01-15
+PH00082,Ibuprofen 400mg,tablet,15.42,18.15,4.8,False,15,2024-01-15
+PH00082,Amoxicillin 500mg,capsule,113.43,148.3,12.6,True,60,2024-01-15
+PH00082,Azithromycin 500mg,tablet,122.68,169.17,18.9,True,50,2024-01-15
+PH00082,Metformin 500mg,tablet,42.33,47.59,18.4,True,70,2024-01-15
+PH00082,Amlodipine 5mg,tablet,38.01,49.48,8.8,True,46,2024-01-15
+PH00082,Losartan 50mg,tablet,33.47,44.35,6.8,True,65,2024-01-15
+PH00082,Atorvastatin 10mg,tablet,80.29,109.52,3.9,False,31,2024-01-15
+PH00082,Omeprazole 20mg,capsule,38.78,43.94,11.4,True,77,2024-01-15
+PH00082,Cetirizine 10mg,tablet,24.29,30.23,13.9,True,7,2024-01-15
+PH00082,Vitamin D3 60000 IU,capsule,39.01,51.84,11.8,False,13,2024-01-15
+PH00082,Folic Acid 5mg,tablet,8.0,10.7,17.1,True,53,2024-01-15
+PH00082,Calcium Carbonate 500mg,tablet,16.95,20.73,1.0,True,11,2024-01-15
+PH00082,Multivitamin,tablet,116.4,134.32,8.8,False,23,2024-01-15
+PH00082,ORS Powder,sachet,21.42,27.9,17.5,True,43,2024-01-15
+PH00083,Paracetamol 500mg,tablet,15.51,19.22,8.6,True,99,2024-01-15
+PH00083,Ibuprofen 400mg,tablet,34.39,40.38,1.6,False,7,2024-01-15
+PH00083,Amoxicillin 500mg,capsule,62.11,74.31,11.2,True,76,2024-01-15
+PH00083,Azithromycin 500mg,tablet,179.14,245.88,10.8,True,23,2024-01-15
+PH00083,Metformin 500mg,tablet,30.44,40.0,19.2,True,75,2024-01-15
+PH00083,Amlodipine 5mg,tablet,16.66,19.33,17.7,False,8,2024-01-15
+PH00083,Losartan 50mg,tablet,77.53,91.56,18.9,False,71,2024-01-15
+PH00083,Atorvastatin 10mg,tablet,69.59,82.21,16.7,True,31,2024-01-15
+PH00083,Omeprazole 20mg,capsule,34.25,46.41,17.3,False,75,2024-01-15
+PH00083,Cetirizine 10mg,tablet,18.51,25.9,9.0,True,38,2024-01-15
+PH00083,Vitamin D3 60000 IU,capsule,47.58,56.69,3.3,True,43,2024-01-15
+PH00083,Folic Acid 5mg,tablet,15.21,17.73,14.1,True,76,2024-01-15
+PH00083,Calcium Carbonate 500mg,tablet,28.42,34.27,18.8,True,14,2024-01-15
+PH00083,Multivitamin,tablet,130.97,154.23,8.4,False,61,2024-01-15
+PH00083,ORS Powder,sachet,16.83,18.62,6.0,False,79,2024-01-15
+PH00084,Paracetamol 500mg,tablet,17.72,23.43,19.4,True,11,2024-01-15
+PH00084,Ibuprofen 400mg,tablet,28.15,32.92,13.9,True,10,2024-01-15
+PH00084,Amoxicillin 500mg,capsule,79.89,104.24,2.6,True,40,2024-01-15
+PH00084,Azithromycin 500mg,tablet,120.61,163.56,14.3,False,84,2024-01-15
+PH00084,Metformin 500mg,tablet,36.51,49.97,8.4,True,82,2024-01-15
+PH00084,Amlodipine 5mg,tablet,41.64,49.96,3.1,False,33,2024-01-15
+PH00084,Losartan 50mg,tablet,31.92,40.86,13.4,True,0,2024-01-15
+PH00084,Atorvastatin 10mg,tablet,89.73,121.0,12.7,False,87,2024-01-15
+PH00084,Omeprazole 20mg,capsule,54.12,62.46,17.0,True,93,2024-01-15
+PH00084,Cetirizine 10mg,tablet,10.22,11.42,12.3,True,26,2024-01-15
+PH00084,Vitamin D3 60000 IU,capsule,36.06,49.39,5.8,True,88,2024-01-15
+PH00084,Folic Acid 5mg,tablet,5.66,6.44,11.8,True,70,2024-01-15
+PH00084,Calcium Carbonate 500mg,tablet,28.82,35.46,9.8,True,29,2024-01-15
+PH00084,Multivitamin,tablet,55.11,71.3,12.1,True,77,2024-01-15
+PH00084,ORS Powder,sachet,10.48,13.52,13.6,True,29,2024-01-15
+PH00085,Paracetamol 500mg,tablet,30.61,38.48,5.3,False,73,2024-01-15
+PH00085,Ibuprofen 400mg,tablet,41.04,53.84,1.7,True,51,2024-01-15
+PH00085,Amoxicillin 500mg,capsule,100.86,120.68,9.4,True,8,2024-01-15
+PH00085,Azithromycin 500mg,tablet,239.98,267.87,6.3,True,57,2024-01-15
+PH00085,Metformin 500mg,tablet,58.99,68.29,9.1,True,93,2024-01-15
+PH00085,Amlodipine 5mg,tablet,49.01,68.58,0.5,True,85,2024-01-15
+PH00085,Losartan 50mg,tablet,45.66,51.25,16.7,False,79,2024-01-15
+PH00085,Atorvastatin 10mg,tablet,93.16,129.33,14.3,True,5,2024-01-15
+PH00085,Omeprazole 20mg,capsule,35.21,42.81,14.7,False,27,2024-01-15
+PH00085,Cetirizine 10mg,tablet,15.62,17.51,3.1,True,9,2024-01-15
+PH00085,Vitamin D3 60000 IU,capsule,78.81,97.68,16.2,True,49,2024-01-15
+PH00085,Folic Acid 5mg,tablet,23.97,29.38,14.5,True,88,2024-01-15
+PH00085,Calcium Carbonate 500mg,tablet,39.23,46.25,4.2,True,38,2024-01-15
+PH00085,Multivitamin,tablet,98.75,135.2,16.4,False,80,2024-01-15
+PH00085,ORS Powder,sachet,19.92,24.06,3.1,False,76,2024-01-15
+PH00086,Paracetamol 500mg,tablet,35.22,40.98,15.0,True,10,2024-01-15
+PH00086,Ibuprofen 400mg,tablet,28.12,33.57,0.1,False,79,2024-01-15
+PH00086,Amoxicillin 500mg,capsule,110.95,136.1,9.8,True,56,2024-01-15
+PH00086,Azithromycin 500mg,tablet,120.07,158.2,3.1,False,20,2024-01-15
+PH00086,Metformin 500mg,tablet,48.64,65.04,12.4,True,70,2024-01-15
+PH00086,Amlodipine 5mg,tablet,35.26,43.4,10.2,True,52,2024-01-15
+PH00086,Losartan 50mg,tablet,40.39,47.74,13.1,True,31,2024-01-15
+PH00086,Atorvastatin 10mg,tablet,46.91,53.71,4.8,True,7,2024-01-15
+PH00086,Omeprazole 20mg,capsule,41.03,50.72,4.1,True,90,2024-01-15
+PH00086,Cetirizine 10mg,tablet,25.28,29.58,13.7,True,80,2024-01-15
+PH00086,Vitamin D3 60000 IU,capsule,60.65,69.52,16.4,True,41,2024-01-15
+PH00086,Folic Acid 5mg,tablet,8.72,10.05,1.6,False,41,2024-01-15
+PH00086,Calcium Carbonate 500mg,tablet,18.43,23.76,18.7,False,73,2024-01-15
+PH00086,Multivitamin,tablet,74.0,95.73,11.3,False,63,2024-01-15
+PH00086,ORS Powder,sachet,12.79,15.28,13.7,True,49,2024-01-15
+PH00087,Paracetamol 500mg,tablet,29.08,32.38,14.7,True,24,2024-01-15
+PH00087,Ibuprofen 400mg,tablet,17.39,21.66,7.6,True,34,2024-01-15
+PH00087,Amoxicillin 500mg,capsule,106.51,142.17,3.8,True,15,2024-01-15
+PH00087,Azithromycin 500mg,tablet,155.0,171.52,11.3,False,9,2024-01-15
+PH00087,Metformin 500mg,tablet,55.84,66.59,12.2,True,30,2024-01-15
+PH00087,Amlodipine 5mg,tablet,27.84,38.2,5.2,True,87,2024-01-15
+PH00087,Losartan 50mg,tablet,56.59,65.47,0.2,False,46,2024-01-15
+PH00087,Atorvastatin 10mg,tablet,73.12,88.93,8.4,True,69,2024-01-15
+PH00087,Omeprazole 20mg,capsule,58.01,73.68,16.1,True,44,2024-01-15
+PH00087,Cetirizine 10mg,tablet,20.19,25.79,17.7,True,77,2024-01-15
+PH00087,Vitamin D3 60000 IU,capsule,71.02,83.36,7.4,True,55,2024-01-15
+PH00087,Folic Acid 5mg,tablet,19.25,26.53,17.0,True,16,2024-01-15
+PH00087,Calcium Carbonate 500mg,tablet,21.55,25.26,7.4,True,81,2024-01-15
+PH00087,Multivitamin,tablet,93.49,127.47,6.9,True,28,2024-01-15
+PH00087,ORS Powder,sachet,13.09,14.49,5.5,True,8,2024-01-15
+PH00088,Paracetamol 500mg,tablet,8.82,11.23,12.8,True,83,2024-01-15
+PH00088,Ibuprofen 400mg,tablet,9.56,13.32,3.2,True,44,2024-01-15
+PH00088,Amoxicillin 500mg,capsule,47.24,60.4,19.4,True,0,2024-01-15
+PH00088,Azithromycin 500mg,tablet,82.63,94.55,4.3,True,55,2024-01-15
+PH00088,Metformin 500mg,tablet,12.72,14.09,0.6,True,63,2024-01-15
+PH00088,Amlodipine 5mg,tablet,22.32,29.96,6.1,False,16,2024-01-15
+PH00088,Losartan 50mg,tablet,41.65,56.44,10.2,True,16,2024-01-15
+PH00088,Atorvastatin 10mg,tablet,39.97,52.36,16.5,True,73,2024-01-15
+PH00088,Omeprazole 20mg,capsule,27.72,33.68,9.0,True,25,2024-01-15
+PH00088,Cetirizine 10mg,tablet,15.33,19.94,5.2,True,23,2024-01-15
+PH00088,Vitamin D3 60000 IU,capsule,35.52,47.94,18.6,True,65,2024-01-15
+PH00088,Folic Acid 5mg,tablet,5.79,7.7,12.2,False,3,2024-01-15
+PH00088,Calcium Carbonate 500mg,tablet,11.68,15.12,10.4,True,44,2024-01-15
+PH00088,Multivitamin,tablet,69.72,77.81,19.2,True,39,2024-01-15
+PH00088,ORS Powder,sachet,14.07,19.37,8.4,True,39,2024-01-15
+PH00089,Paracetamol 500mg,tablet,27.13,37.13,19.7,True,31,2024-01-15
+PH00089,Ibuprofen 400mg,tablet,40.4,50.71,3.8,True,9,2024-01-15
+PH00089,Amoxicillin 500mg,capsule,118.75,136.13,19.1,True,21,2024-01-15
+PH00089,Azithromycin 500mg,tablet,216.6,272.68,10.6,True,60,2024-01-15
+PH00089,Metformin 500mg,tablet,24.43,31.42,15.1,True,94,2024-01-15
+PH00089,Amlodipine 5mg,tablet,44.08,59.59,17.4,True,50,2024-01-15
+PH00089,Losartan 50mg,tablet,78.92,101.57,5.2,True,30,2024-01-15
+PH00089,Atorvastatin 10mg,tablet,49.38,62.19,4.3,True,37,2024-01-15
+PH00089,Omeprazole 20mg,capsule,50.84,66.05,15.2,False,75,2024-01-15
+PH00089,Cetirizine 10mg,tablet,28.36,33.6,19.9,True,61,2024-01-15
+PH00089,Vitamin D3 60000 IU,capsule,45.71,52.29,3.3,False,62,2024-01-15
+PH00089,Folic Acid 5mg,tablet,14.2,18.91,1.7,True,65,2024-01-15
+PH00089,Calcium Carbonate 500mg,tablet,35.46,42.81,15.5,True,80,2024-01-15
+PH00089,Multivitamin,tablet,179.79,240.52,7.9,True,65,2024-01-15
+PH00089,ORS Powder,sachet,25.78,35.36,7.7,True,35,2024-01-15
+PH00090,Paracetamol 500mg,tablet,18.72,22.12,15.8,False,76,2024-01-15
+PH00090,Ibuprofen 400mg,tablet,15.62,17.59,18.0,False,63,2024-01-15
+PH00090,Amoxicillin 500mg,capsule,77.98,90.58,1.2,False,24,2024-01-15
+PH00090,Azithromycin 500mg,tablet,119.27,131.99,14.4,False,98,2024-01-15
+PH00090,Metformin 500mg,tablet,54.05,73.18,19.3,True,28,2024-01-15
+PH00090,Amlodipine 5mg,tablet,34.71,44.49,3.9,True,41,2024-01-15
+PH00090,Losartan 50mg,tablet,65.91,87.76,15.6,True,65,2024-01-15
+PH00090,Atorvastatin 10mg,tablet,78.54,96.3,4.3,True,65,2024-01-15
+PH00090,Omeprazole 20mg,capsule,54.7,63.03,6.6,True,50,2024-01-15
+PH00090,Cetirizine 10mg,tablet,16.55,19.79,7.4,True,71,2024-01-15
+PH00090,Vitamin D3 60000 IU,capsule,75.91,105.32,11.1,True,39,2024-01-15
+PH00090,Folic Acid 5mg,tablet,12.23,14.95,3.4,True,86,2024-01-15
+PH00090,Calcium Carbonate 500mg,tablet,34.2,45.16,0.7,True,37,2024-01-15
+PH00090,Multivitamin,tablet,56.58,63.89,9.0,True,68,2024-01-15
+PH00090,ORS Powder,sachet,11.79,15.21,10.3,False,82,2024-01-15
+PH00091,Paracetamol 500mg,tablet,28.39,32.86,17.4,True,79,2024-01-15
+PH00091,Ibuprofen 400mg,tablet,25.09,29.64,14.0,True,100,2024-01-15
+PH00091,Amoxicillin 500mg,capsule,57.61,78.72,12.8,True,39,2024-01-15
+PH00091,Azithromycin 500mg,tablet,145.9,160.94,12.7,True,97,2024-01-15
+PH00091,Metformin 500mg,tablet,41.9,49.46,17.5,False,22,2024-01-15
+PH00091,Amlodipine 5mg,tablet,34.53,45.03,7.0,True,91,2024-01-15
+PH00091,Losartan 50mg,tablet,32.53,41.53,12.5,True,18,2024-01-15
+PH00091,Atorvastatin 10mg,tablet,87.83,109.2,16.6,False,2,2024-01-15
+PH00091,Omeprazole 20mg,capsule,50.79,70.65,19.0,True,100,2024-01-15
+PH00091,Cetirizine 10mg,tablet,11.82,13.33,3.8,True,60,2024-01-15
+PH00091,Vitamin D3 60000 IU,capsule,80.06,107.39,15.8,True,34,2024-01-15
+PH00091,Folic Acid 5mg,tablet,13.53,17.98,9.8,True,11,2024-01-15
+PH00091,Calcium Carbonate 500mg,tablet,34.93,45.39,5.8,False,7,2024-01-15
+PH00091,Multivitamin,tablet,107.14,129.95,16.8,True,89,2024-01-15
+PH00091,ORS Powder,sachet,16.33,21.51,3.9,True,34,2024-01-15
+PH00092,Paracetamol 500mg,tablet,23.16,32.33,2.0,False,61,2024-01-15
+PH00092,Ibuprofen 400mg,tablet,35.09,45.18,18.7,False,74,2024-01-15
+PH00092,Amoxicillin 500mg,capsule,75.73,87.59,2.9,False,4,2024-01-15
+PH00092,Azithromycin 500mg,tablet,169.28,220.22,7.0,True,72,2024-01-15
+PH00092,Metformin 500mg,tablet,21.57,24.48,12.3,True,96,2024-01-15
+PH00092,Amlodipine 5mg,tablet,26.82,34.93,13.8,True,64,2024-01-15
+PH00092,Losartan 50mg,tablet,67.76,77.12,3.4,True,21,2024-01-15
+PH00092,Atorvastatin 10mg,tablet,89.86,111.1,5.6,True,93,2024-01-15
+PH00092,Omeprazole 20mg,capsule,45.29,50.58,0.1,True,48,2024-01-15
+PH00092,Cetirizine 10mg,tablet,19.4,26.17,2.9,True,34,2024-01-15
+PH00092,Vitamin D3 60000 IU,capsule,75.95,104.36,7.4,True,88,2024-01-15
+PH00092,Folic Acid 5mg,tablet,11.16,15.45,10.5,True,35,2024-01-15
+PH00092,Calcium Carbonate 500mg,tablet,17.14,22.93,5.1,False,71,2024-01-15
+PH00092,Multivitamin,tablet,111.32,125.48,1.1,False,98,2024-01-15
+PH00092,ORS Powder,sachet,19.32,22.0,11.9,True,52,2024-01-15
+PH00093,Paracetamol 500mg,tablet,26.78,36.95,0.8,True,0,2024-01-15
+PH00093,Ibuprofen 400mg,tablet,39.59,48.0,5.4,True,77,2024-01-15
+PH00093,Amoxicillin 500mg,capsule,98.83,131.97,15.5,True,88,2024-01-15
+PH00093,Azithromycin 500mg,tablet,147.48,185.08,7.8,False,54,2024-01-15
+PH00093,Metformin 500mg,tablet,33.27,43.11,15.5,True,100,2024-01-15
+PH00093,Amlodipine 5mg,tablet,20.0,24.94,9.7,False,62,2024-01-15
+PH00093,Losartan 50mg,tablet,66.75,81.7,1.5,True,28,2024-01-15
+PH00093,Atorvastatin 10mg,tablet,32.71,39.3,9.0,True,18,2024-01-15
+PH00093,Omeprazole 20mg,capsule,35.19,42.51,18.0,True,72,2024-01-15
+PH00093,Cetirizine 10mg,tablet,14.57,20.25,0.5,True,30,2024-01-15
+PH00093,Vitamin D3 60000 IU,capsule,35.07,39.3,14.9,False,52,2024-01-15
+PH00093,Folic Acid 5mg,tablet,19.35,25.71,6.7,True,89,2024-01-15
+PH00093,Calcium Carbonate 500mg,tablet,21.32,25.31,7.6,True,10,2024-01-15
+PH00093,Multivitamin,tablet,141.43,160.05,16.2,True,88,2024-01-15
+PH00093,ORS Powder,sachet,19.16,21.54,2.7,True,53,2024-01-15
+PH00094,Paracetamol 500mg,tablet,14.81,16.42,2.3,True,77,2024-01-15
+PH00094,Ibuprofen 400mg,tablet,39.68,45.8,7.4,True,10,2024-01-15
+PH00094,Amoxicillin 500mg,capsule,53.07,66.59,11.1,True,1,2024-01-15
+PH00094,Azithromycin 500mg,tablet,184.25,255.0,6.5,False,72,2024-01-15
+PH00094,Metformin 500mg,tablet,41.05,45.87,10.7,False,13,2024-01-15
+PH00094,Amlodipine 5mg,tablet,20.45,23.99,16.5,True,13,2024-01-15
+PH00094,Losartan 50mg,tablet,68.47,88.1,6.2,True,26,2024-01-15
+PH00094,Atorvastatin 10mg,tablet,55.21,72.34,0.6,True,33,2024-01-15
+PH00094,Omeprazole 20mg,capsule,53.92,70.53,19.2,False,81,2024-01-15
+PH00094,Cetirizine 10mg,tablet,24.89,28.61,17.7,False,93,2024-01-15
+PH00094,Vitamin D3 60000 IU,capsule,58.68,72.1,17.4,True,45,2024-01-15
+PH00094,Folic Acid 5mg,tablet,17.92,23.29,7.8,False,19,2024-01-15
+PH00094,Calcium Carbonate 500mg,tablet,29.36,34.65,4.4,True,39,2024-01-15
+PH00094,Multivitamin,tablet,139.98,187.78,5.4,True,79,2024-01-15
+PH00094,ORS Powder,sachet,21.91,29.54,8.6,True,74,2024-01-15
+PH00095,Paracetamol 500mg,tablet,17.85,24.63,7.8,True,57,2024-01-15
+PH00095,Ibuprofen 400mg,tablet,19.19,24.24,18.0,True,46,2024-01-15
+PH00095,Amoxicillin 500mg,capsule,107.16,142.77,18.0,True,21,2024-01-15
+PH00095,Azithromycin 500mg,tablet,137.85,164.68,17.6,True,50,2024-01-15
+PH00095,Metformin 500mg,tablet,29.87,40.24,4.9,True,28,2024-01-15
+PH00095,Amlodipine 5mg,tablet,48.87,60.59,18.5,True,25,2024-01-15
+PH00095,Losartan 50mg,tablet,78.44,97.69,13.8,True,30,2024-01-15
+PH00095,Atorvastatin 10mg,tablet,61.96,72.58,15.3,False,5,2024-01-15
+PH00095,Omeprazole 20mg,capsule,59.21,68.11,20.0,False,43,2024-01-15
+PH00095,Cetirizine 10mg,tablet,26.93,34.47,13.6,True,46,2024-01-15
+PH00095,Vitamin D3 60000 IU,capsule,88.01,112.89,18.1,False,74,2024-01-15
+PH00095,Folic Acid 5mg,tablet,14.83,17.13,17.7,True,21,2024-01-15
+PH00095,Calcium Carbonate 500mg,tablet,31.12,43.41,9.3,True,85,2024-01-15
+PH00095,Multivitamin,tablet,126.51,157.03,14.6,True,44,2024-01-15
+PH00095,ORS Powder,sachet,19.02,21.23,12.2,True,37,2024-01-15
+PH00096,Paracetamol 500mg,tablet,12.47,13.85,9.2,True,74,2024-01-15
+PH00096,Ibuprofen 400mg,tablet,21.79,25.14,17.5,True,47,2024-01-15
+PH00096,Amoxicillin 500mg,capsule,81.99,111.73,9.9,True,21,2024-01-15
+PH00096,Azithromycin 500mg,tablet,86.83,104.56,13.6,True,38,2024-01-15
+PH00096,Metformin 500mg,tablet,26.98,29.84,14.2,True,13,2024-01-15
+PH00096,Amlodipine 5mg,tablet,24.42,33.03,11.6,True,79,2024-01-15
+PH00096,Losartan 50mg,tablet,62.28,71.22,12.9,False,69,2024-01-15
+PH00096,Atorvastatin 10mg,tablet,65.37,74.97,11.6,False,99,2024-01-15
+PH00096,Omeprazole 20mg,capsule,58.33,66.76,14.6,True,74,2024-01-15
+PH00096,Cetirizine 10mg,tablet,10.45,12.37,14.3,False,39,2024-01-15
+PH00096,Vitamin D3 60000 IU,capsule,77.14,100.82,4.6,True,66,2024-01-15
+PH00096,Folic Acid 5mg,tablet,8.5,10.41,9.4,True,3,2024-01-15
+PH00096,Calcium Carbonate 500mg,tablet,22.71,30.76,16.0,True,84,2024-01-15
+PH00096,Multivitamin,tablet,118.0,147.62,2.7,True,66,2024-01-15
+PH00096,ORS Powder,sachet,15.03,17.32,12.6,True,21,2024-01-15
+PH00097,Paracetamol 500mg,tablet,27.75,32.62,17.3,True,17,2024-01-15
+PH00097,Ibuprofen 400mg,tablet,30.33,39.61,12.5,True,59,2024-01-15
+PH00097,Amoxicillin 500mg,capsule,99.59,120.65,8.3,True,8,2024-01-15
+PH00097,Azithromycin 500mg,tablet,139.04,156.16,12.6,True,6,2024-01-15
+PH00097,Metformin 500mg,tablet,56.57,67.63,1.3,True,38,2024-01-15
+PH00097,Amlodipine 5mg,tablet,18.83,21.63,12.9,False,70,2024-01-15
+PH00097,Losartan 50mg,tablet,48.91,59.07,7.9,True,5,2024-01-15
+PH00097,Atorvastatin 10mg,tablet,95.02,118.89,12.4,False,88,2024-01-15
+PH00097,Omeprazole 20mg,capsule,37.39,48.78,5.3,True,6,2024-01-15
+PH00097,Cetirizine 10mg,tablet,32.17,36.97,1.8,True,79,2024-01-15
+PH00097,Vitamin D3 60000 IU,capsule,36.47,48.39,14.6,True,84,2024-01-15
+PH00097,Folic Acid 5mg,tablet,7.97,9.31,5.8,False,0,2024-01-15
+PH00097,Calcium Carbonate 500mg,tablet,43.26,52.27,5.7,True,17,2024-01-15
+PH00097,Multivitamin,tablet,65.32,88.15,3.6,True,87,2024-01-15
+PH00097,ORS Powder,sachet,26.41,35.75,16.7,True,55,2024-01-15
+PH00098,Paracetamol 500mg,tablet,20.67,26.01,12.0,False,91,2024-01-15
+PH00098,Ibuprofen 400mg,tablet,24.65,31.66,13.2,True,48,2024-01-15
+PH00098,Amoxicillin 500mg,capsule,92.96,124.17,0.5,False,90,2024-01-15
+PH00098,Azithromycin 500mg,tablet,152.43,171.05,5.8,True,42,2024-01-15
+PH00098,Metformin 500mg,tablet,39.4,52.95,11.4,True,28,2024-01-15
+PH00098,Amlodipine 5mg,tablet,23.47,32.08,14.8,True,49,2024-01-15
+PH00098,Losartan 50mg,tablet,62.25,82.72,15.8,True,70,2024-01-15
+PH00098,Atorvastatin 10mg,tablet,50.71,69.87,2.2,True,3,2024-01-15
+PH00098,Omeprazole 20mg,capsule,31.22,40.05,12.6,True,10,2024-01-15
+PH00098,Cetirizine 10mg,tablet,11.21,15.33,0.6,True,90,2024-01-15
+PH00098,Vitamin D3 60000 IU,capsule,95.83,106.05,3.8,False,13,2024-01-15
+PH00098,Folic Acid 5mg,tablet,6.07,8.14,16.4,True,4,2024-01-15
+PH00098,Calcium Carbonate 500mg,tablet,38.43,44.18,12.1,True,91,2024-01-15
+PH00098,Multivitamin,tablet,136.35,161.5,8.4,True,27,2024-01-15
+PH00098,ORS Powder,sachet,20.46,28.59,16.2,True,22,2024-01-15
+PH00099,Paracetamol 500mg,tablet,19.29,25.08,16.6,False,74,2024-01-15
+PH00099,Ibuprofen 400mg,tablet,22.09,30.34,1.6,True,23,2024-01-15
+PH00099,Amoxicillin 500mg,capsule,84.98,115.3,10.9,True,49,2024-01-15
+PH00099,Azithromycin 500mg,tablet,188.19,220.62,7.8,False,94,2024-01-15
+PH00099,Metformin 500mg,tablet,47.03,60.59,12.2,False,79,2024-01-15
+PH00099,Amlodipine 5mg,tablet,37.26,50.63,3.1,True,52,2024-01-15
+PH00099,Losartan 50mg,tablet,63.35,73.79,2.7,False,9,2024-01-15
+PH00099,Atorvastatin 10mg,tablet,83.0,107.47,9.3,True,7,2024-01-15
+PH00099,Omeprazole 20mg,capsule,40.25,47.29,2.4,True,44,2024-01-15
+PH00099,Cetirizine 10mg,tablet,19.6,24.52,1.2,True,15,2024-01-15
+PH00099,Vitamin D3 60000 IU,capsule,35.42,41.07,8.1,True,77,2024-01-15
+PH00099,Folic Acid 5mg,tablet,17.04,20.81,8.0,True,47,2024-01-15
+PH00099,Calcium Carbonate 500mg,tablet,20.25,26.69,3.5,True,8,2024-01-15
+PH00099,Multivitamin,tablet,91.68,126.89,8.6,False,83,2024-01-15
+PH00099,ORS Powder,sachet,11.69,15.8,10.1,True,65,2024-01-15
+PH00100,Paracetamol 500mg,tablet,10.45,11.71,11.5,False,54,2024-01-15
+PH00100,Ibuprofen 400mg,tablet,15.4,18.11,6.6,True,68,2024-01-15
+PH00100,Amoxicillin 500mg,capsule,63.33,70.06,5.0,True,96,2024-01-15
+PH00100,Azithromycin 500mg,tablet,72.91,99.45,10.0,True,73,2024-01-15
+PH00100,Metformin 500mg,tablet,24.99,30.73,19.5,True,74,2024-01-15
+PH00100,Amlodipine 5mg,tablet,20.21,25.27,9.6,False,74,2024-01-15
+PH00100,Losartan 50mg,tablet,39.66,45.03,2.4,True,92,2024-01-15
+PH00100,Atorvastatin 10mg,tablet,29.66,35.16,0.2,True,61,2024-01-15
+PH00100,Omeprazole 20mg,capsule,29.35,40.01,1.0,True,78,2024-01-15
+PH00100,Cetirizine 10mg,tablet,13.46,15.01,14.4,False,19,2024-01-15
+PH00100,Vitamin D3 60000 IU,capsule,45.3,51.11,6.1,True,35,2024-01-15
+PH00100,Folic Acid 5mg,tablet,11.37,14.99,12.2,True,90,2024-01-15
+PH00100,Calcium Carbonate 500mg,tablet,9.59,11.1,2.1,True,39,2024-01-15
+PH00100,Multivitamin,tablet,41.99,50.9,7.6,True,21,2024-01-15
+PH00100,ORS Powder,sachet,8.77,12.25,16.8,True,70,2024-01-15

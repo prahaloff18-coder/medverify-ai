@@ -87,10 +87,17 @@ def render_safety(safety: dict[str, Any]) -> None:
         col1.metric("Attribute coverage", f"{safety.get('safety_evidence_coverage', 0)}%")
         coverage = safety.get("source_evidence_coverage") or {}
         col2.metric("Label coverage", f"{coverage.get('percent', 0)}%")
-        col3.metric("Safety probability", "Not established")
+        risk_score = safety.get("risk_confidence_score")
+        risk_level = safety.get("risk_confidence_level")
+        if risk_score is not None:
+            col3.metric("Risk confidence", f"{risk_score}%", help=f"Level: {risk_level}")
+            st.caption(safety.get("risk_confidence_explanation", ""))
+        else:
+            col3.metric("Safety probability", "Not established")
         st.caption(
             "Coverage measures how much screening information was available. It is not a "
-            "probability of safety or clinical equivalence."
+            "probability of safety or clinical equivalence. Risk confidence reflects screening "
+            "data completeness, not clinical safety."
         )
 
     findings = safety.get("findings") or []
