@@ -356,8 +356,9 @@ def assess_safety(
             "probability of safety. The risk confidence score reflects the completeness "
             "of the screening data, not clinical safety."
         ),
-        "prescribed_medicine": prescribed.get("brand_name") or prescribed.get("brand"),
-        "alternative_medicine": alternative.get("brand_name") or alternative.get("brand"),
+        "prescribed_medicine": prescribed,
+        "alternative_medicine": alternative,
+        "patient_data": patient_data,
         "findings": findings,
         "allergy_findings": allergy_result.get("findings", []),
         "interaction_findings": interaction_result.get("findings", []),

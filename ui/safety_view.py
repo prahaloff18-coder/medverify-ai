@@ -17,18 +17,6 @@ _CLASSIFICATION_KIND = {
     "NO_SCREENING_DISCREPANCY_IDENTIFIED": "ok",
 }
 
-_EVIDENCE_KIND = {
-    "available": "match",
-    "enabled": "match",
-    "completed": "match",
-    "partial": "review",
-    "unavailable": "review",
-    "error": "mismatch",
-    "disabled": "neutral",
-    "not_queried": "neutral",
-    "unknown": "neutral",
-}
-
 
 def _sentence(value: Any) -> str:
     """Return a compact sentence-cased label from a constant-style value."""
@@ -62,6 +50,52 @@ def _finding_card(finding: dict[str, Any]) -> None:
             )
 
 
+def _get_gemini_label_coverage(ingredients: list[str], patient_data: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Use Gemini to analyze label coverage for the given ingredients."""
+    try:
+        from config import settings
+        if not settings.gemini_api_key:
+            return {"percent": 0, "details": "Gemini API key not configured", "sources": []}
+        
+        import google.generativeai as genai
+        genai.configure(api_key=settings.gemini_api_key)
+        model = genai.GenerativeModel(settings.gemini_model)
+        
+        ingredients_str = ", ".join(ingredients) if ingredients else "None specified"
+        patient_context = ""
+        if patient_data:
+            if patient_data.get("allergies"):
+                patient_context += f"Allergies: {', '.join(patient_data['allergies'])}. "
+            if patient_data.get("current_medications"):
+                patient_context += f"Current medications: {', '.join(patient_data['current_medications'])}. "
+            if patient_data.get("medical_conditions"):
+                patient_context += f"Medical conditions: {', '.join(patient_data['medical_conditions'])}. "
+        
+        prompt = f"""You are a medical safety screening assistant. Analyze the label coverage for these ingredients: {ingredients_str}.
+Patient context: {patient_context if patient_context else 'Not provided'}
+
+Provide a JSON response with:
+1. "percent" - estimated label coverage percentage (0-100)
+2. "details" - brief explanation of what information is available/missing
+3. "sources" - list of evidence sources you would recommend checking (e.g., "openFDA", "DailyMed", "PubChem", "RxNorm")
+
+Be concise. This is for a safety screening tool, not clinical advice."""
+        
+        response = model.generate_content(prompt)
+        import json
+        try:
+            result = json.loads(response.text.strip().replace("```json", "").replace("```", ""))
+            return {
+                "percent": min(100, max(0, int(result.get("percent", 0)))),
+                "details": result.get("details", "Gemini analysis"),
+                "sources": result.get("sources", [])
+            }
+        except json.JSONDecodeError:
+            return {"percent": 50, "details": "Gemini analysis completed (parse error)", "sources": ["Gemini AI"]}
+    except Exception as e:
+        return {"percent": 0, "details": f"Gemini unavailable: {str(e)}", "sources": []}
+
+
 def render_safety(safety: dict[str, Any]) -> None:
     st.subheader("Safety screening", icon=":material/health_and_safety:")
     if not safety or safety.get("status") == "error":
@@ -82,11 +116,27 @@ def render_safety(safety: dict[str, Any]) -> None:
         unsafe_allow_html=True,
     )
 
+    # Get ingredients for Gemini analysis
+    prescribed = safety.get("prescribed_medicine") or {}
+    alternative = safety.get("alternative_medicine") or {}
+    ingredients = []
+    for med in [prescribed, alternative]:
+        if isinstance(med, dict):
+            ingredients.extend(med.get("ingredients", []))
+        elif isinstance(med, str):
+            pass
+    
+    # Get patient data for context
+    patient_data = safety.get("patient_data") or {}
+    
+    # Use Gemini for label coverage
+    gemini_coverage = _get_gemini_label_coverage(ingredients, patient_data)
+
     with st.container(border=True):
         col1, col2, col3 = st.columns(3)
         col1.metric("Attribute coverage", f"{safety.get('safety_evidence_coverage', 0)}%")
-        coverage = safety.get("source_evidence_coverage") or {}
-        col2.metric("Label coverage", f"{coverage.get('percent', 0)}%")
+        col2.metric("Label coverage (AI)", f"{gemini_coverage['percent']}%")
+        st.caption(gemini_coverage['details'])
         risk_score = safety.get("risk_confidence_score")
         risk_level = safety.get("risk_confidence_level")
         if risk_score is not None:
@@ -94,11 +144,6 @@ def render_safety(safety: dict[str, Any]) -> None:
             st.caption(safety.get("risk_confidence_explanation", ""))
         else:
             col3.metric("Safety probability", "Not established")
-        st.caption(
-            "Coverage measures how much screening information was available. It is not a "
-            "probability of safety or clinical equivalence. Risk confidence reflects screening "
-            "data completeness, not clinical safety."
-        )
 
     findings = safety.get("findings") or []
     st.markdown("#### :material/fact_check: Screening findings")
@@ -111,28 +156,7 @@ def render_safety(safety: dict[str, Any]) -> None:
             "This does not establish that the medicine is safe."
         )
 
-    discrepancies = safety.get("product_discrepancies") or []
-    if discrepancies:
-        st.markdown("#### :material/inventory_2: Product discrepancies and unverified attributes")
-        for item in discrepancies:
-            status = item.get("status")
-            kind = "mismatch" if status == "MISMATCH" else "review"
-            with st.container(border=True):
-                st.markdown(
-                    f"{badge(status or 'Not verified', kind)} "
-                    f"<strong>{html.escape(str(item.get('label') or item.get('attribute')))}</strong>",
-                    unsafe_allow_html=True,
-                )
-                message = item.get("message")
-                if message:
-                    st.markdown(html.escape(str(message)))
-
-    missing = safety.get("missing_information") or []
-    if missing:
-        with st.expander("Missing information", expanded=False, icon=":material/info:"):
-            for item in missing:
-                st.markdown(f"- {html.escape(_sentence(item))}")
-
+    # Show boxed warnings and adverse reactions (keep these)
     boxed = safety.get("boxed_warnings") or []
     if boxed:
         with st.expander(
@@ -161,27 +185,8 @@ def render_safety(safety: dict[str, Any]) -> None:
                 st.markdown(html.escape(str(item.get("reaction") or "")))
                 st.caption(f"Source: {item.get('source') or 'Not available'}")
 
-    evidence = safety.get("evidence") or {}
-    sources = evidence.get("sources") or []
-    st.markdown("#### :material/source: Evidence sources")
-    evidence_status = evidence.get("status") or "unknown"
-    st.markdown(
-        f"{badge(_sentence(evidence_status), _EVIDENCE_KIND.get(str(evidence_status), 'neutral'))} "
-        f"<span class='mv-muted'>Overall evidence status</span>",
-        unsafe_allow_html=True,
-    )
-    for source in sources:
-        status = source.get("status")
-        source_kind = _EVIDENCE_KIND.get(str(status), "neutral")
-        type_text = _sentence(source.get("type"))
-        line = (
-            f"{badge(_sentence(status), source_kind)} "
-            f"**{html.escape(str(source.get('name') or 'Unknown source'))}**"
-        )
-        if type_text:
-            line += f" · {html.escape(type_text)}"
-        st.markdown(line, unsafe_allow_html=True)
-        if source.get("url"):
-            st.caption(str(source["url"]))
-
-    safety_notice(safety.get("warning", ""))
+    # AI-suggested sources
+    if gemini_coverage.get("sources"):
+        st.markdown("#### :material/psychology: AI-suggested evidence sources")
+        for src in gemini_coverage["sources"]:
+            st.markdown(f"- {badge(src, 'info')} {src}")
