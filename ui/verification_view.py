@@ -163,12 +163,25 @@ def _render_extraction(extraction: dict[str, Any] | None) -> None:
     if not extraction:
         return
     status = extraction.get("status")
-    st.caption(
-        f"Extraction status: {status} | Model: {extraction.get('model', 'Unknown')}. "
-        "Every extracted name must be confirmed against the catalogue."
-    )
+    model = extraction.get('model', 'Unknown')
+    
+    # Status badge
+    if status == "success":
+        st.success(f"AI extraction completed ({model})")
+    elif status == "fallback":
+        st.warning(f"AI unavailable — used fallback extraction ({model})")
+    elif status == "model_unavailable":
+        st.warning(f"AI model not loaded — used fallback ({model})")
+    elif status == "invalid_model_response":
+        st.warning(f"AI response invalid — used fallback ({model})")
+    else:
+        st.info(f"Extraction status: {status} ({model})")
+    
+    st.caption("Every extracted name must be confirmed against the catalogue.")
+    
     if extraction.get("error"):
-        st.info(f"AI extraction note: {extraction['error']}")
+        st.caption(f"Note: {extraction['error']}")
+    
     medicines = extraction.get("medicines") or []
     if not medicines:
         st.warning(
@@ -188,15 +201,23 @@ def _render_extraction(extraction: dict[str, Any] | None) -> None:
         composition = str(item.get("composition_text") or "Not extracted")
         dosage_form = str(item.get("dosage_form") or "Unknown")
         strength = str(item.get("strength") or "Unknown")
+        route = str(item.get("route") or "Unknown")
         display_name = brand or "Unnamed extraction"
+        
+        conf_kind = "match" if confidence == "high" else "review" if confidence == "medium" else "neutral"
+        
         with st.container(border=True):
-            st.markdown(
-                f"**{html.escape(display_name)}** &nbsp; {badge(confidence, 'neutral')}",
-                unsafe_allow_html=True,
-            )
+            col_title, col_conf = st.columns([3, 1])
+            with col_title:
+                st.markdown(f"**{html.escape(display_name)}**")
+            with col_conf:
+                st.markdown(badge(confidence.capitalize(), conf_kind), unsafe_allow_html=True)
+            
             st.caption(
-                f"Composition: {composition} · Dosage form: {dosage_form} · Strength: {strength}"
+                f"Composition: {composition} · Form: {dosage_form} · Strength: {strength} · Route: {route}"
             )
+            if item.get("uncertain_fields"):
+                st.caption(f"Uncertain: {', '.join(item['uncertain_fields'])}")
             if brand:
                 col1, col2 = st.columns(2)
                 col1.button(
@@ -245,14 +266,15 @@ def _ocr_workflow(mode: str, key_prefix: str) -> None:
         icon=":material/document_scanner:",
     ):
         data = uploaded.getvalue()
-        with st.spinner("Reading the image and extracting medicine text..."):
+        with st.spinner("Running OCR..."):
             ocr = prescription_ocr.extract_text_from_bytes(data, uploaded.name)
             st.session_state[f"{key_prefix}_ocr"] = ocr
             st.session_state[f"{key_prefix}_extraction"] = None
             if ocr.get("status") == "completed":
-                st.session_state[f"{key_prefix}_extraction"] = (
-                    medgemma_engine.extract_medicines_from_ocr(ocr.get("text", ""))
-                )
+                with st.spinner("Extracting medicines with AI (this may take 30-60s on first run)..."):
+                    st.session_state[f"{key_prefix}_extraction"] = (
+                        medgemma_engine.extract_medicines_from_ocr(ocr.get("text", ""))
+                    )
 
     ocr = st.session_state.get(f"{key_prefix}_ocr")
     if not ocr:
@@ -265,8 +287,8 @@ def _ocr_workflow(mode: str, key_prefix: str) -> None:
         return
 
     st.success(
-        f"OCR completed with average confidence {ocr.get('average_confidence')}. "
-        "Correct any errors before extraction."
+        f"OCR completed (confidence: {ocr.get('average_confidence', 0):.1f}%). "
+        "Review and correct the text below, then extract medicines."
     )
     corrected = st.text_area(
         "OCR text (editable)",
@@ -279,12 +301,24 @@ def _ocr_workflow(mode: str, key_prefix: str) -> None:
         key=f"{key_prefix}_reextract",
         icon=":material/auto_awesome:",
     ):
-        st.session_state[f"{key_prefix}_extraction"] = (
-            medgemma_engine.extract_medicines_from_ocr(corrected)
-        )
+        with st.spinner("Extracting medicines with AI (this may take 30-60s on first run)..."):
+            st.session_state[f"{key_prefix}_extraction"] = (
+                medgemma_engine.extract_medicines_from_ocr(corrected)
+            )
         st.rerun()
 
-    _render_extraction(st.session_state.get(f"{key_prefix}_extraction"))
+    extraction = st.session_state.get(f"{key_prefix}_extraction")
+    if extraction:
+        status = extraction.get("status")
+        if status == "fallback":
+            st.warning("AI model timed out or unavailable. Used conservative fallback extraction.")
+        elif status == "model_unavailable":
+            st.warning("AI model not available. Used conservative fallback extraction.")
+        elif status == "invalid_model_response":
+            st.warning("AI returned invalid response. Used conservative fallback extraction.")
+        elif status == "success":
+            st.success("AI extraction completed successfully.")
+        _render_extraction(extraction)
 
 
 # ---------------------------------------------------------------------------

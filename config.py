@@ -73,7 +73,7 @@ class Settings:
         / "medgemma-2-e4b-it.litertlm",
     )
     ai_enabled: bool = _env_bool("MEDVERIFY_AI_ENABLED", True)
-    ai_timeout_seconds: int = _env_int("MEDVERIFY_AI_TIMEOUT_SECONDS", 120)
+    ai_timeout_seconds: int = _env_int("MEDVERIFY_AI_TIMEOUT_SECONDS", 300)
 
     gemini_api_key: str | None = field(
         default_factory=lambda: os.getenv("GEMINI_API_KEY") or None,

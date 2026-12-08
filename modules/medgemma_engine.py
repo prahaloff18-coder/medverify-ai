@@ -252,13 +252,13 @@ def _heuristic_extract(text: str) -> list[dict[str, Any]]:
 
     # First, try to identify known brands directly from each line.
     for line in lines:
-        candidates = repository.search_candidates(line, limit=5)
+        candidates = repository.search_candidates(line, limit=10)
         exact = [
             item
             for item in candidates
-            if item.get("match_type") in {"exact_brand", "normalized_brand"}
+            if item.get("match_type") in {"exact_brand", "normalized_brand", "fuzzy_brand", "fuzzy_normalized"}
         ]
-        for candidate in exact[:1]:
+        for candidate in exact[:3]:  # Take top 3 matches
             brand = candidate.get("brand_name") or ""
             key = brand.lower()
             if not brand or key in seen:
@@ -313,6 +313,18 @@ def _heuristic_extract(text: str) -> list[dict[str, Any]]:
             )
 
     return medicines
+
+
+def _preload_model_async() -> None:
+    """Pre-load model in background to reduce first-request latency."""
+    import threading
+    def _load():
+        try:
+            _load_engine()
+            logger.info("MedGemma model pre-loaded successfully")
+        except Exception as e:
+            logger.warning("MedGemma pre-load failed: %s", e)
+    threading.Thread(target=_load, daemon=True).start()
 
 
 # ---------------------------------------------------------------------------
@@ -525,3 +537,7 @@ TERM: {term}
         "limitations": "No AI model response was available.",
         "model": MODEL_NAME,
     }
+
+
+# Pre-load model on import (background thread)
+_preload_model_async()
