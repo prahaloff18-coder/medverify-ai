@@ -14,9 +14,46 @@ from modules.comparison import compare_medicines
 from modules.medicine_intelligence import get_medicine_details
 from modules.report_generator import generate_reports
 from modules.safety_engine import assess_safety
-from ui.comparison_view import render_comparison, render_product_card
 from ui.safety_view import render_safety
 from ui.theme import badge, safety_notice
+
+
+def render_product_card(medicine: dict[str, Any], title: str) -> None:
+    """Minimal product card display."""
+    st.markdown(f"**{title}**")
+    if medicine.get("brand_name"):
+        st.write(medicine["brand_name"])
+    if medicine.get("composition_text"):
+        st.caption(medicine["composition_text"])
+    if medicine.get("manufacturer"):
+        st.caption(f"Manufacturer: {medicine['manufacturer']}")
+
+
+def _render_minimal_comparison(comparison: dict[str, Any]) -> None:
+    """Minimal attribute comparison display."""
+    checks = comparison.get("checks", {})
+    results = comparison.get("attribute_results", [])
+    
+    if not checks:
+        return
+    
+    st.subheader("Attribute comparison")
+    rows = []
+    for attr, status in checks.items():
+        if status is None:
+            continue
+        attr_result = next((r for r in results if r.get("attribute") == attr), {})
+        rows.append({
+            "Attribute": attr.replace("_", " ").title(),
+            "Prescribed": str(attr_result.get("prescribed", "—")),
+            "Alternative": str(attr_result.get("alternative", "—")),
+            "Result": badge(str(status), "match" if status else "review"),
+        })
+    
+    if rows:
+        df = st.dataframe(rows, hide_index=True, width="stretch", column_config={
+            "Result": st.column_config.TextColumn(),
+        })
 
 
 # ---------------------------------------------------------------------------
@@ -411,7 +448,7 @@ def render_verification(patient: dict[str, Any]) -> None:
     comparison = result.get("comparison") or {}
     safety = result.get("safety") or {}
     if comparison.get("status") == "compared":
-        render_comparison(comparison)
+        _render_minimal_comparison(comparison)
     if safety:
         render_safety(safety)
 

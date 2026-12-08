@@ -9,7 +9,6 @@ import streamlit as st
 
 from database import repository
 from modules import report_generator
-from ui.comparison_view import render_comparison
 from ui.safety_view import render_safety
 
 
@@ -120,7 +119,22 @@ def render_history() -> None:
     comparison = result.get("comparison") or {}
     safety = result.get("safety") or {}
     if comparison.get("status") == "compared":
-        render_comparison(comparison)
+        st.subheader("Attribute comparison")
+        checks = comparison.get("checks", {})
+        results = comparison.get("attribute_results", [])
+        rows = []
+        for attr, status in checks.items():
+            if status is None:
+                continue
+            attr_result = next((r for r in results if r.get("attribute") == attr), {})
+            rows.append({
+                "Attribute": attr.replace("_", " ").title(),
+                "Prescribed": str(attr_result.get("prescribed", "—")),
+                "Alternative": str(attr_result.get("alternative", "—")),
+                "Result": str(status),
+            })
+        if rows:
+            st.dataframe(rows, hide_index=True, width="stretch")
     if safety:
         render_safety(safety)
 

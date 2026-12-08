@@ -16,7 +16,6 @@ from config import DATA_PROVENANCE_WARNING, SAFETY_DISCLAIMER, settings
 from database.db import ensure_database
 from modules.auth import get_current_user, is_authenticated, login_user, logout_user, render_login_page, render_user_menu
 from ui import patient_profile, theme
-from ui.comparison_view import render_comparison
 from ui.dashboard_view import render_dashboard
 from ui.history_view import render_history
 from ui.pharmacy_view import render_pharmacy_page
@@ -65,7 +64,6 @@ def _sidebar() -> tuple[str, dict]:
         [
             "Dashboard",
             "Verification",
-            "Comparison",
             "Safety report",
             "Pharmacies",
             "History",
@@ -102,24 +100,6 @@ elif page == "Verification":
         eyebrow="Verification",
     )
     render_verification(patient)
-
-elif page == "Comparison":
-    theme.hero(
-        "Attribute comparison",
-        "Matching attributes are not proof of clinical equivalence or safety.",
-        eyebrow="Comparison",
-    )
-    result = st.session_state.get("current_result")
-    if not result:
-        st.info(
-            "No comparison has been run in this session. Use the Verification page first."
-        )
-    else:
-        comparison = result.get("comparison") or {}
-        if comparison.get("status") == "compared":
-            render_comparison(comparison)
-        else:
-            st.warning(comparison.get("message", "No valid comparison is available."))
 
 elif page == "Safety report":
     theme.hero(
